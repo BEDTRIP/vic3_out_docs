@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры P — 68, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры P — 68, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры P
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **play_participant_has_war_goal_of_type_against** — Checks if scope country holds a war goal of a specific type targeting a specific country in any diplomatic play Reads gamestate for all scopes. · `play_participant_has_war_goal_of_type_against = { type = <war goaltype key>, target = <country scope> }` · supported scopes: country ^t-play-participant-has-war-goal-of-type-against
 - **play_side_has_war_goal_of_type_against** — Checks if any country on the same side as scope country in any diplomatic play holds a war goal of a specific type targeting a specificcountry Reads gamestate for all scopes. · `play_side_has_war_goal_of_type_against = { type = <war goal type key>, target = <country scope> }` · supported scopes: country ^t-play-side-has-war-goal-of-type-against

@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры H — 176, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры H — 176, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры H
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **harvest_condition_intensity** — With a harvest condition scope, compare the intensity of the harvest condition in a given country (since the state region can span multiple countries) Reads gamestate for all scopes. · `harvest_condition_intensity = { target = scope:my_country_scope value > 0.5 } Traits: <, <=, =, !=, >, >=` · supported scopes: harvest_condition ^t-harvest-condition-intensity
 - **has_account_item** — Does the player have the item in the account · `has_account_item = <key>` · supported scopes: none ^t-has-account-item
@@ -109,7 +109,7 @@ generated: "v3 graph engine"
 - **has_objective** — Checks if the scoped country has a certain objective type Reads gamestate for all scopes. · `has_objective = objective_type_key` · value type: common/objectives · supported scopes: country ^t-has-objective
 - **has_ongoing_assimilation** — Checks if the scoped pop has ongoing cultural assimilation Traits: yes/no Reads gamestate for all scopes. · `has_ongoing_assimilation = yes` · supported scopes: pop ^t-has-ongoing-assimilation
 - **has_ongoing_conversion** — Checks if the scoped pop has ongoing religious conversion Traits: yes/no Reads gamestate for all scopes. · `has_ongoing_conversion = yes` · supported scopes: pop ^t-has-ongoing-conversion
-- **has_or_is_contesting_state_in_state_region** — Check if country has a state in the state region, or is at war with a country that holds one - i.e. the region has not been settled away from it Reads gamestate for all scopes. · `has_or_is_contesting_state_in_state_region = key` · value type: map_data/state_regions · supported scopes: country ^t-has-or-is-contesting-state-in-state-region
+- **has_or_is_contesting_state_in_state_region** — Check if country has a state in the state region, or opposes a country that holds one in a war or diplomatic play - i.e. the region has not been settled away from it Reads gamestate for all scopes. · `has_or_is_contesting_state_in_state_region = key` · value type: map_data/state_regions · supported scopes: country ^t-has-or-is-contesting-state-in-state-region
 - **has_overlapping_interests** — Checks if country in scope has an overlapping interest marker with any of target country's interests Traits: country scope Reads gamestate for all scopes. · `has_overlapping_interests = <scope>` · supported scopes: country · supported targets: country ^t-has-overlapping-interests
 - **has_parent** — True if the script container in scope has a parent Traits: yes/no Reads gamestate for all scopes. · `has_parent = yes` · supported scopes: container ^t-has-parent
 - **has_parent_law** — Check if the amendment type has a parent law Traits: yes/no Reads gamestate for all scopes. · `has_parent_law = yes/no` · supported scopes: amendment_type ^t-has-parent-law

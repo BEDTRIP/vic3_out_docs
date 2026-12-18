@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры B — 6, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры B — 6, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры B
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **binds** — Checks if the scoped treaty or treaty_options binds the given country }} } Traits: country scope Reads gamestate for all scopes. · `scope:some_treaty = { if = { limit = { binds = c:FRA binds = c:BEL` · supported scopes: treaty_options, treaty · supported targets: country ^t-binds
 - **blockade_level** — Compare to state's blockade level Reads gamestate for all scopes. · `blockade_level > 0.1 Traits: <, <=, =, !=, >, >=` · supported scopes: state ^t-blockade-level

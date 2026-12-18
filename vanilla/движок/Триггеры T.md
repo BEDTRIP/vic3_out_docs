@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры T — 30, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры T — 31, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры T
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **taking_loans** — Check if the country is currently running a weekly deficit and taking loans to compensate Traits: yes/no Reads gamestate for all scopes. · supported scopes: country ^t-taking-loans
 - **target_cohesion_number** — Compare the target Cohesion as a numeric value Reads gamestate for all scopes. · `target_cohesion_number > 50 Traits: <, <=, =, !=, >, >=` · supported scopes: power_bloc ^t-target-cohesion-number
@@ -34,6 +34,7 @@ generated: "v3 graph engine"
 - **total_size** — Compares the total size of the scoped pop Reads gamestate for all scopes. · `total_size >= 3000 Traits: <, <=, =, !=, >, >=` · supported scopes: pop ^t-total-size
 - **total_urbanization** — Compares the total urbanization of a given state/ntotal_urbanization > 5 Reads gamestate for all scopes. · `Traits: <, <=, =, !=, >, >=` · supported scopes: state ^t-total-urbanization
 - **total_used_principle_levels** — Compare a power bloc's total number of active principle levels Reads gamestate for all scopes. · `power_bloc = { total_used_principle_levels >= 10} Traits: <, <=, =, !=, >, >=` · supported scopes: power_bloc ^t-total-used-principle-levels
+- **trade_capacity_delta** — Compares the unused trade capacity of a given state Reads gamestate for all scopes. · `trade_capacity_delta > 0 Traits: <, <=, =, !=, >, >=` · supported scopes: state ^t-trade-capacity-delta
 - **trait_value** — Compares the character's total trait value Reads gamestate for all scopes. · `trait_value < experience_level Traits: <, <=, =, !=, >, >=` · supported scopes: character ^t-trait-value
 - **transfer_money_gross_income** — Does the country have this amount of gross income (income before expenses) from money transfer treaties ransfer_money_gross_income > 1000 Reads gamestate for all scopes. · `Traits: <, <=, =, !=, >, >=` · supported scopes: country ^t-transfer-money-gross-income
 - **transfer_money_net_income** — Does the country have this amount of net income (income after expenses) from money transfer treaties ransfer_money_net_income > 1000 Reads gamestate for all scopes. · `Traits: <, <=, =, !=, >, >=` · supported scopes: country ^t-transfer-money-net-income

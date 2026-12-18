@@ -812,6 +812,10 @@ country_leverage_resistance_mult:
   Mask: country
   Name: Сопротивление влиянию
   Description: Увеличение или уменьшение количества влияния на саму себя, сохраняемого страной, что увеличивает пороговое значение для блоков, желающих пригласить эту страну.
+country_liberate_without_secession_movement_bool:
+  Mask: country
+  Name: Освобождение государств без движений за отделение
+  Description: Может ли страна требовать освобождения государства, в котором нет политических движений за отделение
 country_liberty_desire_add:
   Mask: country
   Name: Желание свободы в неделю
@@ -3522,6 +3526,10 @@ country_aborigine_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Аборигены
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_academics_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила academics! учёных
+  Description: Увеличение или уменьшение базовой политической силы каждого из academics! учёных
 country_academics_pol_str_mult:
   Mask: country
   Name: к политической силе academics! учёных
@@ -3666,6 +3674,10 @@ country_argentine_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Аргентинцы
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_aristocrats_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила aristocrats! аристократов
+  Description: Увеличение или уменьшение базовой политической силы каждого из aristocrats! аристократов
 country_aristocrats_pol_str_mult:
   Mask: country
   Name: к политической силе aristocrats! аристократов
@@ -3874,6 +3886,10 @@ country_bundeli_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Бундели
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_bureaucrats_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила bureaucrats! чиновников
+  Description: Увеличение или уменьшение базовой политической силы каждого из bureaucrats! чиновников
 country_bureaucrats_pol_str_mult:
   Mask: country
   Name: к политической силе bureaucrats! чиновников
@@ -3934,6 +3950,10 @@ country_can_impose_same_lawgroup_policing_in_power_bloc_bool:
   Mask: country
   Name: Навязать тот же закон в категории «Полиция» членам блока
   Description: Разрешено навязывать другим членам блока закон в категории «Полиция», аналогичный действующим в стране
+country_capitalists_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила capitalists! капиталистов
+  Description: Увеличение или уменьшение базовой политической силы каждого из capitalists! капиталистов
 country_capitalists_pol_str_mult:
   Mask: country
   Name: к политической силе capitalists! капиталистов
@@ -3998,6 +4018,10 @@ country_circassian_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Черкесы
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_clergymen_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила clergymen! священнослужителей
+  Description: Увеличение или уменьшение базовой политической силы каждого из clergymen! священнослужителей
 country_clergymen_pol_str_mult:
   Mask: country
   Name: к политической силе clergymen! священнослужителей
@@ -4006,6 +4030,10 @@ country_clergymen_voting_power_add:
   Mask: country
   Name: Политическая сила от голосов clergymen! священнослужителей
   Description: Увеличение или уменьшение политической силы от голосов clergymen! священнослужителей на выборах.
+country_clerks_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила clerks! служащих
+  Description: Увеличение или уменьшение базовой политической силы каждого из clerks! служащих
 country_clerks_pol_str_mult:
   Mask: country
   Name: к политической силе clerks! служащих
@@ -4234,6 +4262,10 @@ country_enactment_success_chance_law_technocracy_add:
   Mask: country
   Name: Вероятность успешного принятия закона «Технократия»
   Description: Базовый процент повышения вероятности принятия конкретного закона.
+country_engineers_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила engineers! инженеров
+  Description: Увеличение или уменьшение базовой политической силы каждого из engineers! инженеров
 country_engineers_pol_str_mult:
   Mask: country
   Name: к политической силе engineers! инженеров
@@ -4262,6 +4294,10 @@ country_fang_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Фанги
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_farmers_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила farmers! фермеров
+  Description: Увеличение или уменьшение базовой политической силы каждого из farmers! фермеров
 country_farmers_pol_str_mult:
   Mask: country
   Name: к политической силе farmers! фермеров
@@ -5926,6 +5962,10 @@ country_kurdish_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Курды
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_laborers_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила laborers! рабочих
+  Description: Увеличение или уменьшение базовой политической силы каждого из laborers! рабочих
 country_laborers_pol_str_mult:
   Mask: country
   Name: к политической силе laborers! рабочих
@@ -6002,6 +6042,10 @@ country_maasai_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Масайцы
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_machinists_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила machinists! механиков
+  Description: Увеличение или уменьшение базовой политической силы каждого из machinists! механиков
 country_machinists_pol_str_mult:
   Mask: country
   Name: к политической силе machinists! механиков
@@ -6214,6 +6258,10 @@ country_occitan_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Окситанцы
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_officers_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила officers! офицеров
+  Description: Увеличение или уменьшение базовой политической силы каждого из officers! офицеров
 country_officers_pol_str_mult:
   Mask: country
   Name: к политической силе officers! офицеров
@@ -6274,6 +6322,10 @@ country_paulista_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Паулиста
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_peasants_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила peasants! крестьян
+  Description: Увеличение или уменьшение базовой политической силы каждого из peasants! крестьян
 country_peasants_pol_str_mult:
   Mask: country
   Name: к политической силе peasants! крестьян
@@ -6474,6 +6526,10 @@ country_shona_cultural_acceptance_add:
   Mask: country
   Name: Терпимость к культуре Шона
   Description: Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры.
+country_shopkeepers_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила shopkeepers! лавочников
+  Description: Увеличение или уменьшение базовой политической силы каждого из shopkeepers! лавочников
 country_shopkeepers_pol_str_mult:
   Mask: country
   Name: к политической силе shopkeepers! лавочников
@@ -6554,6 +6610,10 @@ country_society_tech_spread_mult:
   Mask: country
   Name: к распространению общественных технологий
   Description: Скорость, с которой мы перенимаем у других государств общественные технологии.
+country_soldiers_pol_str_add:
+  Mask: country
+  Name: Базовая политическая сила soldiers! военнослужащих
+  Description: Увеличение или уменьшение базовой политической силы каждого из soldiers! военнослужащих
 country_soldiers_pol_str_mult:
   Mask: country
   Name: к политической силе soldiers! военнослужащих
@@ -18685,6 +18745,8 @@ country_silk_max_import_tariffs_level_add:
 country_silk_min_export_tariffs_level_add:
   Mask: country
 country_silk_min_import_tariffs_level_add:
+  Mask: country
+country_slaves_pol_str_add:
   Mask: country
 country_slaves_pol_str_mult:
   Mask: country

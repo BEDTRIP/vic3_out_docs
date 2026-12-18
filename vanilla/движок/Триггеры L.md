@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры L — 24, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры L — 24, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры L
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **land_lost_since_war_start** — Compares how much of what the target country's economy was worth on entering the scoped war has since been taken from it by war goal enforcement Reads gamestate for all scopes. · `land_lost_since_war_start = { target = root value >= 0.2 } Traits: <, <=, =, !=, >, >=` · supported scopes: war ^t-land-lost-since-war-start
 - **law_approved_by** — Checks whether the scoped law is approved by an interest group Reads gamestate for all scopes. · `law_approved_by = ig_rural_folk` · value type: common/interest_groups · supported scopes: law ^t-law-approved-by

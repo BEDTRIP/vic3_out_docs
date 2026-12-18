@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры S — 63, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры S — 63, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры S
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **save_temporary_scope_as** — Saves a temporary target for use during the trigger execution · supported scopes: none ^t-save-temporary-scope-as
 - **save_temporary_scope_value_as** — Saves a numerical or bool value as an arbitrarily-named temporary target to be referenced later in the same effect · `save_temporary_scope_value_as = { name = <string> value = x }` · supported scopes: none ^t-save-temporary-scope-value-as

@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Модификаторы B — 4084, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Модификаторы B — 4084, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Модификаторы B
 
-Из дампа `modifiers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `modifiers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **battle_casualties_mult** — к понесённым потерям · Бонус или штраф к потерям, которые эта сторона несёт в сражении · mask: battle ^m-battle-casualties-mult
 - **battle_combat_width_mult** — Масштаб сражения на типе местности · Бонус или штраф к масштабу сражения на типе местности для этой стороны сражения · mask: battle ^m-battle-combat-width-mult

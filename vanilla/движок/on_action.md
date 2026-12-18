@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: on_action — 286, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: on_action — 287, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # on_action
 
-Из дампа `on_actions.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `on_actions.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **austrian_monarchy_yearly_events** — из кода: No · scope: country ^o-austrian-monarchy-yearly-events
 - **bp1_misc_yearly_events** — из кода: No · scope: country ^o-bp1-misc-yearly-events
@@ -288,6 +288,7 @@ generated: "v3 graph engine"
 - **russia_yearly_events** — из кода: No · scope: country ^o-russia-yearly-events
 - **russian_monarchy_yearly_events** — из кода: No · scope: country ^o-russian-monarchy-yearly-events
 - **ryukyu_rivalry_coin_toss** — из кода: No · scope: none ^o-ryukyu-rivalry-coin-toss
+- **separatist_arms_caches_remove_on_state_lost** — из кода: No · scope: none ^o-separatist-arms-caches-remove-on-state-lost
 - **silkworm_half_yearly_events** — из кода: No · scope: country ^o-silkworm-half-yearly-events
 - **slavery_abolition_yearly_events** — из кода: No · scope: country ^o-slavery-abolition-yearly-events
 - **spain_single_fire_yearly_events** — из кода: No · scope: country ^o-spain-single-fire-yearly-events

@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты D — 15, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты D — 15, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты D
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **damage_ship_hull** — Damages a ship's hull by a given amount · `damage_ship_hull = 20` · supported scopes: ship ^e-damage-ship-hull
 - **damage_ship_hull_percent** — Damages a ship's hull by a given percentage of its total health · `damage_ship_hull_percent = 0.2` · supported scopes: ship ^e-damage-ship-hull-percent

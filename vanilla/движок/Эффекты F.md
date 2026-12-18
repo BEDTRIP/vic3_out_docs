@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты F — 6, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты F — 6, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты F
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **finish_harvest_condition** — Finish a harvest condition of type in the scoped state region · `finish_harvest_condition = <key>` · value type: common/harvest_condition_types · supported scopes: state_region ^e-finish-harvest-condition
 - **finish_negotiation** — `Finishes the negotiation that has started for an interest group: finish_negotiation = yes/no` · supported scopes: interest_group ^e-finish-negotiation

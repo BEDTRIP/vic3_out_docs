@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты A — 99, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты A — 99, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты A
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **abandon_revolution** — Removes interest group from revolution · `abandon_revolution = yes/no` · supported scopes: interest_group ^e-abandon-revolution
 - **activate_building** — Activate a building in a state · `activate_building = { building = building_key }` · supported scopes: state ^e-activate-building

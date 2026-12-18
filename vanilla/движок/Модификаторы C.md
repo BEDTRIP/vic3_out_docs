@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Модификаторы C — 1853, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Модификаторы C — 1869, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Модификаторы C
 
-Из дампа `modifiers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `modifiers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **character_advancement_speed_add** — Скорость наступления генерала · Бонус или штраф к тому, как быстро генерал накапливает прогресс наступления. · mask: character ^m-character-advancement-speed-add
 - **character_advancement_speed_mult** — Скорость наступления генерала · Бонус или штраф к тому, как быстро генерал накапливает прогресс наступления. · mask: character ^m-character-advancement-speed-mult
@@ -54,6 +54,7 @@ generated: "v3 graph engine"
 - **character_raid_supply_add** — Вероятность налёта адмирала · Вероятность того, что флот адмирала совершит налёт на флот кораблей снабжения за четверть суток · mask: character ^m-character-raid-supply-add
 - **country_abkhazian_cultural_acceptance_add** — Терпимость к культуре Абхазцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-abkhazian-cultural-acceptance-add
 - **country_aborigine_cultural_acceptance_add** — Терпимость к культуре Аборигены · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-aborigine-cultural-acceptance-add
+- **country_academics_pol_str_add** — Базовая политическая сила academics! учёных · Увеличение или уменьшение базовой политической силы каждого из academics! учёных · mask: country ^m-country-academics-pol-str-add
 - **country_academics_pol_str_mult** — к политической силе academics! учёных · Увеличение или уменьшение политической силы academics! учёных. · mask: country ^m-country-academics-pol-str-mult
 - **country_academics_voting_power_add** — Политическая сила от голосов academics! учёных · Увеличение или уменьшение политической силы от голосов academics! учёных на выборах. · mask: country ^m-country-academics-voting-power-add
 - **country_acceptance_homeland_add** — Терпимость от родной земли · Терпимость к группе населения, проживающей на родине · mask: country ^m-country-acceptance-homeland-add
@@ -124,6 +125,7 @@ generated: "v3 graph engine"
 - **country_apache_cultural_acceptance_add** — Терпимость к культуре Апачи · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-apache-cultural-acceptance-add
 - **country_aragonese_cultural_acceptance_add** — Терпимость к культуре Арагонцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-aragonese-cultural-acceptance-add
 - **country_argentine_cultural_acceptance_add** — Терпимость к культуре Аргентинцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-argentine-cultural-acceptance-add
+- **country_aristocrats_pol_str_add** — Базовая политическая сила aristocrats! аристократов · Увеличение или уменьшение базовой политической силы каждого из aristocrats! аристократов · mask: country ^m-country-aristocrats-pol-str-add
 - **country_aristocrats_pol_str_mult** — к политической силе aristocrats! аристократов · Увеличение или уменьшение политической силы aristocrats! аристократов. · mask: country ^m-country-aristocrats-pol-str-mult
 - **country_aristocrats_voting_power_add** — Политическая сила от голосов aristocrats! аристократов · Увеличение или уменьшение политической силы от голосов aristocrats! аристократов на выборах. · mask: country ^m-country-aristocrats-voting-power-add
 - **country_armenian_cultural_acceptance_add** — Терпимость к культуре Армяне · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-armenian-cultural-acceptance-add
@@ -392,6 +394,7 @@ generated: "v3 graph engine"
 - **country_bureaucracy_cost_add** — к затратам bur! бюрократии · Увеличивает затраты bur! бюрократии в стране на определённое значение · mask: country ^m-country-bureaucracy-cost-add
 - **country_bureaucracy_investment_cost_factor_mult** — к множителю затрат bur! бюрократии на институт · Увеличение или снижение бюрократических затрат на донесение вложений в институт до граждан. · mask: country ^m-country-bureaucracy-investment-cost-factor-mult
 - **country_bureaucracy_mult** — к количеству bur! бюрократии · Прирост и убыток bur! бюрократии · mask: country ^m-country-bureaucracy-mult
+- **country_bureaucrats_pol_str_add** — Базовая политическая сила bureaucrats! чиновников · Увеличение или уменьшение базовой политической силы каждого из bureaucrats! чиновников · mask: country ^m-country-bureaucrats-pol-str-add
 - **country_bureaucrats_pol_str_mult** — к политической силе bureaucrats! чиновников · Увеличение или уменьшение политической силы bureaucrats! чиновников. · mask: country ^m-country-bureaucrats-pol-str-mult
 - **country_bureaucrats_voting_power_add** — Политическая сила от голосов bureaucrats! бюрократов · Увеличение или уменьшение политической силы от голосов bureaucrats! бюрократов на выборах. · mask: country ^m-country-bureaucrats-voting-power-add
 - **country_burmese_cultural_acceptance_add** — Терпимость к культуре Бирманцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-burmese-cultural-acceptance-add
@@ -418,6 +421,7 @@ generated: "v3 graph engine"
 - **country_cannot_enact_laws_bool** — Запретить принимать законы · Штраф, запрещающий стране принимать какие-либо законы · mask: country ^m-country-cannot-enact-laws-bool
 - **country_cannot_join_power_bloc_bool** — Не может вступать в блоки государств · Эта страна недавно объявила о своём нейтралитете и не может вступать в блоки государств · mask: country ^m-country-cannot-join-power-bloc-bool
 - **country_cannot_start_law_enactment_bool** — Запретить начинать принятие законов · Штраф, запрещающий стране начинать процедуру принятия новых законов · mask: country ^m-country-cannot-start-law-enactment-bool
+- **country_capitalists_pol_str_add** — Базовая политическая сила capitalists! капиталистов · Увеличение или уменьшение базовой политической силы каждого из capitalists! капиталистов · mask: country ^m-country-capitalists-pol-str-add
 - **country_capitalists_pol_str_mult** — к политической силе capitalists! капиталистов · Увеличение или уменьшение политической силы capitalists! капиталистов. · mask: country ^m-country-capitalists-pol-str-mult
 - **country_capitalists_voting_power_add** — Политическая сила от голосов capitalists! капиталистов · Увеличение или уменьшение политической силы от голосов capitalists! капиталистов на выборах. · mask: country ^m-country-capitalists-voting-power-add
 - **country_cariban_cultural_acceptance_add** — Терпимость к культуре Карибцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-cariban-cultural-acceptance-add
@@ -434,8 +438,10 @@ generated: "v3 graph engine"
 - **country_chukchi_cultural_acceptance_add** — Терпимость к культуре Чукчи · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-chukchi-cultural-acceptance-add
 - **country_chuvash_cultural_acceptance_add** — Терпимость к культуре Чуваши · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-chuvash-cultural-acceptance-add
 - **country_circassian_cultural_acceptance_add** — Терпимость к культуре Черкесы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-circassian-cultural-acceptance-add
+- **country_clergymen_pol_str_add** — Базовая политическая сила clergymen! священнослужителей · Увеличение или уменьшение базовой политической силы каждого из clergymen! священнослужителей · mask: country ^m-country-clergymen-pol-str-add
 - **country_clergymen_pol_str_mult** — к политической силе clergymen! священнослужителей · Увеличение или уменьшение политической силы clergymen! священнослужителей. · mask: country ^m-country-clergymen-pol-str-mult
 - **country_clergymen_voting_power_add** — Политическая сила от голосов clergymen! священнослужителей · Увеличение или уменьшение политической силы от голосов clergymen! священнослужителей на выборах. · mask: country ^m-country-clergymen-voting-power-add
+- **country_clerks_pol_str_add** — Базовая политическая сила clerks! служащих · Увеличение или уменьшение базовой политической силы каждого из clerks! служащих · mask: country ^m-country-clerks-pol-str-add
 - **country_clerks_pol_str_mult** — к политической силе clerks! служащих · Увеличение или уменьшение политической силы clerks! служащих. · mask: country ^m-country-clerks-pol-str-mult
 - **country_clerks_voting_power_add** — Политическая сила от голосов clerks! служащих · Увеличение или уменьшение политической силы от голосов clerks! служащих на выборах. · mask: country ^m-country-clerks-voting-power-add
 - **country_clippers_export_tariffs_rate_add** — mask: country ^m-country-clippers-export-tariffs-rate-add
@@ -703,6 +709,7 @@ generated: "v3 graph engine"
 - **country_enactment_success_chance_law_women_own_property_add** — mask: country ^m-country-enactment-success-chance-law-women-own-property-add
 - **country_enactment_success_chance_law_womens_suffrage_add** — mask: country ^m-country-enactment-success-chance-law-womens-suffrage-add
 - **country_enactment_success_chance_law_worker_protections_add** — mask: country ^m-country-enactment-success-chance-law-worker-protections-add
+- **country_engineers_pol_str_add** — Базовая политическая сила engineers! инженеров · Увеличение или уменьшение базовой политической силы каждого из engineers! инженеров · mask: country ^m-country-engineers-pol-str-add
 - **country_engineers_pol_str_mult** — к политической силе engineers! инженеров · Увеличение или уменьшение политической силы engineers! инженеров. · mask: country ^m-country-engineers-pol-str-mult
 - **country_engineers_voting_power_add** — Политическая сила от голосов engineers! инженеров · Увеличение или уменьшение политической силы от голосов engineers! инженеров на выборах. · mask: country ^m-country-engineers-voting-power-add
 - **country_engines_export_tariffs_rate_add** — mask: country ^m-country-engines-export-tariffs-rate-add
@@ -730,6 +737,7 @@ generated: "v3 graph engine"
 - **country_fabric_min_export_tariffs_level_add** — mask: country ^m-country-fabric-min-export-tariffs-level-add
 - **country_fabric_min_import_tariffs_level_add** — mask: country ^m-country-fabric-min-import-tariffs-level-add
 - **country_fang_cultural_acceptance_add** — Терпимость к культуре Фанги · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-fang-cultural-acceptance-add
+- **country_farmers_pol_str_add** — Базовая политическая сила farmers! фермеров · Увеличение или уменьшение базовой политической силы каждого из farmers! фермеров · mask: country ^m-country-farmers-pol-str-add
 - **country_farmers_pol_str_mult** — к политической силе farmers! фермеров · Увеличение или уменьшение политической силы farmers! фермеров. · mask: country ^m-country-farmers-pol-str-mult
 - **country_farmers_voting_power_add** — Политическая сила от голосов farmers! фермеров · Увеличение или уменьшение политической силы от голосов farmers! фермеров на выборах. · mask: country ^m-country-farmers-voting-power-add
 - **country_fertilizer_export_tariffs_rate_add** — mask: country ^m-country-fertilizer-export-tariffs-rate-add
@@ -1248,6 +1256,7 @@ generated: "v3 graph engine"
 - **country_kshatriyas_qualification_growth_other_class_mult** — Рост квалификации кшатриев вне касты кшатриев · Процентный рост или снижение роста квалификации касты кшатриев для получения профессий в других социальных слоях · mask: country ^m-country-kshatriyas-qualification-growth-other-class-mult
 - **country_kshatriyas_qualification_growth_same_class_mult** — Рост квалификации в касте кшатриев · Процентный рост или снижение роста квалификации касты кшатриев для получения профессий в той же касте · mask: country ^m-country-kshatriyas-qualification-growth-same-class-mult
 - **country_kurdish_cultural_acceptance_add** — Терпимость к культуре Курды · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-kurdish-cultural-acceptance-add
+- **country_laborers_pol_str_add** — Базовая политическая сила laborers! рабочих · Увеличение или уменьшение базовой политической силы каждого из laborers! рабочих · mask: country ^m-country-laborers-pol-str-add
 - **country_laborers_pol_str_mult** — к политической силе laborers! рабочих · Увеличение или уменьшение политической силы laborers! рабочих. · mask: country ^m-country-laborers-pol-str-mult
 - **country_laborers_voting_power_add** — Политическая сила от голосов laborers! рабочих · Увеличение или уменьшение политической силы от голосов laborers! рабочих на выборах. · mask: country ^m-country-laborers-voting-power-add
 - **country_lacustrine_bantu_cultural_acceptance_add** — Терпимость к культуре Озерные банту · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-lacustrine-bantu-cultural-acceptance-add
@@ -1278,6 +1287,7 @@ generated: "v3 graph engine"
 - **country_leverage_generation_mult** — Прирост влияния · Увеличение или уменьшение количества влияния, которое блок этой страны получает в других странах, пока она является лидером · mask: country ^m-country-leverage-generation-mult
 - **country_leverage_resistance_add** — Сопротивление влиянию · Увеличение или уменьшение количества влияния на саму себя, сохраняемого страной, что увеличивает пороговое значение для блоков, желающих пригласить эту страну. · mask: country ^m-country-leverage-resistance-add
 - **country_leverage_resistance_mult** — Сопротивление влиянию · Увеличение или уменьшение количества влияния на саму себя, сохраняемого страной, что увеличивает пороговое значение для блоков, желающих пригласить эту страну. · mask: country ^m-country-leverage-resistance-mult
+- **country_liberate_without_secession_movement_bool** — Освобождение государств без движений за отделение · Может ли страна требовать освобождения государства, в котором нет политических движений за отделение · mask: country ^m-country-liberate-without-secession-movement-bool
 - **country_liberty_desire_add** — Желание свободы в неделю · Увеличение или уменьшение значения желания свободы, которое появляется у субъекта каждую неделю · mask: country ^m-country-liberty-desire-add
 - **country_liberty_desire_decrease_mult** — Уменьшение желания свободы в неделю · Изменяет значение, на которое уменьшается желание свободы в случае его снижения · mask: country ^m-country-liberty-desire-decrease-mult
 - **country_liberty_desire_increase_mult** — Прирост желания свободы в неделю · Изменяет значение, на которое увеличивается желание свободы в случае его роста · mask: country ^m-country-liberty-desire-increase-mult
@@ -1320,6 +1330,7 @@ generated: "v3 graph engine"
 - **country_luxury_furniture_min_export_tariffs_level_add** — mask: country ^m-country-luxury-furniture-min-export-tariffs-level-add
 - **country_luxury_furniture_min_import_tariffs_level_add** — mask: country ^m-country-luxury-furniture-min-import-tariffs-level-add
 - **country_maasai_cultural_acceptance_add** — Терпимость к культуре Масайцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-maasai-cultural-acceptance-add
+- **country_machinists_pol_str_add** — Базовая политическая сила machinists! механиков · Увеличение или уменьшение базовой политической силы каждого из machinists! механиков · mask: country ^m-country-machinists-pol-str-add
 - **country_machinists_pol_str_mult** — к политической силе machinists! механиков · Увеличение или уменьшение политической силы machinists! механиков. · mask: country ^m-country-machinists-pol-str-mult
 - **country_machinists_voting_power_add** — Политическая сила от голосов machinists! механиков · Увеличение или уменьшение политической силы от голосов machinists! механиков на выборах. · mask: country ^m-country-machinists-voting-power-add
 - **country_maghrebi_cultural_acceptance_add** — Терпимость к культуре Магрибцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-maghrebi-cultural-acceptance-add
@@ -1406,6 +1417,7 @@ generated: "v3 graph engine"
 - **country_nuer_cultural_acceptance_add** — Терпимость к культуре Нуэры · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-nuer-cultural-acceptance-add
 - **country_nyamwezi_cultural_acceptance_add** — Терпимость к культуре Ньямвези · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-nyamwezi-cultural-acceptance-add
 - **country_occitan_cultural_acceptance_add** — Терпимость к культуре Окситанцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-occitan-cultural-acceptance-add
+- **country_officers_pol_str_add** — Базовая политическая сила officers! офицеров · Увеличение или уменьшение базовой политической силы каждого из officers! офицеров · mask: country ^m-country-officers-pol-str-add
 - **country_officers_pol_str_mult** — к политической силе officers! офицеров · Увеличение или уменьшение политической силы officers! офицеров. · mask: country ^m-country-officers-pol-str-mult
 - **country_officers_voting_power_add** — Политическая сила от голосов officers! офицеров · Увеличение или уменьшение политической силы от голосов officers! офицеров на выборах. · mask: country ^m-country-officers-voting-power-add
 - **country_oil_export_tariffs_rate_add** — mask: country ^m-country-oil-export-tariffs-rate-add
@@ -1449,6 +1461,7 @@ generated: "v3 graph engine"
 - **country_patagonian_cultural_acceptance_add** — Терпимость к культуре Патагонцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-patagonian-cultural-acceptance-add
 - **country_pathan_cultural_acceptance_add** — Терпимость к культуре Патханцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-pathan-cultural-acceptance-add
 - **country_paulista_cultural_acceptance_add** — Терпимость к культуре Паулиста · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-paulista-cultural-acceptance-add
+- **country_peasants_pol_str_add** — Базовая политическая сила peasants! крестьян · Увеличение или уменьшение базовой политической силы каждого из peasants! крестьян · mask: country ^m-country-peasants-pol-str-add
 - **country_peasants_pol_str_mult** — к политической силе peasants! крестьян · Увеличение или уменьшение политической силы peasants! крестьян. · mask: country ^m-country-peasants-pol-str-mult
 - **country_peasants_voting_power_add** — Политическая сила от голосов peasants! крестьян · Увеличение или уменьшение политической силы от голосов peasants! крестьян на выборах. · mask: country ^m-country-peasants-voting-power-add
 - **country_persian_cultural_acceptance_add** — Терпимость к культуре Персы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-persian-cultural-acceptance-add
@@ -1583,6 +1596,7 @@ generated: "v3 graph engine"
 - **country_ship_type_torpedo_boat_destroyer_construction_efficiency_add** — mask: country ^m-country-ship-type-torpedo-boat-destroyer-construction-efficiency-add
 - **country_ship_type_troop_ship_construction_efficiency_add** — Эффективность строительства военных транспортов · Эффективность ship_construction! строительства военных транспортов · mask: country ^m-country-ship-type-troop-ship-construction-efficiency-add
 - **country_shona_cultural_acceptance_add** — Терпимость к культуре Шона · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-shona-cultural-acceptance-add
+- **country_shopkeepers_pol_str_add** — Базовая политическая сила shopkeepers! лавочников · Увеличение или уменьшение базовой политической силы каждого из shopkeepers! лавочников · mask: country ^m-country-shopkeepers-pol-str-add
 - **country_shopkeepers_pol_str_mult** — к политической силе shopkeepers! лавочников · Увеличение или уменьшение политической силы shopkeepers! лавочников. · mask: country ^m-country-shopkeepers-pol-str-mult
 - **country_shopkeepers_voting_power_add** — Политическая сила от голосов shopkeepers! лавочников · Увеличение или уменьшение политической силы от голосов shopkeepers! лавочников на выборах. · mask: country ^m-country-shopkeepers-voting-power-add
 - **country_shudras_acceptance_max_add** — Максимальная терпимость к касте шудр · Терпимость к группам населения из касты шудр не сможет подняться выше этого порогового значения · mask: country ^m-country-shudras-acceptance-max-add
@@ -1604,6 +1618,7 @@ generated: "v3 graph engine"
 - **country_sindi_cultural_acceptance_add** — Терпимость к культуре Синды · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-sindi-cultural-acceptance-add
 - **country_sinhala_cultural_acceptance_add** — Терпимость к культуре Сингальцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-sinhala-cultural-acceptance-add
 - **country_siouan_cultural_acceptance_add** — Терпимость к культуре Сиуаны · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-siouan-cultural-acceptance-add
+- **country_slaves_pol_str_add** — mask: country ^m-country-slaves-pol-str-add
 - **country_slaves_pol_str_mult** — mask: country ^m-country-slaves-pol-str-mult
 - **country_slaves_voting_power_add** — Политическая сила от голосов slaves! рабов · Увеличение или уменьшение политической силы от голосов slaves! рабов на выборах. · mask: country ^m-country-slaves-voting-power-add
 - **country_slovak_cultural_acceptance_add** — Терпимость к культуре Словаки · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-slovak-cultural-acceptance-add
@@ -1616,6 +1631,7 @@ generated: "v3 graph engine"
 - **country_small_arms_min_import_tariffs_level_add** — mask: country ^m-country-small-arms-min-import-tariffs-level-add
 - **country_society_tech_research_speed_mult** — Скорость изучения общественных технологий · Бонус или штраф к скорости изучения общественных технологий при расходовании инноваций · mask: country ^m-country-society-tech-research-speed-mult
 - **country_society_tech_spread_mult** — к распространению общественных технологий · Скорость, с которой мы перенимаем у других государств общественные технологии. · mask: country ^m-country-society-tech-spread-mult
+- **country_soldiers_pol_str_add** — Базовая политическая сила soldiers! военнослужащих · Увеличение или уменьшение базовой политической силы каждого из soldiers! военнослужащих · mask: country ^m-country-soldiers-pol-str-add
 - **country_soldiers_pol_str_mult** — к политической силе soldiers! военнослужащих · Увеличение или уменьшение политической силы soldiers! военнослужащих. · mask: country ^m-country-soldiers-pol-str-mult
 - **country_soldiers_voting_power_add** — Политическая сила от голосов soldiers! солдат · Увеличение или уменьшение политической силы от голосов soldiers! солдат на выборах. · mask: country ^m-country-soldiers-voting-power-add
 - **country_somali_cultural_acceptance_add** — Терпимость к культуре Сомалийцы · Бонус или штраф к [Concept('concept_acceptance', 'терпимости')] к представителям определённой культуры. · mask: country ^m-country-somali-cultural-acceptance-add

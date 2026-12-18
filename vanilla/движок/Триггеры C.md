@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры C — 107, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры C — 107, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры C
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **calc_true_if** — Returns true if the specified number of sub-triggers return true · `calc_true_if = { amount = 2 <trigger> <trigger> <trigger> }` · supported scopes: none ^t-calc-true-if
 - **can_activate_production_method** — Checks if the building of a particular type in scoped state is able to active the specified production method Reads gamestate for all scopes. · `can_activate_production_method = { building_type = <key> production_method = <key> }` · supported scopes: state ^t-can-activate-production-method

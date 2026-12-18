@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты S — 99, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты S — 99, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты S
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **save_scope_as** — Saves the current scope as an arbitrarily-named target to be referenced later in the (unbroken) event chain · `save_scope_as = <string>` · supported scopes: none ^e-save-scope-as
 - **save_scope_value_as** — Saves a numerical or bool value as an arbitrarily-named target to be referenced later in the (unbroken) event chain · `save_scope_value_as = { name = <string> value = x }` · supported scopes: none ^e-save-scope-value-as

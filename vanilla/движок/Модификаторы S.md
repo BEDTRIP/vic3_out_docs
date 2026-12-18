@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Модификаторы S — 877, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Модификаторы S — 877, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Модификаторы S
 
-Из дампа `modifiers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `modifiers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **ship_accuracy_add** — Меткость · Повышение или снижение вероятности того, что корабль при атаке попадёт в цель. · mask: ship ^m-ship-accuracy-add
 - **ship_accuracy_mult** — Меткость · Повышение или снижение вероятности того, что корабль при атаке попадёт в цель. · mask: ship ^m-ship-accuracy-mult

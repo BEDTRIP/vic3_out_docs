@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры M — 47, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры M — 47, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры M
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **market_access** — Checks the market access of the scoped state Reads gamestate for all scopes. · `market_access > 0.8 Traits: <, <=, =, !=, >, >=` · supported scopes: state ^t-market-access
 - **market_consumption_share** — Compare fraction of scope market consumption coming from target country Reads gamestate for all scopes. · `market_consumption_share = { target = <country scope> goods = key (optional), value > 0.5 } Traits: <, <=, =, !=, >, >=` · supported scopes: market ^t-market-consumption-share

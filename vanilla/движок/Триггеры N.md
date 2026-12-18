@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры N — 38, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры N — 38, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры N
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **nand** — a negated AND trigger · supported scopes: none ^t-nand
 - **nationalization_cost** — Compares the total cost of nationalizing all buildings in scope country owned by the government or pops of target country Reads gamestate for all scopes. · `nationalization_cost = { target = scope:other_country value > 100000 } Traits: <, <=, =, !=, >, >=` · supported scopes: country ^t-nationalization-cost

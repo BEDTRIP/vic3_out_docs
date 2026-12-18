@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Модификаторы U — 64, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Модификаторы U — 64, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Модификаторы U
 
-Из дампа `modifiers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `modifiers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **unit_army_defense_add** — к защите армии · Защита подразделения (только армия) · mask: unit ^m-unit-army-defense-add
 - **unit_army_defense_mult** — к защите армии · Защита подразделения (только армия) · mask: unit ^m-unit-army-defense-mult

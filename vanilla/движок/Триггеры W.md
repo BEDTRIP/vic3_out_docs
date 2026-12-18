@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры W — 24, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры W — 24, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры W
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **war_duration_months** — Number of months the scoped war has lasted Reads gamestate for all scopes. · `scope:war = { war_duration_months > 12 } Traits: <, <=, =, !=, >, >=` · supported scopes: war ^t-war-duration-months
 - **war_goal_time_ramp** — How much of their full weight war-goal-driven war support factors currently carry, from zero early in the war to one once it is old Reads gamestate for all scopes. · `war_goal_time_ramp > 0.5 Traits: <, <=, =, !=, >, >=` · supported scopes: war ^t-war-goal-time-ramp

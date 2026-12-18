@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Триггеры I — 253, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Триггеры I — 253, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Триггеры I
 
-Из дампа `triggers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `triggers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **ig_approval** — Compare to scoped interest group approval Usages: ig_approval > 2, ig_approval < happy Reads gamestate for all scopes. · `Traits: <, <=, =, !=, >, >=` · supported scopes: interest_group ^t-ig-approval
 - **ig_clout** — Compare to scoped interest group's clout Reads gamestate for all scopes. · `ig_clout >= 0.2 Traits: <, <=, =, !=, >, >=` · supported scopes: interest_group ^t-ig-clout

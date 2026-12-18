@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты C — 68, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты C — 68, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты C
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **call_election** — Sets the next election date for country in N months } · `call_election = { months = 6` · supported scopes: country ^e-call-election
 - **cancel_enactment** — Stops enacting the country's currently enacting law · `cancel_enactment = yes` · supported scopes: country ^e-cancel-enactment

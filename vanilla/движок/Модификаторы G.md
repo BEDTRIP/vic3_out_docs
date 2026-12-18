@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Модификаторы G — 270, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Модификаторы G — 270, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Модификаторы G
 
-Из дампа `modifiers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `modifiers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **goods_input_aeroplanes_add** — Потребление aeroplanes! аэропланов · Количество aeroplanes! аэропланов, потребляемых сооружениями. · mask: goods ^m-goods-input-aeroplanes-add
 - **goods_input_aeroplanes_mult** — mask: goods ^m-goods-input-aeroplanes-mult

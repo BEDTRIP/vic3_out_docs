@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты U — 4, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты U — 4, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты U
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **unassign_from_formation** — Unassigns the scoped commander from their formation · `unassign_from_formation = yes` · supported scopes: character ^e-unassign-from-formation
 - **unset_available_for_autonomous_investment** — Sets a building type as unavailable for autonomous investment in the current scoped State · `unset_available_for_autonomous_investment = building type scope` · value type: common/buildings · supported scopes: state · supported targets: building_type ^e-unset-available-for-autonomous-investment

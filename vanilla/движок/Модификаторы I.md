@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Модификаторы I — 80, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Модификаторы I — 80, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Модификаторы I
 
-Из дампа `modifiers.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `modifiers.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **interest_group_amenability_add** — Сговорчивость заинтересованной группы · Бонус или штраф к сговорчивости заинтересованной группы. · mask: interest_group ^m-interest-group-amenability-add
 - **interest_group_approval_add** — к одобрению заинтересованной группы · Бонус или штраф к одобрению заинтересованной группы. · mask: interest_group ^m-interest-group-approval-add

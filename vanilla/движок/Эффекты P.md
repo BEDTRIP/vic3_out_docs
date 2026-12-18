@@ -1,6 +1,6 @@
 ---
 type: reference
-description: "Справочник движка Victoria 3 1.15.2: Эффекты P — 6, из дампа script_docs"
+description: "Справочник движка Victoria 3 1.15.3: Эффекты P — 6, из дампа script_docs"
 project: vic3
 audience: agent
 source: vanilla
@@ -9,7 +9,7 @@ generated: "v3 graph engine"
 ---
 # Эффекты P
 
-Из дампа `effects.log` (2026-11-20; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
+Из дампа `effects.log` (2026-12-18; копия — `дамп/`). Генерат `v3 graph engine`: руками не править; дамп снят с набором модов — записи модов в нём тоже есть.
 
 - **place_character_in_void** — Banishes a character to the void, duration is how long character is kept before being deleted · `place_character_in_void = months` · supported scopes: character ^e-place-character-in-void
 - **play_as** — Change which country scoped country's player will play as · `play_as = <scope>` · supported scopes: country · supported targets: country ^e-play-as
