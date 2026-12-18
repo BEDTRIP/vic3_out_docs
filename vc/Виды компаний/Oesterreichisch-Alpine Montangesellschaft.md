@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Oesterreichisch-Alpine Montangesellschaft» — VC 1.15.2, `company_oesterreichisch_alpine_montangesellschaft`"
+description: "Вид компании «Oesterreichisch-Alpine Montangesellschaft» — VC 1.15.3, `company_oesterreichisch_alpine_montangesellschaft`"
 project: vic3
 audience: agent
 source: vc
@@ -19,9 +19,9 @@ replaces: "[[vanilla/Виды компаний/Oesterreichisch-Alpine Montangese
 
 - **building_types**: изменено
 - **extension_building_types**: изменено
-- **possible_prestige_goods**: добавлено
 - **possible**: изменено
 - **prosperity_modifier**: изменено
+- **prestige_goods_trigger**: убрано
 - **ai_will_do**: убрано
 - **ai_construction_targets**: убрано
 

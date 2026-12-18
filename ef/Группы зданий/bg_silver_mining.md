@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа зданий «bg_silver_mining» — E&F 1.13, `bg_silver_mining`"
+description: "Группа зданий «bg_silver_mining» — E&F 1.15.3, `bg_silver_mining`"
 project: vic3
 audience: agent
 source: ef

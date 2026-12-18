@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Financial Centre» — E&F 1.13, `building_financial_centre`"
+description: "Здание «Financial Centre» — E&F 1.15.3, `building_financial_centre`"
 project: vic3
 audience: agent
 source: ef

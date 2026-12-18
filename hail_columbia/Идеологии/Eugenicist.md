@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Eugenicist» — Hail Columbia 1.15.2, `ideology_usfp_eugenicist`"
+description: "Идеология «Eugenicist» — Hail Columbia 1.15.3, `ideology_usfp_eugenicist`"
 project: vic3
 audience: agent
 source: hail_columbia

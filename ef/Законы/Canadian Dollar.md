@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Canadian Dollar» — E&F 1.13, `law_dollar_canadian_dollar_currency`"
+description: "Закон «Canadian Dollar» — E&F 1.15.3, `law_dollar_canadian_dollar_currency`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Export Profit (in Gold)» — подсказка-понятие Victoria 3 1.13 (`concept_export_value`)"
+description: "Термин мода E&F «Export Profit (in Gold)» — подсказка-понятие Victoria 3 1.15.3 (`concept_export_value`)"
 project: vic3
 audience: agent
 source: ef
@@ -11,4 +11,4 @@ key: concept_export_value
 ---
 # Export Profit (in Gold)
 
-_Описания в игре нет._
+Export Profit (in gold) is the totality of what you sell in the foreign market. You sell these goods in gold and not with a national currency (the modern notion of selling foreign goods in national currency dates from the 1970s and the end of the Bretton Woods system).

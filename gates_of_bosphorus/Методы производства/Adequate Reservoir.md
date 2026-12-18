@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Adequate Reservoir» — Gates of Bosphorus 1.15.2, `pm_gbbf_adequate_reservior`"
+description: "Метод производства «Adequate Reservoir» — Gates of Bosphorus 1.15.3, `pm_gbbf_adequate_reservior`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Adequate Reservoir
 
-Метод производства · `pm_gbbf_adequate_reservior` · `common/production_methods/gbbf_07_government_methods.txt:328`
+Метод производства · `pm_gbbf_adequate_reservior` · `common/production_methods/gbbf_07_government_methods.txt:417`
 
 ## Поля
 

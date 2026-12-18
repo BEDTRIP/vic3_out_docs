@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Bonds Exchange» — E&F 1.13, `pm_bond_exchange`"
+description: "Метод производства «Bonds Exchange» — E&F 1.15.3, `pm_bond_exchange`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Технология «Metalique Standard» — E&F 1.13, `metalique_standard`"
+description: "Технология «Metalique Standard» — E&F 1.15.3, `metalique_standard`"
 project: vic3
 audience: agent
 source: ef

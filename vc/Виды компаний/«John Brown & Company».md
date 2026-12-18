@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««John Brown & Company»» — VC 1.15.2, `company_john_brown`"
+description: "Вид компании ««John Brown & Company»» — VC 1.15.3, `company_john_brown`"
 project: vic3
 audience: agent
 source: vc
@@ -39,7 +39,7 @@ replaces: "[[vanilla/Виды компаний/«John Brown & Company»]]"
 - **possible**: скрипт, строки 4081–4091
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы G#^m-goods-output-steamers-mult|goods_output_steamers_mult]] = `0.15` → [[vanilla/Товары/Пароходы|Пароходы]]
-  - [[vanilla/движок/Модификаторы C#^m-country-ship-group-supply-ships-construction-efficiency-add|country_ship_group_supply_ships_construction_efficiency_add]] = `0.1`
+  - [[vanilla/движок/Модификаторы C#^m-country-ship-group-cruisers-construction-efficiency-add|country_ship_group_cruisers_construction_efficiency_add]] = `0.1`
   - [[vanilla/движок/Модификаторы C#^m-country-ship-group-capital-ships-construction-efficiency-add|country_ship_group_capital_ships_construction_efficiency_add]] = `0.1`
 - **ai_will_do**: скрипт, строки 4099–4105
 - **ai_construction_targets**: скрипт, строки 4107–4114

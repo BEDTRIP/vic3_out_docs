@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Ecuadorian Peso» — E&F 1.13, `law_peso_ecuadorian_peso_currency`"
+description: "Закон «Ecuadorian Peso» — E&F 1.15.3, `law_peso_ecuadorian_peso_currency`"
 project: vic3
 audience: agent
 source: ef

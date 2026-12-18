@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Icelandic Krona» — E&F 1.13, `law_krone_icelandic_krona_currency`"
+description: "Закон «Icelandic Krona» — E&F 1.15.3, `law_krone_icelandic_krona_currency`"
 project: vic3
 audience: agent
 source: ef

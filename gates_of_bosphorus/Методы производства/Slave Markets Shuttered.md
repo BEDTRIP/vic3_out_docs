@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Slave Markets Shuttered» — Gates of Bosphorus 1.15.2, `pm_gbbf_slave_market_shuttered`"
+description: "Метод производства «Slave Markets Shuttered» — Gates of Bosphorus 1.15.3, `pm_gbbf_slave_market_shuttered`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Slave Markets Shuttered
 
-Метод производства · `pm_gbbf_slave_market_shuttered` · `common/production_methods/gbbf_07_government_methods.txt:2`
+Метод производства · `pm_gbbf_slave_market_shuttered` · `common/production_methods/gbbf_07_government_methods.txt:91`
 
 ## Поля
 

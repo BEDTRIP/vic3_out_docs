@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Stabilimento Tecnico di Fiume» — ваниль 1.15.2, `company_stabilimento_tecnico_di_fiume`"
+description: "Вид компании «Stabilimento Tecnico di Fiume» — ваниль 1.15.3, `company_stabilimento_tecnico_di_fiume`"
 project: vic3
 audience: agent
 source: vanilla

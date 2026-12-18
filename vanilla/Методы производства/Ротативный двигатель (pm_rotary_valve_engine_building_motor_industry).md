@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Ротативный двигатель (pm_rotary_valve_engine_building_motor_industry)» — ваниль 1.15.2, `pm_rotary_valve_engine_building_motor_industry`"
+description: "Метод производства «Ротативный двигатель (pm_rotary_valve_engine_building_motor_industry)» — ваниль 1.15.3, `pm_rotary_valve_engine_building_motor_industry`"
 project: vic3
 audience: agent
 source: vanilla

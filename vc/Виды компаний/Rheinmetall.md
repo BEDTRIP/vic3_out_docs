@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Rheinmetall» — VC 1.15.2, `company_rheinmetall`"
+description: "Вид компании «Rheinmetall» — VC 1.15.3, `company_rheinmetall`"
 project: vic3
 audience: agent
 source: vc
@@ -19,6 +19,7 @@ replaces: "[[vanilla/Виды компаний/Rheinmetall]]"
 
 - **extension_building_types**: изменено
 - **possible_prestige_goods**: изменено
+- **potential**: изменено
 - **possible**: изменено
 - **prosperity_modifier**: изменено
 - **ai_construction_targets**: изменено
@@ -39,7 +40,7 @@ replaces: "[[vanilla/Виды компаний/Rheinmetall]]"
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы U#^m-unit-combat-unit-type-siege-artillery-offense-mult|unit_combat_unit_type_siege_artillery_offense_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы U#^m-unit-combat-unit-type-shrapnel-artillery-offense-mult|unit_combat_unit_type_shrapnel_artillery_offense_mult]] = `0.1`
-  - [[vanilla/движок/Модификаторы G#^m-goods-output-steel-mult|goods_output_steel_mult]] = `0.05` → [[vanilla/Товары/Сталь|Сталь]]
+  - [[vanilla/движок/Модификаторы G#^m-goods-output-steel-mult|goods_output_steel_mult]] = `0.1` → [[vanilla/Товары/Сталь|Сталь]]
 - **ai_will_do**: скрипт, строки 376–385
 - **ai_construction_targets**: скрипт, строки 387–418
 - **ai_weight**: скрипт, строки 420–422

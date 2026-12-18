@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Picks and Shovels» — E&F 1.13, `pm_picks_and_shovels_building_silver_mine`"
+description: "Метод производства «Picks and Shovels» — E&F 1.15.3, `pm_picks_and_shovels_building_silver_mine`"
 project: vic3
 audience: agent
 source: ef

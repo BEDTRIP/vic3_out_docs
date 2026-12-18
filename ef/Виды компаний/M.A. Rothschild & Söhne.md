@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «M.A. Rothschild & Söhne» — E&F 1.13, `company_Rothschild_Bank_ger`"
+description: "Вид компании «M.A. Rothschild & Söhne» — E&F 1.15.3, `company_Rothschild_Bank_ger`"
 project: vic3
 audience: agent
 source: ef

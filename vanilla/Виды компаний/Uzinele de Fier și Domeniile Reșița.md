@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Uzinele de Fier și Domeniile Reșița» — ваниль 1.15.2, `company_resita_works`"
+description: "Вид компании «Uzinele de Fier și Domeniile Reșița» — ваниль 1.15.3, `company_resita_works`"
 project: vic3
 audience: agent
 source: vanilla

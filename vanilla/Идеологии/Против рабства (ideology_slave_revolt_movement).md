@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Против рабства (ideology_slave_revolt_movement)» — ваниль 1.15.2, `ideology_slave_revolt_movement`"
+description: "Идеология «Против рабства (ideology_slave_revolt_movement)» — ваниль 1.15.3, `ideology_slave_revolt_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Против рабства (ideology_slave_revolt_movement)
 
-Идеология · `ideology_slave_revolt_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1884`
+Идеология · `ideology_slave_revolt_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1891`
 
 ## Поля
 

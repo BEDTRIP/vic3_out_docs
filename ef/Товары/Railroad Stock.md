@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Товар «Railroad Stock» — E&F 1.13, `railroad_stock`"
+description: "Товар «Railroad Stock» — E&F 1.15.3, `railroad_stock`"
 project: vic3
 audience: agent
 source: ef

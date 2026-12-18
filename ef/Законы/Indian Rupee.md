@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Indian Rupee» — E&F 1.13, `law_rupee_indian_rupee_currency`"
+description: "Закон «Indian Rupee» — E&F 1.15.3, `law_rupee_indian_rupee_currency`"
 project: vic3
 audience: agent
 source: ef

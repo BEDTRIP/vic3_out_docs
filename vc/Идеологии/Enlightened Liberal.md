@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Enlightened Liberal» — VC 1.15.2, `ideology_enlightlism`"
+description: "Идеология «Enlightened Liberal» — VC 1.15.3, `ideology_enlightlism`"
 project: vic3
 audience: agent
 source: vc

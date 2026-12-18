@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Private Credit Floor» — подсказка-понятие Victoria 3 1.13 (`concept_private_credit_floor`)"
+description: "Термин мода E&F «Private Credit Floor» — подсказка-понятие Victoria 3 1.15.3 (`concept_private_credit_floor`)"
 project: vic3
 audience: agent
 source: ef

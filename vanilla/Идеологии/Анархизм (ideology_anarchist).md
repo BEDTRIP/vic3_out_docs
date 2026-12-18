@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Анархизм (ideology_anarchist)» — ваниль 1.15.2, `ideology_anarchist`"
+description: "Идеология «Анархизм (ideology_anarchist)» — ваниль 1.15.3, `ideology_anarchist`"
 project: vic3
 audience: agent
 source: vanilla

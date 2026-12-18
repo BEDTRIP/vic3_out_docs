@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «An Army With a State» — VC 1.15.2, `ig_trait_army_hasastate`"
+description: "Черта группы интересов «An Army With a State» — VC 1.15.3, `ig_trait_army_hasastate`"
 project: vic3
 audience: agent
 source: vc

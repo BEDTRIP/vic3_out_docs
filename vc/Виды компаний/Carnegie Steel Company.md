@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Carnegie Steel Company» — VC 1.15.2, `company_us_steel`"
+description: "Вид компании «Carnegie Steel Company» — VC 1.15.3, `company_us_steel`"
 project: vic3
 audience: agent
 source: vc

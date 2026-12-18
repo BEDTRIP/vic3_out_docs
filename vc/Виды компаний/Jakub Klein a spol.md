@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Jakub Klein a spol» — VC 1.15.2, `company_jakub_klein`"
+description: "Вид компании «Jakub Klein a spol» — VC 1.15.3, `company_jakub_klein`"
 project: vic3
 audience: agent
 source: vc
@@ -17,9 +17,9 @@ replaces: "[[vanilla/Виды компаний/Jakub Klein a spol]]"
 
 ## Отличия от ваниль
 
-- **possible_prestige_goods**: добавлено
 - **attainable**: изменено
 - **prosperity_modifier**: изменено
+- **prestige_goods_trigger**: убрано
 - **ai_will_do**: убрано
 - **ai_construction_targets**: убрано
 

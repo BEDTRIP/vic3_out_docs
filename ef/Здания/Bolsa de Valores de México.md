@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Bolsa de Valores de México» — E&F 1.13, `building_financial_centre_mex`"
+description: "Здание «Bolsa de Valores de México» — E&F 1.15.3, `building_financial_centre_mex`"
 project: vic3
 audience: agent
 source: ef

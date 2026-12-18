@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Manufacture d'armes de Saint-Étienne»» — VC 1.15.2, `company_saint_etienne`"
+description: "Вид компании ««Manufacture d'armes de Saint-Étienne»» — VC 1.15.3, `company_saint_etienne`"
 project: vic3
 audience: agent
 source: vc
@@ -21,6 +21,7 @@ replaces: "[[vanilla/Виды компаний/«Manufacture d'armes de Saint-É
 - **prosperity_modifier**: изменено
 - **ai_will_do**: изменено
 - **ai_weight**: изменено
+- **category**: убрано
 
 ## Поля
 

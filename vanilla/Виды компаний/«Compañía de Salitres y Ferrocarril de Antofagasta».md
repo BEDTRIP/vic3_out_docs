@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Compañía de Salitres y Ferrocarril de Antofagasta»» — ваниль 1.15.2, `company_csfa`"
+description: "Вид компании ««Compañía de Salitres y Ferrocarril de Antofagasta»» — ваниль 1.15.3, `company_csfa`"
 project: vic3
 audience: agent
 source: vanilla

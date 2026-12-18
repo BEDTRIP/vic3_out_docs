@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Private Construction» — E&F 1.13, `company_private_construction`"
+description: "Вид компании «Private Construction» — E&F 1.15.3, `company_private_construction`"
 project: vic3
 audience: agent
 source: ef

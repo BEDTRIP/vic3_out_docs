@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Accommodationist» — Hail Columbia 1.15.2, `ideology_usfp_accomodationist`"
+description: "Идеология «Accommodationist» — Hail Columbia 1.15.3, `ideology_usfp_accomodationist`"
 project: vic3
 audience: agent
 source: hail_columbia

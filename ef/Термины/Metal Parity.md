@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Metal Parity» — подсказка-понятие Victoria 3 1.13 (`concept_money_value_target_real`)"
+description: "Термин мода E&F «Metal Parity» — подсказка-понятие Victoria 3 1.15.3 (`concept_money_value_target_real`)"
 project: vic3
 audience: agent
 source: ef

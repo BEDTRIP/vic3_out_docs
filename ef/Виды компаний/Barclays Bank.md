@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Barclays Bank» — E&F 1.13, `company_barclaysBank`"
+description: "Вид компании «Barclays Bank» — E&F 1.15.3, `company_barclaysBank`"
 project: vic3
 audience: agent
 source: ef

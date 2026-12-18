@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Explosives» — E&F 1.13, `pmg_explosives_building_silver_mine`"
+description: "Группа методов производства «Explosives» — E&F 1.15.3, `pmg_explosives_building_silver_mine`"
 project: vic3
 audience: agent
 source: ef

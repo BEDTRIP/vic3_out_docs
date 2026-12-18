@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Nicaraguan Cordoba» — E&F 1.13, `law_peso_nicaraguan_cordoba_currency`"
+description: "Закон «Nicaraguan Cordoba» — E&F 1.15.3, `law_peso_nicaraguan_cordoba_currency`"
 project: vic3
 audience: agent
 source: ef

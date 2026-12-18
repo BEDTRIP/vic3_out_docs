@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Colonial Bank of Australia» — E&F 1.13, `company_ColonialBankOfAustralia`"
+description: "Вид компании «Colonial Bank of Australia» — E&F 1.15.3, `company_ColonialBankOfAustralia`"
 project: vic3
 audience: agent
 source: ef

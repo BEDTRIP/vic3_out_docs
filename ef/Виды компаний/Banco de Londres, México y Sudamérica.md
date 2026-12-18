@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco de Londres, México y Sudamérica» — E&F 1.13, `company_bancodelondresmexico`"
+description: "Вид компании «Banco de Londres, México y Sudamérica» — E&F 1.15.3, `company_bancodelondresmexico`"
 project: vic3
 audience: agent
 source: ef

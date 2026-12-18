@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Inflation Genrated» — подсказка-понятие Victoria 3 1.13 (`concept_inflation_genrated`)"
+description: "Термин мода E&F «Inflation Genrated» — подсказка-понятие Victoria 3 1.15.3 (`concept_inflation_genrated`)"
 project: vic3
 audience: agent
 source: ef

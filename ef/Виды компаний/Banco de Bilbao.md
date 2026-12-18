@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco de Bilbao» — E&F 1.13, `company_BancoDeBilbao`"
+description: "Вид компании «Banco de Bilbao» — E&F 1.15.3, `company_BancoDeBilbao`"
 project: vic3
 audience: agent
 source: ef

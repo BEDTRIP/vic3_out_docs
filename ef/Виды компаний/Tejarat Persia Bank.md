@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Tejarat Persia Bank» — E&F 1.13, `company_BankTejaratPersia`"
+description: "Вид компании «Tejarat Persia Bank» — E&F 1.15.3, `company_BankTejaratPersia`"
 project: vic3
 audience: agent
 source: ef

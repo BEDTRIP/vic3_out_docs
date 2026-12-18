@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Florin» — E&F 1.13, `law_gulden_florin_currency`"
+description: "Закон «Florin» — E&F 1.15.3, `law_gulden_florin_currency`"
 project: vic3
 audience: agent
 source: ef

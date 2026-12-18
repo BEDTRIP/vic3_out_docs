@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Maximum Private Construction Sector Capacity» — подсказка-понятие Victoria 3 1.13 (`concept_maximum_pcs_capacity`)"
+description: "Термин мода E&F «Maximum Private Construction Sector Capacity» — подсказка-понятие Victoria 3 1.15.3 (`concept_maximum_pcs_capacity`)"
 project: vic3
 audience: agent
 source: ef

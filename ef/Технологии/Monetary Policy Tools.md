@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Технология «Monetary Policy Tools» — E&F 1.13, `monetary_policy_tools`"
+description: "Технология «Monetary Policy Tools» — E&F 1.15.3, `monetary_policy_tools`"
 project: vic3
 audience: agent
 source: ef

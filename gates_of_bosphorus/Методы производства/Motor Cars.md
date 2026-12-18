@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Motor Cars» — Gates of Bosphorus 1.15.2, `pm_gbbf_motor_cars`"
+description: "Метод производства «Motor Cars» — Gates of Bosphorus 1.15.3, `pm_gbbf_motor_cars`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Motor Cars
 
-Метод производства · `pm_gbbf_motor_cars` · `common/production_methods/gbbf_07_government_methods.txt:192`
+Метод производства · `pm_gbbf_motor_cars` · `common/production_methods/gbbf_07_government_methods.txt:281`
 
 ## Поля
 

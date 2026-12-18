@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Суверенизм (ideology_sovereignist_leader)» — ваниль 1.15.2, `ideology_sovereignist_leader`"
+description: "Идеология «Суверенизм (ideology_sovereignist_leader)» — ваниль 1.15.3, `ideology_sovereignist_leader`"
 project: vic3
 audience: agent
 source: vanilla

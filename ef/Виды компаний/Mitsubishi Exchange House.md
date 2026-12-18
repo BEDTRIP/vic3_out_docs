@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Mitsubishi Exchange House» — E&F 1.13, `company_Mitsubishiexchangehousebank`"
+description: "Вид компании «Mitsubishi Exchange House» — E&F 1.15.3, `company_Mitsubishiexchangehousebank`"
 project: vic3
 audience: agent
 source: ef

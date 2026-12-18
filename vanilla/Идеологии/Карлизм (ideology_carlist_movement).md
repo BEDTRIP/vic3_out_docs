@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Карлизм (ideology_carlist_movement)» — ваниль 1.15.2, `ideology_carlist_movement`"
+description: "Идеология «Карлизм (ideology_carlist_movement)» — ваниль 1.15.3, `ideology_carlist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Карлизм (ideology_carlist_movement)
 
-Идеология · `ideology_carlist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1668`
+Идеология · `ideology_carlist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1675`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Noda Shoyu Co. Ltd» — ваниль 1.15.2, `company_noda_shoyu`"
+description: "Вид компании «Noda Shoyu Co. Ltd» — ваниль 1.15.3, `company_noda_shoyu`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/company_types/00_companies_ep2.txt]
 ---
 # Noda Shoyu Co. Ltd
 
-Вид компании · `company_noda_shoyu` · `common/company_types/00_companies_ep2.txt:1280`
+Вид компании · `company_noda_shoyu` · `common/company_types/00_companies_ep2.txt:1287`
 
 ## Поля
 
@@ -23,12 +23,12 @@ paths: [.vanillaVIC3/common/company_types/00_companies_ep2.txt]
 - **building_types**: [[vanilla/Здания/Пищевые производства|Пищевые производства]]
 - **extension_building_types**: [[vanilla/Здания/Рисовые поля|Рисовые поля]], [[vanilla/Здания/Виноградники|Виноградники]]
 - **possible_prestige_goods**: `prestige_good_kikkoman_soy_sauce`
-- **potential**: скрипт, строки 1301–1304
-- **attainable**: скрипт, строки 1306–1314
-- **possible**: скрипт, строки 1316–1326
+- **potential**: скрипт, строки 1308–1311
+- **attainable**: скрипт, строки 1313–1321
+- **possible**: скрипт, строки 1323–1334
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы S#^m-state-mortality-mult|state_mortality_mult]] = `-0.05`
   - [[vanilla/движок/Модификаторы S#^m-state-assimilation-mult|state_assimilation_mult]] = `0.05`
-- **ai_will_do**: скрипт, строки 1333–1337
-- **ai_construction_targets**: скрипт, строки 1339–1346
-- **ai_weight**: скрипт, строки 1348–1350
+- **ai_will_do**: скрипт, строки 1341–1345
+- **ai_construction_targets**: скрипт, строки 1347–1354
+- **ai_weight**: скрипт, строки 1356–1358

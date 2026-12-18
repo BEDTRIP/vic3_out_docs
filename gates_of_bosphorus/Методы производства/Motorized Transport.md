@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Motorized Transport» — Gates of Bosphorus 1.15.2, `pm_gbbf_motor_carts`"
+description: "Метод производства «Motorized Transport» — Gates of Bosphorus 1.15.3, `pm_gbbf_motor_carts`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Motorized Transport
 
-Метод производства · `pm_gbbf_motor_carts` · `common/production_methods/gbbf_07_government_methods.txt:500`
+Метод производства · `pm_gbbf_motor_carts` · `common/production_methods/gbbf_07_government_methods.txt:589`
 
 ## Поля
 

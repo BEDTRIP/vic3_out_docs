@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Сверхбыстрое замораживание (pm_flash_freezing_building_whaling_station)» — ваниль 1.15.2, `pm_flash_freezing_building_whaling_station`"
+description: "Метод производства «Сверхбыстрое замораживание (pm_flash_freezing_building_whaling_station)» — ваниль 1.15.3, `pm_flash_freezing_building_whaling_station`"
 project: vic3
 audience: agent
 source: vanilla

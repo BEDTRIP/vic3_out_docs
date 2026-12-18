@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода Morgenröte «Опыт (Morgenröte)» — подсказка-понятие Victoria 3 1.15.2 (`concept_academics_experience`)"
+description: "Термин мода Morgenröte «Опыт (Morgenröte)» — подсказка-понятие Victoria 3 1.15.3 (`concept_academics_experience`)"
 project: vic3
 audience: agent
 source: morgenrote

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Avret Pazarları» — Gates of Bosphorus 1.15.2, `gbbf_building_avret_pazarlari`"
+description: "Здание «Avret Pazarları» — Gates of Bosphorus 1.15.3, `gbbf_building_avret_pazarlari`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/buildings/gbbf_07_buildings_government
 ---
 # Avret Pazarları
 
-Здание · `gbbf_building_avret_pazarlari` · `common/buildings/gbbf_07_buildings_government.txt:1`
+Здание · `gbbf_building_avret_pazarlari` · `common/buildings/gbbf_07_buildings_government.txt:29`
 
 ## Поля
 
@@ -25,6 +25,6 @@ paths: [for addon/gatesofbosphorus/common/buildings/gbbf_07_buildings_government
 - **unique**: `yes`
 - **production_method_groups**: [[gates_of_bosphorus/Группы методов/Avret Pazarları|Avret Pazarları]]
 - **required_construction**: `construction_cost_monument`
-- **can_build_government**: скрипт, строки 17–19
-- **can_build_private**: скрипт, строки 21–23
+- **can_build_government**: скрипт, строки 45–47
+- **can_build_private**: скрипт, строки 49–51
 - **ai_value**: `0`

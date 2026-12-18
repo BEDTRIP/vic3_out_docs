@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Central del Uruguay» — E&F 1.13, `company_BancoCentralDelUruguay`"
+description: "Вид компании «Banco Central del Uruguay» — E&F 1.15.3, `company_BancoCentralDelUruguay`"
 project: vic3
 audience: agent
 source: ef

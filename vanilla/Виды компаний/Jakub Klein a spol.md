@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Jakub Klein a spol» — ваниль 1.15.2, `company_jakub_klein`"
+description: "Вид компании «Jakub Klein a spol» — ваниль 1.15.3, `company_jakub_klein`"
 project: vic3
 audience: agent
 source: vanilla
@@ -21,12 +21,14 @@ paths: [.vanillaVIC3/common/company_types/00_companies_ip3.txt]
 - **flavored_company**: `yes`
 - **building_types**: [[vanilla/Здания/Лесозаготовки|Лесозаготовки]], [[vanilla/Здания/Бумажные фабрики|Бумажные фабрики]]
 - **extension_building_types**: [[vanilla/Здания/Заводы удобрений|Заводы удобрений]]
-- **potential**: скрипт, строки 338–340
-- **attainable**: скрипт, строки 342–350
-- **possible**: скрипт, строки 352–364
+- **possible_prestige_goods**: `prestige_good_generic_paper`
+- **prestige_goods_trigger**: скрипт, строки 342–347
+- **potential**: скрипт, строки 349–351
+- **attainable**: скрипт, строки 353–361
+- **possible**: скрипт, строки 363–375
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы B#^m-building-paper-mill-throughput-add|building_paper_mill_throughput_add]] = `0.1` → [[vanilla/Здания/Бумажные фабрики|Бумажные фабрики]]
   - [[vanilla/движок/Модификаторы B#^m-building-group-bg-agriculture-throughput-add|building_group_bg_agriculture_throughput_add]] = `0.05`
-- **ai_will_do**: скрипт, строки 371–376
-- **ai_construction_targets**: скрипт, строки 378–391
-- **ai_weight**: скрипт, строки 393–395
+- **ai_will_do**: скрипт, строки 382–387
+- **ai_construction_targets**: скрипт, строки 389–402
+- **ai_weight**: скрипт, строки 404–406

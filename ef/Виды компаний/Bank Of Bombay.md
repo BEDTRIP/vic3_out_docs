@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Bank Of Bombay» — E&F 1.13, `company_BankOfBombay`"
+description: "Вид компании «Bank Of Bombay» — E&F 1.15.3, `company_BankOfBombay`"
 project: vic3
 audience: agent
 source: ef

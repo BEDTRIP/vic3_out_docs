@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «National Bank of Australia» — E&F 1.13, `company_NationalBankOfAustralia`"
+description: "Вид компании «National Bank of Australia» — E&F 1.15.3, `company_NationalBankOfAustralia`"
 project: vic3
 audience: agent
 source: ef

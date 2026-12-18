@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Радикализм (ideology_radical_movement)» — ваниль 1.15.2, `ideology_radical_movement`"
+description: "Идеология «Радикализм (ideology_radical_movement)» — ваниль 1.15.3, `ideology_radical_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Радикализм (ideology_radical_movement)
 
-Идеология · `ideology_radical_movement` · `common/ideologies/03_ig_ideologies_movement.txt:801`
+Идеология · `ideology_radical_movement` · `common/ideologies/03_ig_ideologies_movement.txt:808`
 
 ## Поля
 

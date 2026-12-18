@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Large Monetary Policy» — E&F 1.13, `law_large_monetary_policy`"
+description: "Закон «Large Monetary Policy» — E&F 1.15.3, `law_large_monetary_policy`"
 project: vic3
 audience: agent
 source: ef

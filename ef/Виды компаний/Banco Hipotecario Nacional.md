@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Hipotecario Nacional» — E&F 1.13, `company_BancoHipotecarioNacional`"
+description: "Вид компании «Banco Hipotecario Nacional» — E&F 1.15.3, `company_BancoHipotecarioNacional`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «White Star Line» — ваниль 1.15.2, `company_white_star_line`"
+description: "Вид компании «White Star Line» — ваниль 1.15.3, `company_white_star_line`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/company_types/00_companies_ep2.txt]
 ---
 # White Star Line
 
-Вид компании · `company_white_star_line` · `common/company_types/00_companies_ep2.txt:1206`
+Вид компании · `company_white_star_line` · `common/company_types/00_companies_ep2.txt:1212`
 
 ## Поля
 
@@ -23,12 +23,12 @@ paths: [.vanillaVIC3/common/company_types/00_companies_ep2.txt]
 - **building_types**: [[vanilla/Здания/Порты|Порты]]
 - **extension_building_types**: [[vanilla/Здания/Верфи|Верфи]]
 - **possible_prestige_goods**: `prestige_good_white_star_liners`
-- **potential**: скрипт, строки 1226–1229
-- **attainable**: скрипт, строки 1231–1237
-- **possible**: скрипт, строки 1239–1249
-- **ai_will_do**: скрипт, строки 1251–1258
-- **ai_construction_targets**: скрипт, строки 1260–1267
+- **potential**: скрипт, строки 1232–1235
+- **attainable**: скрипт, строки 1237–1243
+- **possible**: скрипт, строки 1245–1256
+- **ai_will_do**: скрипт, строки 1258–1265
+- **ai_construction_targets**: скрипт, строки 1267–1274
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы S#^m-state-migration-pull-mult|state_migration_pull_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы S#^m-state-trade-advantage-mult|state_trade_advantage_mult]] = `0.15`
-- **ai_weight**: скрипт, строки 1274–1276
+- **ai_weight**: скрипт, строки 1281–1283

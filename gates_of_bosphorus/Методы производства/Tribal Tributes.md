@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Tribal Tributes» — Gates of Bosphorus 1.15.2, `pm_gbbf_sahara_tributes`"
+description: "Метод производства «Tribal Tributes» — Gates of Bosphorus 1.15.3, `pm_gbbf_sahara_tributes`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Tribal Tributes
 
-Метод производства · `pm_gbbf_sahara_tributes` · `common/production_methods/gbbf_07_government_methods.txt:525`
+Метод производства · `pm_gbbf_sahara_tributes` · `common/production_methods/gbbf_07_government_methods.txt:614`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «LTBR» — подсказка-понятие Victoria 3 1.13 (`concept_base_interest_value_10Y_s`)"
+description: "Термин мода E&F «LTBR» — подсказка-понятие Victoria 3 1.15.3 (`concept_base_interest_value_10Y_s`)"
 project: vic3
 audience: agent
 source: ef

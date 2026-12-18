@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Илюстрадо (ideology_ilustrado)» — ваниль 1.15.2, `ideology_ilustrado`"
+description: "Идеология «Илюстрадо (ideology_ilustrado)» — ваниль 1.15.3, `ideology_ilustrado`"
 project: vic3
 audience: agent
 source: vanilla
@@ -26,7 +26,6 @@ paths: [.vanillaVIC3/common/ideologies/00_ig_ideologies_flavored.txt]
   - [[vanilla/Законы/Подданство|Подданство]] = `neutral`
 - **lawgroup_internal_security**:
   - [[vanilla/Законы/Гарантия свобод|Гарантия свобод]] = `approve`
-  - [[vanilla/Законы/Национальная гвардия|Национальная гвардия]] = `neutral`
   - [[vanilla/Законы/Отсутствие внутренних дел|Отсутствие внутренних дел]] = `neutral`
   - [[vanilla/Законы/Национальная гвардия|Национальная гвардия]] = `disapprove`
   - [[vanilla/Законы/Тайная полиция|Тайная полиция]] = `strongly_disapprove`

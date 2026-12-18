@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа зданий «bg_ef_private_construction» — E&F 1.13, `bg_ef_private_construction`"
+description: "Группа зданий «bg_ef_private_construction» — E&F 1.15.3, `bg_ef_private_construction`"
 project: vic3
 audience: agent
 source: ef

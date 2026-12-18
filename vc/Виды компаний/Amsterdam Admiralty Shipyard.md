@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Amsterdam Admiralty Shipyard» — VC 1.15.2, `company_admiralty_rijkswerf`"
+description: "Вид компании «Amsterdam Admiralty Shipyard» — VC 1.15.3, `company_admiralty_rijkswerf`"
 project: vic3
 audience: agent
 source: vc
@@ -12,7 +12,7 @@ paths: [VC/common/company_types/joi_companies.txt]
 ---
 # Amsterdam Admiralty Shipyard
 
-Вид компании · `company_admiralty_rijkswerf` · `common/company_types/joi_companies.txt:6887`
+Вид компании · `company_admiralty_rijkswerf` · `common/company_types/joi_companies.txt:6886`
 
 ## Поля
 
@@ -24,13 +24,13 @@ paths: [VC/common/company_types/joi_companies.txt]
 - **building_types**: [[vanilla/Здания/Порты|Порты]], [[vc/Здания/Верфи|Верфи]]
 - **extension_building_types**: [[vc/Здания/Артиллерийские заводы|Артиллерийские заводы]]
 - **possible_prestige_goods**: `prestige_good_generic_merchant_marine`
-- **potential**: скрипт, строки 6910–6916
-- **attainable**: скрипт, строки 6918–6924
-- **possible**: скрипт, строки 6926–6936
+- **potential**: скрипт, строки 6909–6915
+- **attainable**: скрипт, строки 6917–6923
+- **possible**: скрипт, строки 6925–6935
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы S#^m-ship-armor-mult|ship_armor_mult]] = `0.05`
   - [[vanilla/движок/Модификаторы S#^m-ship-detection-mult|ship_detection_mult]] = `0.05`
   - [[vanilla/движок/Модификаторы C#^m-country-ship-construction-efficiency-add|country_ship_construction_efficiency_add]] = `0.1`
-- **ai_will_do**: скрипт, строки 6944–6949
-- **ai_construction_targets**: скрипт, строки 6951–6958
-- **ai_weight**: скрипт, строки 6961–6963
+- **ai_will_do**: скрипт, строки 6943–6948
+- **ai_construction_targets**: скрипт, строки 6950–6957
+- **ai_weight**: скрипт, строки 6960–6962

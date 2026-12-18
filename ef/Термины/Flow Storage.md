@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Flow Storage» — подсказка-понятие Victoria 3 1.13 (`concept_flow_storage`)"
+description: "Термин мода E&F «Flow Storage» — подсказка-понятие Victoria 3 1.15.3 (`concept_flow_storage`)"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Imperial Reformer» — VC 1.15.2, `ideology_imperial_reformer_leader`"
+description: "Идеология «Imperial Reformer» — VC 1.15.3, `ideology_imperial_reformer_leader`"
 project: vic3
 audience: agent
 source: vc

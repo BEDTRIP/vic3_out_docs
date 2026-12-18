@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Модернизатор (ideology_modernizer_movement_1)» — ваниль 1.15.2, `ideology_modernizer_movement_1`"
+description: "Идеология «Модернизатор (ideology_modernizer_movement_1)» — ваниль 1.15.3, `ideology_modernizer_movement_1`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Модернизатор (ideology_modernizer_movement_1)
 
-Идеология · `ideology_modernizer_movement_1` · `common/ideologies/03_ig_ideologies_movement.txt:995`
+Идеология · `ideology_modernizer_movement_1` · `common/ideologies/03_ig_ideologies_movement.txt:1002`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Jusighoesa joheung-eunhaeng» — E&F 1.13, `company_ChohungBank`"
+description: "Вид компании «Jusighoesa joheung-eunhaeng» — E&F 1.15.3, `company_ChohungBank`"
 project: vic3
 audience: agent
 source: ef

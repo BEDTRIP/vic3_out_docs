@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Börse zu Berlin» — E&F 1.13, `building_financial_centre_pru`"
+description: "Здание «Börse zu Berlin» — E&F 1.15.3, `building_financial_centre_pru`"
 project: vic3
 audience: agent
 source: ef

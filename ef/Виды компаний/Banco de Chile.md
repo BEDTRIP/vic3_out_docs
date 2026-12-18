@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco de Chile» — E&F 1.13, `company_BancoDeChile`"
+description: "Вид компании «Banco de Chile» — E&F 1.15.3, `company_BancoDeChile`"
 project: vic3
 audience: agent
 source: ef

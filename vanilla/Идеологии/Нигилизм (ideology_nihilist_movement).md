@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Нигилизм (ideology_nihilist_movement)» — ваниль 1.15.2, `ideology_nihilist_movement`"
+description: "Идеология «Нигилизм (ideology_nihilist_movement)» — ваниль 1.15.3, `ideology_nihilist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Нигилизм (ideology_nihilist_movement)
 
-Идеология · `ideology_nihilist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:859`
+Идеология · `ideology_nihilist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:866`
 
 ## Поля
 

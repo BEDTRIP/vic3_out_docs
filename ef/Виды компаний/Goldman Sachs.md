@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Goldman Sachs» — E&F 1.13, `company_BankGoldmanSachs`"
+description: "Вид компании «Goldman Sachs» — E&F 1.15.3, `company_BankGoldmanSachs`"
 project: vic3
 audience: agent
 source: ef

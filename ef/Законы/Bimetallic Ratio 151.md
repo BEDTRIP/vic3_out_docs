@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Bimetallic Ratio 151» — E&F 1.13, `law_bimetallic_ratio_15`"
+description: "Закон «Bimetallic Ratio 151» — E&F 1.15.3, `law_bimetallic_ratio_15`"
 project: vic3
 audience: agent
 source: ef

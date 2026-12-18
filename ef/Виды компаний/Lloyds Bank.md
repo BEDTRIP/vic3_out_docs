@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Lloyds Bank» — E&F 1.13, `company_LloydsBank`"
+description: "Вид компании «Lloyds Bank» — E&F 1.15.3, `company_LloydsBank`"
 project: vic3
 audience: agent
 source: ef

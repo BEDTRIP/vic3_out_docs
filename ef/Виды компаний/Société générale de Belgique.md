@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Société générale de Belgique» — E&F 1.13, `company_SocieteGeneraledeBelgique`"
+description: "Вид компании «Société générale de Belgique» — E&F 1.15.3, `company_SocieteGeneraledeBelgique`"
 project: vic3
 audience: agent
 source: ef

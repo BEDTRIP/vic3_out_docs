@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Кирки и лопаты (pm_picks_and_shovels_building_copper_mine)» — ваниль 1.15.2, `pm_picks_and_shovels_building_copper_mine`"
+description: "Метод производства «Кирки и лопаты (pm_picks_and_shovels_building_copper_mine)» — ваниль 1.15.3, `pm_picks_and_shovels_building_copper_mine`"
 project: vic3
 audience: agent
 source: vanilla

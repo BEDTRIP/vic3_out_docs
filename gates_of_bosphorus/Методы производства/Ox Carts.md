@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Ox Carts» — Gates of Bosphorus 1.15.2, `pm_gbbf_ox_carts`"
+description: "Метод производства «Ox Carts» — Gates of Bosphorus 1.15.3, `pm_gbbf_ox_carts`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Ox Carts
 
-Метод производства · `pm_gbbf_ox_carts` · `common/production_methods/gbbf_07_government_methods.txt:141`
+Метод производства · `pm_gbbf_ox_carts` · `common/production_methods/gbbf_07_government_methods.txt:230`
 
 ## Поля
 

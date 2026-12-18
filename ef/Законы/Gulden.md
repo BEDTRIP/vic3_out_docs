@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Gulden» — E&F 1.13, `law_gulden_currency`"
+description: "Закон «Gulden» — E&F 1.15.3, `law_gulden_currency`"
 project: vic3
 audience: agent
 source: ef

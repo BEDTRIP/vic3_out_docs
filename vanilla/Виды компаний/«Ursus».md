@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Ursus»» — ваниль 1.15.2, `company_ursus`"
+description: "Вид компании ««Ursus»» — ваниль 1.15.3, `company_ursus`"
 project: vic3
 audience: agent
 source: vanilla

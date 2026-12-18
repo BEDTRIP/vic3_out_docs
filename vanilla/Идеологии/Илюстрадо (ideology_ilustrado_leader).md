@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Илюстрадо (ideology_ilustrado_leader)» — ваниль 1.15.2, `ideology_ilustrado_leader`"
+description: "Идеология «Илюстрадо (ideology_ilustrado_leader)» — ваниль 1.15.3, `ideology_ilustrado_leader`"
 project: vic3
 audience: agent
 source: vanilla

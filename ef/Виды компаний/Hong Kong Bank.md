@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Hong Kong Bank» — E&F 1.13, `company_BankHSBC`"
+description: "Вид компании «Hong Kong Bank» — E&F 1.15.3, `company_BankHSBC`"
 project: vic3
 audience: agent
 source: ef

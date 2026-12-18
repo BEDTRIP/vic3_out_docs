@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco de México» — E&F 1.13, `company_BancoDeMexico`"
+description: "Вид компании «Banco de México» — E&F 1.15.3, `company_BancoDeMexico`"
 project: vic3
 audience: agent
 source: ef

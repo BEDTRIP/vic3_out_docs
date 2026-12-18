@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Empire of Liberty» — Hail Columbia 1.15.2, `ideology_empire_of_liberty`"
+description: "Идеология «Empire of Liberty» — Hail Columbia 1.15.3, `ideology_empire_of_liberty`"
 project: vic3
 audience: agent
 source: hail_columbia

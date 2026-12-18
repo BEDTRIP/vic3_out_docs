@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Nacional de San Carlos» — E&F 1.13, `company_BankofSpain`"
+description: "Вид компании «Banco Nacional de San Carlos» — E&F 1.15.3, `company_BankofSpain`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Anglo Persian Bank» — E&F 1.13, `company_BankAngloPersian`"
+description: "Вид компании «Anglo Persian Bank» — E&F 1.15.3, `company_BankAngloPersian`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Silver Mine» — E&F 1.13, `building_silver_mine`"
+description: "Здание «Silver Mine» — E&F 1.15.3, `building_silver_mine`"
 project: vic3
 audience: agent
 source: ef

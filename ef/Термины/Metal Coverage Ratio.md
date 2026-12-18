@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Metal Coverage Ratio» — подсказка-понятие Victoria 3 1.13 (`concept_money_value_target`)"
+description: "Термин мода E&F «Metal Coverage Ratio» — подсказка-понятие Victoria 3 1.15.3 (`concept_money_value_target`)"
 project: vic3
 audience: agent
 source: ef

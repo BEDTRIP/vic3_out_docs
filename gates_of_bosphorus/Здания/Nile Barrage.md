@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Nile Barrage» — Gates of Bosphorus 1.15.2, `gbbf_building_nile_barrage`"
+description: "Здание «Nile Barrage» — Gates of Bosphorus 1.15.3, `gbbf_building_nile_barrage`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/buildings/gbbf_07_buildings_government
 ---
 # Nile Barrage
 
-Здание · `gbbf_building_nile_barrage` · `common/buildings/gbbf_07_buildings_government.txt:57`
+Здание · `gbbf_building_nile_barrage` · `common/buildings/gbbf_07_buildings_government.txt:85`
 
 ## Поля
 
@@ -25,7 +25,7 @@ paths: [for addon/gatesofbosphorus/common/buildings/gbbf_07_buildings_government
 - **unique**: `yes`
 - **production_method_groups**: [[gates_of_bosphorus/Группы методов/Nile Barrage|Nile Barrage]], [[gates_of_bosphorus/Группы методов/Power Production|Power Production]], [[gates_of_bosphorus/Группы методов/Reservoir Size|Reservoir Size]]
 - **required_construction**: `construction_cost_monument`
-- **potential**: скрипт, строки 75–77
-- **can_build_government**: скрипт, строки 79–81
-- **can_build_private**: скрипт, строки 82–84
+- **potential**: скрипт, строки 103–105
+- **can_build_government**: скрипт, строки 107–109
+- **can_build_private**: скрипт, строки 110–112
 - **ai_value**: `1000`

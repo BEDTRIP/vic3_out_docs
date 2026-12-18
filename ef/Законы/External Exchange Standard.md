@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «External Exchange Standard» — E&F 1.13, `law_external_exchange_standard`"
+description: "Закон «External Exchange Standard» — E&F 1.15.3, `law_external_exchange_standard`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа законов «Sovereign Money» — E&F 1.13, `lawgroup_currency_type`"
+description: "Группа законов «Sovereign Money» — E&F 1.15.3, `lawgroup_currency_type`"
 project: vic3
 audience: agent
 source: ef

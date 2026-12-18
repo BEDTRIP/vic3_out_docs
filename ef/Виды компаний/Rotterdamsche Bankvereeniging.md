@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Rotterdamsche Bankvereeniging» — E&F 1.13, `company_RotterdamscheBankvereeniging`"
+description: "Вид компании «Rotterdamsche Bankvereeniging» — E&F 1.15.3, `company_RotterdamscheBankvereeniging`"
 project: vic3
 audience: agent
 source: ef

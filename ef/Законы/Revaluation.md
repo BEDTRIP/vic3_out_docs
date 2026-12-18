@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Revaluation» — E&F 1.13, `law_revaluation`"
+description: "Закон «Revaluation» — E&F 1.15.3, `law_revaluation`"
 project: vic3
 audience: agent
 source: ef

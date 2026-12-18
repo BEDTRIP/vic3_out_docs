@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Indigenous Agrarian» — Hail Columbia 1.15.2, `ideology_usfp_native_american_agrarian`"
+description: "Идеология «Indigenous Agrarian» — Hail Columbia 1.15.3, `ideology_usfp_native_american_agrarian`"
 project: vic3
 audience: agent
 source: hail_columbia

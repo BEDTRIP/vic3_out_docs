@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Constitutionalist (ideology_usfp_american_constitution_anti_communist_movement)» — Hail Columbia 1.15.2, `ideology_usfp_american_constitution_anti_communist_movement`"
+description: "Идеология «Constitutionalist (ideology_usfp_american_constitution_anti_communist_movement)» — Hail Columbia 1.15.3, `ideology_usfp_american_constitution_anti_communist_movement`"
 project: vic3
 audience: agent
 source: hail_columbia

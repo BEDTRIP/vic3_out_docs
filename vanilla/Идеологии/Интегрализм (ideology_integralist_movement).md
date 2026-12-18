@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Интегрализм (ideology_integralist_movement)» — ваниль 1.15.2, `ideology_integralist_movement`"
+description: "Идеология «Интегрализм (ideology_integralist_movement)» — ваниль 1.15.3, `ideology_integralist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Интегрализм (ideology_integralist_movement)
 
-Идеология · `ideology_integralist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1609`
+Идеология · `ideology_integralist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1616`
 
 ## Поля
 

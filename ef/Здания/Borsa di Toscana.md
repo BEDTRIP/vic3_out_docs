@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Borsa di Toscana» — E&F 1.13, `building_financial_centre_tus`"
+description: "Здание «Borsa di Toscana» — E&F 1.15.3, `building_financial_centre_tus`"
 project: vic3
 audience: agent
 source: ef

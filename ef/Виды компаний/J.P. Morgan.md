@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «J.P. Morgan» — E&F 1.13, `company_BankJPMorgan`"
+description: "Вид компании «J.P. Morgan» — E&F 1.15.3, `company_BankJPMorgan`"
 project: vic3
 audience: agent
 source: ef

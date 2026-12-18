@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Bank of England» — E&F 1.13, `company_BankofEngland`"
+description: "Вид компании «Bank of England» — E&F 1.15.3, `company_BankofEngland`"
 project: vic3
 audience: agent
 source: ef

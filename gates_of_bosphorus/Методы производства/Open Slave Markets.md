@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Open Slave Markets» — Gates of Bosphorus 1.15.2, `pm_gbbf_open_slave_markets`"
+description: "Метод производства «Open Slave Markets» — Gates of Bosphorus 1.15.3, `pm_gbbf_open_slave_markets`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Open Slave Markets
 
-Метод производства · `pm_gbbf_open_slave_markets` · `common/production_methods/gbbf_07_government_methods.txt:39`
+Метод производства · `pm_gbbf_open_slave_markets` · `common/production_methods/gbbf_07_government_methods.txt:128`
 
 ## Поля
 

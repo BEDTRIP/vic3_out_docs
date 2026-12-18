@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Zloti» — E&F 1.13, `law_spe_zloti_currency`"
+description: "Закон «Zloti» — E&F 1.15.3, `law_spe_zloti_currency`"
 project: vic3
 audience: agent
 source: ef

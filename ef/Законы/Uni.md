@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Uni» — E&F 1.13, `law_spe_uni_currency`"
+description: "Закон «Uni» — E&F 1.15.3, `law_spe_uni_currency`"
 project: vic3
 audience: agent
 source: ef

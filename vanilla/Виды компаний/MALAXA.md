@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «MALAXA» — ваниль 1.15.2, `company_malaxa`"
+description: "Вид компании «MALAXA» — ваниль 1.15.3, `company_malaxa`"
 project: vic3
 audience: agent
 source: vanilla

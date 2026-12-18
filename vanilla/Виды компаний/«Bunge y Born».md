@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Bunge y Born»» — ваниль 1.15.2, `company_bunge_born`"
+description: "Вид компании ««Bunge y Born»» — ваниль 1.15.3, `company_bunge_born`"
 project: vic3
 audience: agent
 source: vanilla

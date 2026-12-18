@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Феминизм (ideology_feminist_movement)» — ваниль 1.15.2, `ideology_feminist_movement`"
+description: "Идеология «Феминизм (ideology_feminist_movement)» — ваниль 1.15.3, `ideology_feminist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Феминизм (ideology_feminist_movement)
 
-Идеология · `ideology_feminist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:955`
+Идеология · `ideology_feminist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:962`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Norsk Hydroelektrisk Kvælstofaktieselskap» — VC 1.15.2, `company_norsk_hydro`"
+description: "Вид компании «Norsk Hydroelektrisk Kvælstofaktieselskap» — VC 1.15.3, `company_norsk_hydro`"
 project: vic3
 audience: agent
 source: vc
@@ -13,7 +13,7 @@ replaces: "[[vanilla/Виды компаний/Norsk Hydroelektrisk Kvælstofakt
 ---
 # Norsk Hydroelektrisk Kvælstofaktieselskap
 
-Вид компании · `company_norsk_hydro` · `common/company_types/joi_companies.txt:8762`
+Вид компании · `company_norsk_hydro` · `common/company_types/joi_companies.txt:8761`
 
 ## Отличия от ваниль
 
@@ -28,13 +28,13 @@ replaces: "[[vanilla/Виды компаний/Norsk Hydroelektrisk Kvælstofakt
 - **preferred_headquarters**: `STATE_WESTERN_NORWAY`
 - **building_types**: [[vc/Здания/Заводы удобрений|Заводы удобрений]], [[vanilla/Здания/Электростанции|Электростанции]]
 - **extension_building_types**: [[vc/Здания/Серные рудники|Серные рудники]], [[vanilla/Здания/Медные рудники|Медные рудники]]
-- **potential**: скрипт, строки 8780–8789
-- **attainable**: скрипт, строки 8791–8799
-- **possible**: скрипт, строки 8801–8814
+- **potential**: скрипт, строки 8779–8788
+- **attainable**: скрипт, строки 8790–8798
+- **possible**: скрипт, строки 8800–8813
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы B#^m-building-group-bg-agriculture-throughput-add|building_group_bg_agriculture_throughput_add]] = `0.15`
   - [[vanilla/движок/Модификаторы C#^m-country-production-tech-spread-mult|country_production_tech_spread_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы S#^m-state-birth-rate-mult|state_birth_rate_mult]] = `0.05`
-- **ai_will_do**: скрипт, строки 8822–8828
-- **ai_construction_targets**: скрипт, строки 8830–8843
-- **ai_weight**: скрипт, строки 8845–8847
+- **ai_will_do**: скрипт, строки 8821–8827
+- **ai_construction_targets**: скрипт, строки 8829–8842
+- **ai_weight**: скрипт, строки 8844–8846

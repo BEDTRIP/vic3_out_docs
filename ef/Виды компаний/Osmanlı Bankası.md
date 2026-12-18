@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Osmanlı Bankası» — E&F 1.13, `company_OttomanBank`"
+description: "Вид компании «Osmanlı Bankası» — E&F 1.15.3, `company_OttomanBank`"
 project: vic3
 audience: agent
 source: ef

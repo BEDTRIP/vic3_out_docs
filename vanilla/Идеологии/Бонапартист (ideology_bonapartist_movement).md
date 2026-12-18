@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Бонапартист (ideology_bonapartist_movement)» — ваниль 1.15.2, `ideology_bonapartist_movement`"
+description: "Идеология «Бонапартист (ideology_bonapartist_movement)» — ваниль 1.15.3, `ideology_bonapartist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Бонапартист (ideology_bonapartist_movement)
 
-Идеология · `ideology_bonapartist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1442`
+Идеология · `ideology_bonapartist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1449`
 
 ## Поля
 

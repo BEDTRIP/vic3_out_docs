@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Nile Barrage» — Gates of Bosphorus 1.15.2, `pm_gbbf_nile_barrage`"
+description: "Метод производства «Nile Barrage» — Gates of Bosphorus 1.15.3, `pm_gbbf_nile_barrage`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Nile Barrage
 
-Метод производства · `pm_gbbf_nile_barrage` · `common/production_methods/gbbf_07_government_methods.txt:246`
+Метод производства · `pm_gbbf_nile_barrage` · `common/production_methods/gbbf_07_government_methods.txt:335`
 
 ## Поля
 

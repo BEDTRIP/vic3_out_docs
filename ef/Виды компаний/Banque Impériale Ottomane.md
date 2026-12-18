@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banque Impériale Ottomane» — E&F 1.13, `company_BanqueImperialeOttomane`"
+description: "Вид компании «Banque Impériale Ottomane» — E&F 1.15.3, `company_BanqueImperialeOttomane`"
 project: vic3
 audience: agent
 source: ef

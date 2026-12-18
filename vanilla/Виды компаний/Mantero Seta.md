@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Mantero Seta» — ваниль 1.15.2, `company_mantero_seta`"
+description: "Вид компании «Mantero Seta» — ваниль 1.15.3, `company_mantero_seta`"
 project: vic3
 audience: agent
 source: vanilla
@@ -17,7 +17,7 @@ paths: [.vanillaVIC3/common/company_types/00_companies_mp1.txt]
 ## Поля
 
 - **icon**: `gfx/interface/icons/company_icons/historical_company_icons/company_mantero_seta.dds`
-- **background**: `gfx/interface/icons/company_icons/company_backgrounds/comp_illu_mining.dds`
+- **background**: `gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds`
 - **flavored_company**: `yes`
 - **preferred_headquarters**: `STATE_LOMBARDY`
 - **building_types**: [[vanilla/Здания/Плантации шёлка|Плантации шёлка]], [[vanilla/Здания/Текстильные фабрики|Текстильные фабрики]]

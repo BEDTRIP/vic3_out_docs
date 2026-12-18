@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Moroccan Dirham» — E&F 1.13, `law_dinar_moroccan_dirham_currency`"
+description: "Закон «Moroccan Dirham» — E&F 1.15.3, `law_dinar_moroccan_dirham_currency`"
 project: vic3
 audience: agent
 source: ef

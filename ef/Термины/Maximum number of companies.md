@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Maximum number of companies» — подсказка-понятие Victoria 3 1.13 (`concept_maximum_number_companies`)"
+description: "Термин мода E&F «Maximum number of companies» — подсказка-понятие Victoria 3 1.15.3 (`concept_maximum_number_companies`)"
 project: vic3
 audience: agent
 source: ef

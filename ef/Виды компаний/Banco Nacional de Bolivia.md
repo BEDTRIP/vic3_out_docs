@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Nacional de Bolivia» — E&F 1.13, `company_BancoNacionalDeBolivia`"
+description: "Вид компании «Banco Nacional de Bolivia» — E&F 1.15.3, `company_BancoNacionalDeBolivia`"
 project: vic3
 audience: agent
 source: ef

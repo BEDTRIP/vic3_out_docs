@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Duro y Compañía»» — ваниль 1.15.2, `company_duro_y_compania`"
+description: "Вид компании ««Duro y Compañía»» — ваниль 1.15.3, `company_duro_y_compania`"
 project: vic3
 audience: agent
 source: vanilla

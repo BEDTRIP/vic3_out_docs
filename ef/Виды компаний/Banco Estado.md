@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Estado» — E&F 1.13, `company_BancoEstado`"
+description: "Вид компании «Banco Estado» — E&F 1.15.3, `company_BancoEstado`"
 project: vic3
 audience: agent
 source: ef

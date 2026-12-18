@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Marked Paths» — Gates of Bosphorus 1.15.2, `pm_gbbf_marked_paths`"
+description: "Метод производства «Marked Paths» — Gates of Bosphorus 1.15.3, `pm_gbbf_marked_paths`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Marked Paths
 
-Метод производства · `pm_gbbf_marked_paths` · `common/production_methods/gbbf_07_government_methods.txt:391`
+Метод производства · `pm_gbbf_marked_paths` · `common/production_methods/gbbf_07_government_methods.txt:480`
 
 ## Поля
 

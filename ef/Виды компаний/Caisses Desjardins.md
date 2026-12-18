@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Caisses Desjardins» — E&F 1.13, `company_BankDesjardins`"
+description: "Вид компании «Caisses Desjardins» — E&F 1.15.3, `company_BankDesjardins`"
 project: vic3
 audience: agent
 source: ef

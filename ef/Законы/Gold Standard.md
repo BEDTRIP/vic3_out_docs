@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Gold Standard» — E&F 1.13, `law_gold_standard`"
+description: "Закон «Gold Standard» — E&F 1.15.3, `law_gold_standard`"
 project: vic3
 audience: agent
 source: ef

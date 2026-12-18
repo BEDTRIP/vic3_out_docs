@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Altos Hornos de Vizcaya»» — ваниль 1.15.2, `company_altos_hornos_de_vizcaya`"
+description: "Вид компании ««Altos Hornos de Vizcaya»» — ваниль 1.15.3, `company_altos_hornos_de_vizcaya`"
 project: vic3
 audience: agent
 source: vanilla

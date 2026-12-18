@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Klaničko Društvo» — ваниль 1.15.2, `company_klanicko_drustvo`"
+description: "Вид компании «Klaničko Društvo» — ваниль 1.15.3, `company_klanicko_drustvo`"
 project: vic3
 audience: agent
 source: vanilla

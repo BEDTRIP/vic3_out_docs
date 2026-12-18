@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Позитивист (ideology_positivist)» — ваниль 1.15.2, `ideology_positivist`"
+description: "Идеология «Позитивист (ideology_positivist)» — ваниль 1.15.3, `ideology_positivist`"
 project: vic3
 audience: agent
 source: vanilla

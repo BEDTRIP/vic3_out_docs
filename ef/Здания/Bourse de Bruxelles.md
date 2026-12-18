@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Bourse de Bruxelles» — E&F 1.13, `building_financial_centre_bel`"
+description: "Здание «Bourse de Bruxelles» — E&F 1.15.3, `building_financial_centre_bel`"
 project: vic3
 audience: agent
 source: ef

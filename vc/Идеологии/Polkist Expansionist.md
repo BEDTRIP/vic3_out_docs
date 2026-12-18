@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Polkist Expansionist» — VC 1.15.2, `ideology_polk_jingoist_leader`"
+description: "Идеология «Polkist Expansionist» — VC 1.15.3, `ideology_polk_jingoist_leader`"
 project: vic3
 audience: agent
 source: vc

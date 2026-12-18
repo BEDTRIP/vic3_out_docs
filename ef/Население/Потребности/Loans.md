@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Потребность населения «Loans» — E&F 1.13, `popneed_currency`"
+description: "Потребность населения «Loans» — E&F 1.15.3, `popneed_currency`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Confédération générale des vignerons»» — VC 1.15.2, `company_cgv`"
+description: "Вид компании ««Confédération générale des vignerons»» — VC 1.15.3, `company_cgv`"
 project: vic3
 audience: agent
 source: vc
@@ -21,6 +21,7 @@ replaces: "[[vanilla/Виды компаний/«Confédération générale des 
 - **extension_building_types**: изменено
 - **possible**: изменено
 - **prosperity_modifier**: изменено
+- **ai_will_do**: изменено
 
 ## Поля
 

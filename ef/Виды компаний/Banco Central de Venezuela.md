@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Central de Venezuela» — E&F 1.13, `company_BancoCentralDeVenezuela`"
+description: "Вид компании «Banco Central de Venezuela» — E&F 1.15.3, `company_BancoCentralDeVenezuela`"
 project: vic3
 audience: agent
 source: ef

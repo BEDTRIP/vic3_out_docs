@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Imperial Examination» — VC 1.15.2, `law_imperial_examination`"
+description: "Закон «Imperial Examination» — VC 1.15.3, `law_imperial_examination`"
 project: vic3
 audience: agent
 source: vc
@@ -30,11 +30,10 @@ paths: [VC/common/laws/joi_bureaucracy.txt]
   - [[vanilla/движок/Модификаторы C#^m-country-bureaucrats-pol-str-mult|country_bureaucrats_pol_str_mult]] = `0.25`
   - [[vanilla/движок/Модификаторы C#^m-country-peasants-pol-str-mult|country_peasants_pol_str_mult]] = `-0.1`
   - [[vanilla/движок/Модификаторы S#^m-state-tax-capacity-mult|state_tax_capacity_mult]] = `0.33`
-  - [[vanilla/движок/Модификаторы P#^m-political-movement-radicalism-add|political_movement_radicalism_add]] = `0.1`
   - [[vanilla/движок/Модификаторы C#^m-country-tech-spread-mult|country_tech_spread_mult]] = `-0.1`
   - [[vanilla/движок/Модификаторы C#^m-country-authority-add|country_authority_add]] = `100`
-- **ai_will_do**: скрипт, строки 48–50
-- **ai_enact_weight_modifier**: скрипт, строки 52–54
+- **ai_will_do**: скрипт, строки 47–49
+- **ai_enact_weight_modifier**: скрипт, строки 51–53
 
 ## Ссылаются
 

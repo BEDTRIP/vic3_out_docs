@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Нитроглицерин (pm_nitroglycerin_building_copper_mine)» — ваниль 1.15.2, `pm_nitroglycerin_building_copper_mine`"
+description: "Метод производства «Нитроглицерин (pm_nitroglycerin_building_copper_mine)» — ваниль 1.15.3, `pm_nitroglycerin_building_copper_mine`"
 project: vic3
 audience: agent
 source: vanilla

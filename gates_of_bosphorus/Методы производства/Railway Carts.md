@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Railway Carts» — Gates of Bosphorus 1.15.2, `pm_gbbf_railway_carts`"
+description: "Метод производства «Railway Carts» — Gates of Bosphorus 1.15.3, `pm_gbbf_railway_carts`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Railway Carts
 
-Метод производства · `pm_gbbf_railway_carts` · `common/production_methods/gbbf_07_government_methods.txt:476`
+Метод производства · `pm_gbbf_railway_carts` · `common/production_methods/gbbf_07_government_methods.txt:565`
 
 ## Поля
 

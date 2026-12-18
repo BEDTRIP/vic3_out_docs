@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Товар «Bond» — E&F 1.13, `bond`"
+description: "Товар «Bond» — E&F 1.15.3, `bond`"
 project: vic3
 audience: agent
 source: ef

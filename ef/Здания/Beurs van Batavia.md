@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Beurs van Batavia» — E&F 1.13, `building_financial_centre_dei`"
+description: "Здание «Beurs van Batavia» — E&F 1.15.3, `building_financial_centre_dei`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Quality Grains Inc» — ваниль 1.15.2, `company_basic_agriculture_1`"
+description: "Вид компании «Quality Grains Inc» — ваниль 1.15.3, `company_basic_agriculture_1`"
 project: vic3
 audience: agent
 source: vanilla

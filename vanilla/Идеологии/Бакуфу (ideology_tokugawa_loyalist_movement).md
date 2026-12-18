@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Бакуфу (ideology_tokugawa_loyalist_movement)» — ваниль 1.15.2, `ideology_tokugawa_loyalist_movement`"
+description: "Идеология «Бакуфу (ideology_tokugawa_loyalist_movement)» — ваниль 1.15.3, `ideology_tokugawa_loyalist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Бакуфу (ideology_tokugawa_loyalist_movement)
 
-Идеология · `ideology_tokugawa_loyalist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:2028`
+Идеология · `ideology_tokugawa_loyalist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:2035`
 
 ## Поля
 

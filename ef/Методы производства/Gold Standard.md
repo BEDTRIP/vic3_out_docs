@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Gold Standard» — E&F 1.13, `pm_gold_standard_bank_money_currency`"
+description: "Метод производства «Gold Standard» — E&F 1.15.3, `pm_gold_standard_bank_money_currency`"
 project: vic3
 audience: agent
 source: ef

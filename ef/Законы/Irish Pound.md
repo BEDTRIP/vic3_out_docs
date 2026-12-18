@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Irish Pound» — E&F 1.13, `law_pound_irish_pound_currency`"
+description: "Закон «Irish Pound» — E&F 1.15.3, `law_pound_irish_pound_currency`"
 project: vic3
 audience: agent
 source: ef

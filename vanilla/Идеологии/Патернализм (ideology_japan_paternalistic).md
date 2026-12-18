@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Патернализм (ideology_japan_paternalistic)» — ваниль 1.15.2, `ideology_japan_paternalistic`"
+description: "Идеология «Патернализм (ideology_japan_paternalistic)» — ваниль 1.15.3, `ideology_japan_paternalistic`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/00_ig_ideologies_flavored.txt]
 ---
 # Патернализм (ideology_japan_paternalistic)
 
-Идеология · `ideology_japan_paternalistic` · `common/ideologies/00_ig_ideologies_flavored.txt:1601`
+Идеология · `ideology_japan_paternalistic` · `common/ideologies/00_ig_ideologies_flavored.txt:1600`
 
 ## Поля
 

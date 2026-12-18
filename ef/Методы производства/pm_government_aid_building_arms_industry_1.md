@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «pm_government_aid_building_arms_industry_1» — E&F 1.13, `pm_government_aid_building_arms_industry_1`"
+description: "Метод производства «pm_government_aid_building_arms_industry_1» — E&F 1.15.3, `pm_government_aid_building_arms_industry_1`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banca d'Italia» — E&F 1.13, `company_BancaDItalia`"
+description: "Вид компании «Banca d'Italia» — E&F 1.15.3, `company_BancaDItalia`"
 project: vic3
 audience: agent
 source: ef

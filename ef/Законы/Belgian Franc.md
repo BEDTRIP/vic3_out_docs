@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Belgian Franc» — E&F 1.13, `law_franc_belgian_franc_currency`"
+description: "Закон «Belgian Franc» — E&F 1.15.3, `law_franc_belgian_franc_currency`"
 project: vic3
 audience: agent
 source: ef

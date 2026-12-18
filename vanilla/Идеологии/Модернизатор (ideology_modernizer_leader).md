@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Модернизатор (ideology_modernizer_leader)» — ваниль 1.15.2, `ideology_modernizer_leader`"
+description: "Идеология «Модернизатор (ideology_modernizer_leader)» — ваниль 1.15.3, `ideology_modernizer_leader`"
 project: vic3
 audience: agent
 source: vanilla

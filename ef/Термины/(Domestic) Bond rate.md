@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «(Domestic) Bond rate» — подсказка-понятие Victoria 3 1.13 (`concept_interest_value_domestic`)"
+description: "Термин мода E&F «(Domestic) Bond rate» — подсказка-понятие Victoria 3 1.15.3 (`concept_interest_value_domestic`)"
 project: vic3
 audience: agent
 source: ef

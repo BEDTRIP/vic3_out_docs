@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Частная собственность (pm_privately_owned_building_arms_industry)» — E&F 1.13, `pm_privately_owned_building_arms_industry`"
+description: "Метод производства «Частная собственность (pm_privately_owned_building_arms_industry)» — E&F 1.15.3, `pm_privately_owned_building_arms_industry`"
 project: vic3
 audience: agent
 source: ef

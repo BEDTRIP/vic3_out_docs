@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Götaverken»» — ваниль 1.15.2, `company_gotaverken`"
+description: "Вид компании ««Götaverken»» — ваниль 1.15.3, `company_gotaverken`"
 project: vic3
 audience: agent
 source: vanilla

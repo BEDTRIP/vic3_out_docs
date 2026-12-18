@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««F. Schichau»» — VC 1.15.2, `company_schichau`"
+description: "Вид компании ««F. Schichau»» — VC 1.15.3, `company_schichau`"
 project: vic3
 audience: agent
 source: vc
@@ -13,7 +13,7 @@ replaces: "[[vanilla/Виды компаний/«F. Schichau»]]"
 ---
 # «F. Schichau»
 
-Вид компании · `company_schichau` · `common/company_types/joi_companies.txt:6348`
+Вид компании · `company_schichau` · `common/company_types/joi_companies.txt:6347`
 
 ## Отличия от ваниль
 
@@ -30,13 +30,13 @@ replaces: "[[vanilla/Виды компаний/«F. Schichau»]]"
 - **building_types**: [[vc/Здания/Моторные заводы|Моторные заводы]], [[vc/Здания/Верфи|Верфи]]
 - **possible_prestige_goods**: `prestige_good_schichau_engines`
 - **extension_building_types**: [[vanilla/Здания/Железные дороги|Железные дороги]], [[vc/Здания/Сталелитейные заводы|Сталелитейные заводы]]
-- **potential**: скрипт, строки 6370–6372
-- **attainable**: скрипт, строки 6374–6380
-- **possible**: скрипт, строки 6382–6392
+- **potential**: скрипт, строки 6369–6371
+- **attainable**: скрипт, строки 6373–6379
+- **possible**: скрипт, строки 6381–6391
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы C#^m-country-ship-construction-efficiency-add|country_ship_construction_efficiency_add]] = `0.1`
   - [[vanilla/движок/Модификаторы S#^m-ship-hull-damage-mult|ship_hull_damage_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы S#^m-ship-visibility-mult|ship_visibility_mult]] = `-0.25`
-- **ai_will_do**: скрипт, строки 6400–6406
-- **ai_construction_targets**: скрипт, строки 6408–6415
-- **ai_weight**: скрипт, строки 6417–6419
+- **ai_will_do**: скрипт, строки 6399–6405
+- **ai_construction_targets**: скрипт, строки 6407–6414
+- **ai_weight**: скрипт, строки 6416–6418

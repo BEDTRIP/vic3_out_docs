@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Agers Mechaniske Værksted»» — ваниль 1.15.2, `company_aker_mek`"
+description: "Вид компании ««Agers Mechaniske Værksted»» — ваниль 1.15.3, `company_aker_mek`"
 project: vic3
 audience: agent
 source: vanilla

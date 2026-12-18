@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «World Currency» — подсказка-понятие Victoria 3 1.13 (`concept_world_currency`)"
+description: "Термин мода E&F «World Currency» — подсказка-понятие Victoria 3 1.15.3 (`concept_world_currency`)"
 project: vic3
 audience: agent
 source: ef

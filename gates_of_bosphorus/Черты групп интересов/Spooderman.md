@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Spooderman» — Gates of Bosphorus 1.15.2, `error_spooderman`"
+description: "Черта группы интересов «Spooderman» — Gates of Bosphorus 1.15.3, `error_spooderman`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus

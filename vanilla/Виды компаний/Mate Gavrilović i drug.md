@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Mate Gavrilović i drug» — ваниль 1.15.2, `company_mate_gavrilovic`"
+description: "Вид компании «Mate Gavrilović i drug» — ваниль 1.15.3, `company_mate_gavrilovic`"
 project: vic3
 audience: agent
 source: vanilla

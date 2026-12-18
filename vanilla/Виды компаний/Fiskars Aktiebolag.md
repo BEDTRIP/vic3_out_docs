@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Fiskars Aktiebolag» — ваниль 1.15.2, `company_fiskars`"
+description: "Вид компании «Fiskars Aktiebolag» — ваниль 1.15.3, `company_fiskars`"
 project: vic3
 audience: agent
 source: vanilla

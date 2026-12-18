@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Sherkat-e Ettehadiya-ye Welayat-e Shemali»» — ваниль 1.15.2, `company_sherkat_shemali`"
+description: "Вид компании ««Sherkat-e Ettehadiya-ye Welayat-e Shemali»» — ваниль 1.15.3, `company_sherkat_shemali`"
 project: vic3
 audience: agent
 source: vanilla

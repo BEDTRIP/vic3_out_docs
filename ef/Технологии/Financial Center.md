@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Технология «Financial Center» — E&F 1.13, `financial_center`"
+description: "Технология «Financial Center» — E&F 1.15.3, `financial_center`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «No Fixed Ratio» — E&F 1.13, `law_bimetallic_ratio_no`"
+description: "Закон «No Fixed Ratio» — E&F 1.15.3, `law_bimetallic_ratio_no`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа зданий «bg_national_stockpile» — E&F 1.13, `bg_national_stockpile`"
+description: "Группа зданий «bg_national_stockpile» — E&F 1.15.3, `bg_national_stockpile`"
 project: vic3
 audience: agent
 source: ef

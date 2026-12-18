@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Honduran Lempira» — E&F 1.13, `law_peso_honduran_lempira_currency`"
+description: "Закон «Honduran Lempira» — E&F 1.15.3, `law_peso_honduran_lempira_currency`"
 project: vic3
 audience: agent
 source: ef

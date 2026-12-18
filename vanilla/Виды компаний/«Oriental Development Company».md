@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Oriental Development Company»» — ваниль 1.15.2, `company_oriental_development_company`"
+description: "Вид компании ««Oriental Development Company»» — ваниль 1.15.3, `company_oriental_development_company`"
 project: vic3
 audience: agent
 source: vanilla

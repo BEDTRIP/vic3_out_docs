@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Fiat Standard» — E&F 1.13, `law_fiat_standard`"
+description: "Закон «Fiat Standard» — E&F 1.15.3, `law_fiat_standard`"
 project: vic3
 audience: agent
 source: ef

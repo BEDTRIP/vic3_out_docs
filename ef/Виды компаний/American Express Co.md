@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «American Express Co» — E&F 1.13, `company_BankAmericanExpress`"
+description: "Вид компании «American Express Co» — E&F 1.15.3, `company_BankAmericanExpress`"
 project: vic3
 audience: agent
 source: ef

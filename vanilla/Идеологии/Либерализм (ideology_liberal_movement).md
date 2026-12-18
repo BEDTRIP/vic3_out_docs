@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Либерализм (ideology_liberal_movement)» — ваниль 1.15.2, `ideology_liberal_movement`"
+description: "Идеология «Либерализм (ideology_liberal_movement)» — ваниль 1.15.3, `ideology_liberal_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Либерализм (ideology_liberal_movement)
 
-Идеология · `ideology_liberal_movement` · `common/ideologies/03_ig_ideologies_movement.txt:745`
+Идеология · `ideology_liberal_movement` · `common/ideologies/03_ig_ideologies_movement.txt:752`
 
 ## Поля
 

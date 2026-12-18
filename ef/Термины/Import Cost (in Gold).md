@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Import Cost (in Gold)» — подсказка-понятие Victoria 3 1.13 (`concept_import_value`)"
+description: "Термин мода E&F «Import Cost (in Gold)» — подсказка-понятие Victoria 3 1.15.3 (`concept_import_value`)"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Chariot Construction» — Gates of Bosphorus 1.15.2, `pmg_gbbf_chariot_construction`"
+description: "Группа методов производства «Chariot Construction» — Gates of Bosphorus 1.15.3, `pmg_gbbf_chariot_construction`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Chariot Construction
 
-Группа методов производства · `pmg_gbbf_chariot_construction` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:25`
+Группа методов производства · `pmg_gbbf_chariot_construction` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:47`
 
 ## Поля
 

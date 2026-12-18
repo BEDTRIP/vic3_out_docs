@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Bolsa de Comercio de Santiago» — E&F 1.13, `building_financial_centre_chl`"
+description: "Здание «Bolsa de Comercio de Santiago» — E&F 1.15.3, `building_financial_centre_chl`"
 project: vic3
 audience: agent
 source: ef

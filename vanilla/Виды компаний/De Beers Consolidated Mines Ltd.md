@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «De Beers Consolidated Mines Ltd» — ваниль 1.15.2, `company_de_beers`"
+description: "Вид компании «De Beers Consolidated Mines Ltd» — ваниль 1.15.3, `company_de_beers`"
 project: vic3
 audience: agent
 source: vanilla

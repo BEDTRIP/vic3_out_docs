@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Preußische Seehandlung» — E&F 1.13, `company_PreussischeSeehandlung`"
+description: "Вид компании «Preußische Seehandlung» — E&F 1.15.3, `company_PreussischeSeehandlung`"
 project: vic3
 audience: agent
 source: ef

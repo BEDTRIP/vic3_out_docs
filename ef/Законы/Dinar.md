@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Dinar» — E&F 1.13, `law_dinar_currency`"
+description: "Закон «Dinar» — E&F 1.15.3, `law_dinar_currency`"
 project: vic3
 audience: agent
 source: ef

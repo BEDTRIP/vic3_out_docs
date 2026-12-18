@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Progressive (ideology_usfp_progressive_movement)» — Hail Columbia 1.15.2, `ideology_usfp_progressive_movement`"
+description: "Идеология «Progressive (ideology_usfp_progressive_movement)» — Hail Columbia 1.15.3, `ideology_usfp_progressive_movement`"
 project: vic3
 audience: agent
 source: hail_columbia

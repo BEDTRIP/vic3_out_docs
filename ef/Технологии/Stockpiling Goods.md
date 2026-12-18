@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Технология «Stockpiling Goods» — E&F 1.13, `stockpiling_goods`"
+description: "Технология «Stockpiling Goods» — E&F 1.15.3, `stockpiling_goods`"
 project: vic3
 audience: agent
 source: ef

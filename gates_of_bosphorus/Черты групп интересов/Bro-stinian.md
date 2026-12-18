@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Bro-stinian» — Gates of Bosphorus 1.15.2, `error_justinian`"
+description: "Черта группы интересов «Bro-stinian» — Gates of Bosphorus 1.15.3, `error_justinian`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus

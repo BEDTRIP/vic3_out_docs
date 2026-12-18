@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Türkiye Ziraat Bankası» — E&F 1.13, `company_TurkishZiraatBankasi`"
+description: "Вид компании «Türkiye Ziraat Bankası» — E&F 1.15.3, `company_TurkishZiraatBankasi`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Ghanaian Pound» — E&F 1.13, `law_eco_ghanaian_pound_currency`"
+description: "Закон «Ghanaian Pound» — E&F 1.15.3, `law_eco_ghanaian_pound_currency`"
 project: vic3
 audience: agent
 source: ef

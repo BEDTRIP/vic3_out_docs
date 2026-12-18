@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Indonesian Rupiah» — E&F 1.13, `law_rupee_indonesian_rupiah_currency`"
+description: "Закон «Indonesian Rupiah» — E&F 1.15.3, `law_rupee_indonesian_rupiah_currency`"
 project: vic3
 audience: agent
 source: ef

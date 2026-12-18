@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Swedish Krona» — E&F 1.13, `law_krone_swedish_krona_currency`"
+description: "Закон «Swedish Krona» — E&F 1.15.3, `law_krone_swedish_krona_currency`"
 project: vic3
 audience: agent
 source: ef

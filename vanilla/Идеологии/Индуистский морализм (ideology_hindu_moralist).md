@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Индуистский морализм (ideology_hindu_moralist)» — ваниль 1.15.2, `ideology_hindu_moralist`"
+description: "Идеология «Индуистский морализм (ideology_hindu_moralist)» — ваниль 1.15.3, `ideology_hindu_moralist`"
 project: vic3
 audience: agent
 source: vanilla
@@ -33,7 +33,7 @@ paths: [.vanillaVIC3/common/ideologies/00_ig_ideologies_flavored.txt]
 - **lawgroup_church_and_state**:
   - [[vanilla/Законы/Государственная религия (закон)|Государственная религия (закон)]] = `strongly_approve`
   - [[vanilla/Законы/Свобода совести|Свобода совести]] = `neutral`
-  - [[vanilla/Законы/Полное разделение|Полное разделение]] = `strongly_disapprove`
+  - [[vanilla/Законы/Полное разделение|Полное разделение]] = `disapprove`
   - [[vanilla/Законы/Государственный атеизм|Государственный атеизм]] = `strongly_disapprove`
 - **lawgroup_bureaucracy**:
   - [[vanilla/Законы/Потомственные чиновники|Потомственные чиновники]] = `approve`

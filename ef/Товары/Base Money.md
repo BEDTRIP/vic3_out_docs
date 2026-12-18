@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Товар «Base Money» — E&F 1.13, `liquidity_currency`"
+description: "Товар «Base Money» — E&F 1.15.3, `liquidity_currency`"
 project: vic3
 audience: agent
 source: ef

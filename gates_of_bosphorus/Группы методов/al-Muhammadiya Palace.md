@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «al-Muhammadiya Palace» — Gates of Bosphorus 1.15.2, `pmg_gbbf_mohamedia_palace`"
+description: "Группа методов производства «al-Muhammadiya Palace» — Gates of Bosphorus 1.15.3, `pmg_gbbf_mohamedia_palace`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # al-Muhammadiya Palace
 
-Группа методов производства · `pmg_gbbf_mohamedia_palace` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:86`
+Группа методов производства · `pmg_gbbf_mohamedia_palace` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:108`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««John Brown & Company»» — ваниль 1.15.2, `company_john_brown`"
+description: "Вид компании ««John Brown & Company»» — ваниль 1.15.3, `company_john_brown`"
 project: vic3
 audience: agent
 source: vanilla

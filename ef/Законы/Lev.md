@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Lev» — E&F 1.13, `law_leon_lev_currency`"
+description: "Закон «Lev» — E&F 1.15.3, `law_leon_lev_currency`"
 project: vic3
 audience: agent
 source: ef

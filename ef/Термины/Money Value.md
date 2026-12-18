@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Money Value» — подсказка-понятие Victoria 3 1.13 (`concept_money_value`)"
+description: "Термин мода E&F «Money Value» — подсказка-понятие Victoria 3 1.15.3 (`concept_money_value`)"
 project: vic3
 audience: agent
 source: ef

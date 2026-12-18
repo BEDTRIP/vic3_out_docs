@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Société Générale» — E&F 1.13, `company_SocieteGenerale`"
+description: "Вид компании «Société Générale» — E&F 1.15.3, `company_SocieteGenerale`"
 project: vic3
 audience: agent
 source: ef

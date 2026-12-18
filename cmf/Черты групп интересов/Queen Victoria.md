@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Queen Victoria» — CMF 1.15.2, `com_muh_qween`"
+description: "Черта группы интересов «Queen Victoria» — CMF 1.15.3, `com_muh_qween`"
 project: vic3
 audience: agent
 source: cmf

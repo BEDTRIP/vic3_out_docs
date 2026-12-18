@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Fábrica de Armas de Trubia»» — VC 1.15.2, `company_trubia`"
+description: "Вид компании ««Fábrica de Armas de Trubia»» — VC 1.15.3, `company_trubia`"
 project: vic3
 audience: agent
 source: vc
@@ -13,13 +13,14 @@ replaces: "[[vanilla/Виды компаний/«Fábrica de Armas de Trubia»]]
 ---
 # «Fábrica de Armas de Trubia»
 
-Вид компании · `company_trubia` · `common/company_types/joi_companies.txt:6643`
+Вид компании · `company_trubia` · `common/company_types/joi_companies.txt:6642`
 
 ## Отличия от ваниль
 
 - **potential**: изменено
 - **possible**: изменено
 - **prosperity_modifier**: изменено
+- **category**: убрано
 
 ## Поля
 
@@ -30,14 +31,14 @@ replaces: "[[vanilla/Виды компаний/«Fábrica de Armas de Trubia»]]
 - **building_types**: [[vc/Здания/Оружейные заводы|Оружейные заводы]], [[vc/Здания/Артиллерийские заводы|Артиллерийские заводы]]
 - **extension_building_types**: [[vc/Здания/Заводы боеприпасов|Заводы боеприпасов]], [[vc/Здания/Заводы взрывчатки|Заводы взрывчатки]]
 - **possible_prestige_goods**: `prestige_good_generic_artillery`
-- **prestige_goods_trigger**: скрипт, строки 6665–6670
-- **potential**: скрипт, строки 6672–6675
-- **attainable**: скрипт, строки 6677–6683
-- **possible**: скрипт, строки 6685–6695
+- **prestige_goods_trigger**: скрипт, строки 6664–6669
+- **potential**: скрипт, строки 6671–6674
+- **attainable**: скрипт, строки 6676–6682
+- **possible**: скрипт, строки 6684–6694
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы U#^m-unit-offense-mult|unit_offense_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы U#^m-unit-defense-mult|unit_defense_mult]] = `0.05`
   - [[vanilla/движок/Модификаторы C#^m-country-military-goods-cost-mult|country_military_goods_cost_mult]] = `-0.1`
-- **ai_will_do**: скрипт, строки 6703–6709
-- **ai_construction_targets**: скрипт, строки 6711–6718
-- **ai_weight**: скрипт, строки 6720–6722
+- **ai_will_do**: скрипт, строки 6702–6708
+- **ai_construction_targets**: скрипт, строки 6710–6717
+- **ai_weight**: скрипт, строки 6719–6721

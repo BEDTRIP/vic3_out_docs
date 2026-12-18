@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Omanian Rial» — E&F 1.13, `law_dinar_omanian_rial_currency`"
+description: "Закон «Omanian Rial» — E&F 1.15.3, `law_dinar_omanian_rial_currency`"
 project: vic3
 audience: agent
 source: ef

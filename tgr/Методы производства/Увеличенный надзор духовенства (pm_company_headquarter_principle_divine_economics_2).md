@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Увеличенный надзор духовенства (pm_company_headquarter_principle_divine_economics_2)» — TGR 1.15.2, `pm_company_headquarter_principle_divine_economics_2`"
+description: "Метод производства «Увеличенный надзор духовенства (pm_company_headquarter_principle_divine_economics_2)» — TGR 1.15.3, `pm_company_headquarter_principle_divine_economics_2`"
 project: vic3
 audience: agent
 source: tgr

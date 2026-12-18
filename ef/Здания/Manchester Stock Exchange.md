@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Manchester Stock Exchange» — E&F 1.13, `building_financial_centre_gbr_2`"
+description: "Здание «Manchester Stock Exchange» — E&F 1.15.3, `building_financial_centre_gbr_2`"
 project: vic3
 audience: agent
 source: ef

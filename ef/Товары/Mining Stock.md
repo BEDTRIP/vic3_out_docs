@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Товар «Mining Stock» — E&F 1.13, `mining_stock`"
+description: "Товар «Mining Stock» — E&F 1.15.3, `mining_stock`"
 project: vic3
 audience: agent
 source: ef

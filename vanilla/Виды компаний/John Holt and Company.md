@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «John Holt and Company» — ваниль 1.15.2, `company_john_holt`"
+description: "Вид компании «John Holt and Company» — ваниль 1.15.3, `company_john_holt`"
 project: vic3
 audience: agent
 source: vanilla

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Credit at Central Bank debt» — подсказка-понятие Victoria 3 1.13 (`concept_credit_at_central_bank`)"
+description: "Термин мода E&F «Credit at Central Bank debt» — подсказка-понятие Victoria 3 1.15.3 (`concept_credit_at_central_bank`)"
 project: vic3
 audience: agent
 source: ef

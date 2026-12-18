@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Racing Roster» — Gates of Bosphorus 1.15.2, `pmg_gbbf_racing_roster`"
+description: "Группа методов производства «Racing Roster» — Gates of Bosphorus 1.15.3, `pmg_gbbf_racing_roster`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Racing Roster
 
-Группа методов производства · `pmg_gbbf_racing_roster` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:110`
+Группа методов производства · `pmg_gbbf_racing_roster` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:132`
 
 ## Поля
 

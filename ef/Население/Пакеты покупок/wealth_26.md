@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Пакет покупок «wealth_26» — E&F 1.13, `wealth_26`"
+description: "Пакет покупок «wealth_26» — E&F 1.15.3, `wealth_26`"
 project: vic3
 audience: agent
 source: ef

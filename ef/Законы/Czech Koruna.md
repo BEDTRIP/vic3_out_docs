@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Czech Koruna» — E&F 1.13, `law_krone_czech_koruna_currency`"
+description: "Закон «Czech Koruna» — E&F 1.15.3, `law_krone_czech_koruna_currency`"
 project: vic3
 audience: agent
 source: ef

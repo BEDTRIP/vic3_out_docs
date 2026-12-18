@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Finnish Markka» — E&F 1.13, `law_mark_finnish_markka_currency`"
+description: "Закон «Finnish Markka» — E&F 1.15.3, `law_mark_finnish_markka_currency`"
 project: vic3
 audience: agent
 source: ef

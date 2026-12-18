@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Monetary Conservatives» — E&F 1.13, `ideology_monetary_conservative`"
+description: "Идеология «Monetary Conservatives» — E&F 1.15.3, `ideology_monetary_conservative`"
 project: vic3
 audience: agent
 source: ef

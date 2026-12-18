@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Landmands Banken» — E&F 1.13, `company_LandmandsBanken`"
+description: "Вид компании «Landmands Banken» — E&F 1.15.3, `company_LandmandsBanken`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Advanced Hydropower» — Gates of Bosphorus 1.15.2, `pm_gbbf_advanced_hydropower`"
+description: "Метод производства «Advanced Hydropower» — Gates of Bosphorus 1.15.3, `pm_gbbf_advanced_hydropower`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Advanced Hydropower
 
-Метод производства · `pm_gbbf_advanced_hydropower` · `common/production_methods/gbbf_07_government_methods.txt:297`
+Метод производства · `pm_gbbf_advanced_hydropower` · `common/production_methods/gbbf_07_government_methods.txt:386`
 
 ## Поля
 

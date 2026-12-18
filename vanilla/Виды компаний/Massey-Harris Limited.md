@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Massey-Harris Limited» — ваниль 1.15.2, `company_massey_harris`"
+description: "Вид компании «Massey-Harris Limited» — ваниль 1.15.3, `company_massey_harris`"
 project: vic3
 audience: agent
 source: vanilla

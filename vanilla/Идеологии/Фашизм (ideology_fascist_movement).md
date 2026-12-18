@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Фашизм (ideology_fascist_movement)» — ваниль 1.15.2, `ideology_fascist_movement`"
+description: "Идеология «Фашизм (ideology_fascist_movement)» — ваниль 1.15.3, `ideology_fascist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Фашизм (ideology_fascist_movement)
 
-Идеология · `ideology_fascist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:644`
+Идеология · `ideology_fascist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:651`
 
 ## Поля
 

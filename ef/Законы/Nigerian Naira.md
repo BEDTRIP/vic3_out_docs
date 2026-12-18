@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Nigerian Naira» — E&F 1.13, `law_eco_nigerian_naira_currency`"
+description: "Закон «Nigerian Naira» — E&F 1.15.3, `law_eco_nigerian_naira_currency`"
 project: vic3
 audience: agent
 source: ef

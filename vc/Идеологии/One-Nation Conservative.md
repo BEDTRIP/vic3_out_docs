@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «One-Nation Conservative» — VC 1.15.2, `ideology_one_nation_conservatism_leader`"
+description: "Идеология «One-Nation Conservative» — VC 1.15.3, `ideology_one_nation_conservatism_leader`"
 project: vic3
 audience: agent
 source: vc

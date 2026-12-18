@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Республиканство (ideology_liberal_republican_movement)» — ваниль 1.15.2, `ideology_liberal_republican_movement`"
+description: "Идеология «Республиканство (ideology_liberal_republican_movement)» — ваниль 1.15.3, `ideology_liberal_republican_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Республиканство (ideology_liberal_republican_movement)
 
-Идеология · `ideology_liberal_republican_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1198`
+Идеология · `ideology_liberal_republican_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1205`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Transport on Camelback» — Gates of Bosphorus 1.15.2, `pm_gbbf_camelback`"
+description: "Метод производства «Transport on Camelback» — Gates of Bosphorus 1.15.3, `pm_gbbf_camelback`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Transport on Camelback
 
-Метод производства · `pm_gbbf_camelback` · `common/production_methods/gbbf_07_government_methods.txt:449`
+Метод производства · `pm_gbbf_camelback` · `common/production_methods/gbbf_07_government_methods.txt:538`
 
 ## Поля
 

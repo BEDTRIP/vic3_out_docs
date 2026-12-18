@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Castelul Peleș» — Gates of Bosphorus 1.15.2, `pmg_gbbf_castelul_peles`"
+description: "Группа методов производства «Castelul Peleș» — Gates of Bosphorus 1.15.3, `pmg_gbbf_castelul_peles`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Castelul Peleș
 
-Группа методов производства · `pmg_gbbf_castelul_peles` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:13`
+Группа методов производства · `pmg_gbbf_castelul_peles` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:35`
 
 ## Поля
 

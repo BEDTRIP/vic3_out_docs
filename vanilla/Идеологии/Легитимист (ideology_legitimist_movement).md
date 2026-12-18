@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Легитимист (ideology_legitimist_movement)» — ваниль 1.15.2, `ideology_legitimist_movement`"
+description: "Идеология «Легитимист (ideology_legitimist_movement)» — ваниль 1.15.3, `ideology_legitimist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Легитимист (ideology_legitimist_movement)
 
-Идеология · `ideology_legitimist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1503`
+Идеология · `ideology_legitimist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1510`
 
 ## Поля
 

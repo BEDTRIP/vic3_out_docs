@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Government Treasury» — подсказка-понятие Victoria 3 1.13 (`concept_government_treasury`)"
+description: "Термин мода E&F «Government Treasury» — подсказка-понятие Victoria 3 1.15.3 (`concept_government_treasury`)"
 project: vic3
 audience: agent
 source: ef

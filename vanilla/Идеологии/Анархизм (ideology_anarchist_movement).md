@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Анархизм (ideology_anarchist_movement)» — ваниль 1.15.2, `ideology_anarchist_movement`"
+description: "Идеология «Анархизм (ideology_anarchist_movement)» — ваниль 1.15.3, `ideology_anarchist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Анархизм (ideology_anarchist_movement)
 
-Идеология · `ideology_anarchist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:566`
+Идеология · `ideology_anarchist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:573`
 
 ## Поля
 

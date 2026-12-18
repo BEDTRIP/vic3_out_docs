@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Tuareg Ouguiya» — E&F 1.13, `law_eco_tuareg_ouguiya_currency`"
+description: "Закон «Tuareg Ouguiya» — E&F 1.15.3, `law_eco_tuareg_ouguiya_currency`"
 project: vic3
 audience: agent
 source: ef

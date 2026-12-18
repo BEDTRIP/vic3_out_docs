@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Country Rating» — подсказка-понятие Victoria 3 1.13 (`concept_country_rating`)"
+description: "Термин мода E&F «Country Rating» — подсказка-понятие Victoria 3 1.15.3 (`concept_country_rating`)"
 project: vic3
 audience: agent
 source: ef

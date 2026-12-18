@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Royal Bank of Scotland» — E&F 1.13, `company_RoyalBankOfScotland`"
+description: "Вид компании «Royal Bank of Scotland» — E&F 1.15.3, `company_RoyalBankOfScotland`"
 project: vic3
 audience: agent
 source: ef

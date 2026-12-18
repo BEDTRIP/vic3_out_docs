@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «British Liberal» — VC 1.15.2, `ideology_english_enlightlism`"
+description: "Идеология «British Liberal» — VC 1.15.3, `ideology_english_enlightlism`"
 project: vic3
 audience: agent
 source: vc

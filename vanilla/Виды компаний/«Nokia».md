@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Nokia»» — ваниль 1.15.2, `company_nokia`"
+description: "Вид компании ««Nokia»» — ваниль 1.15.3, `company_nokia`"
 project: vic3
 audience: agent
 source: vanilla

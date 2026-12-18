@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Dong» — E&F 1.13, `law_spe_dong_currency`"
+description: "Закон «Dong» — E&F 1.15.3, `law_spe_dong_currency`"
 project: vic3
 audience: agent
 source: ef

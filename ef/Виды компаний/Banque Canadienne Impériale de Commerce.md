@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banque Canadienne Impériale de Commerce» — E&F 1.13, `company_CanadianImperialBankOfCommerce`"
+description: "Вид компании «Banque Canadienne Impériale de Commerce» — E&F 1.15.3, `company_CanadianImperialBankOfCommerce`"
 project: vic3
 audience: agent
 source: ef

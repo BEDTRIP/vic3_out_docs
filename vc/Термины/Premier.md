@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода VC «Premier» — подсказка-понятие Victoria 3 1.15.2 (`concept_premier`)"
+description: "Термин мода VC «Premier» — подсказка-понятие Victoria 3 1.15.3 (`concept_premier`)"
 project: vic3
 audience: agent
 source: vc

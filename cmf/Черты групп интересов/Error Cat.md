@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Error Cat» — CMF 1.15.2, `com_error_fix_bug`"
+description: "Черта группы интересов «Error Cat» — CMF 1.15.3, `com_error_fix_bug`"
 project: vic3
 audience: agent
 source: cmf

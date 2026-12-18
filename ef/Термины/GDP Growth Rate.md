@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «GDP Growth Rate» — подсказка-понятие Victoria 3 1.13 (`concept_gdp_growth_rate`)"
+description: "Термин мода E&F «GDP Growth Rate» — подсказка-понятие Victoria 3 1.15.3 (`concept_gdp_growth_rate`)"
 project: vic3
 audience: agent
 source: ef

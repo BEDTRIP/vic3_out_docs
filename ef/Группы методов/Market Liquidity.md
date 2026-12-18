@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Market Liquidity» — E&F 1.13, `pmg_market_liquidity`"
+description: "Группа методов производства «Market Liquidity» — E&F 1.15.3, `pmg_market_liquidity`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода VC «Chief Justice» — подсказка-понятие Victoria 3 1.15.2 (`concept_chief_justice`)"
+description: "Термин мода VC «Chief Justice» — подсказка-понятие Victoria 3 1.15.3 (`concept_chief_justice`)"
 project: vic3
 audience: agent
 source: vc

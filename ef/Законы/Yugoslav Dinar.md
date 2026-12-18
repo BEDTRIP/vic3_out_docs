@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Yugoslav Dinar» — E&F 1.13, `law_dinar_yugoslav_dinar_currency`"
+description: "Закон «Yugoslav Dinar» — E&F 1.15.3, `law_dinar_yugoslav_dinar_currency`"
 project: vic3
 audience: agent
 source: ef

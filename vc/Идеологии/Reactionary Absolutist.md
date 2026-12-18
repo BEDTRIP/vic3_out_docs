@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Reactionary Absolutist» — VC 1.15.2, `ideology_reactionism_leader`"
+description: "Идеология «Reactionary Absolutist» — VC 1.15.3, `ideology_reactionism_leader`"
 project: vic3
 audience: agent
 source: vc

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Scudo Pontificio» — E&F 1.13, `law_lira_scudo_pontificio_currency`"
+description: "Закон «Scudo Pontificio» — E&F 1.15.3, `law_lira_scudo_pontificio_currency`"
 project: vic3
 audience: agent
 source: ef

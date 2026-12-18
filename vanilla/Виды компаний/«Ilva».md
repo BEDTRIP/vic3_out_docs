@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Ilva»» — ваниль 1.15.2, `company_ilva`"
+description: "Вид компании ««Ilva»» — ваниль 1.15.3, `company_ilva`"
 project: vic3
 audience: agent
 source: vanilla

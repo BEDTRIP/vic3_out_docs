@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода VC «Grand Vizier» — подсказка-понятие Victoria 3 1.15.2 (`concept_grand_vizier`)"
+description: "Термин мода VC «Grand Vizier» — подсказка-понятие Victoria 3 1.15.3 (`concept_grand_vizier`)"
 project: vic3
 audience: agent
 source: vc

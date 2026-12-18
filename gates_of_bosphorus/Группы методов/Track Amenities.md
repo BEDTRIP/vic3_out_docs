@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Track Amenities» — Gates of Bosphorus 1.15.2, `pmg_gbbf_track_amenities`"
+description: "Группа методов производства «Track Amenities» — Gates of Bosphorus 1.15.3, `pmg_gbbf_track_amenities`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Track Amenities
 
-Группа методов производства · `pmg_gbbf_track_amenities` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:122`
+Группа методов производства · `pmg_gbbf_track_amenities` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:144`
 
 ## Поля
 

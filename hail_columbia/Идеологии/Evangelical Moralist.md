@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Evangelical Moralist» — Hail Columbia 1.15.2, `ideology_usfp_evangelical_moralist`"
+description: "Идеология «Evangelical Moralist» — Hail Columbia 1.15.3, `ideology_usfp_evangelical_moralist`"
 project: vic3
 audience: agent
 source: hail_columbia

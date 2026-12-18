@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Estonian Kroon» — E&F 1.13, `law_krone_estonian_kroon_currency`"
+description: "Закон «Estonian Kroon» — E&F 1.15.3, `law_krone_estonian_kroon_currency`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта персонажа «special_ottoman_fatih» — VC 1.15.2, `special_ottoman_fatih`"
+description: "Черта персонажа «special_ottoman_fatih» — VC 1.15.3, `special_ottoman_fatih`"
 project: vic3
 audience: agent
 source: vc

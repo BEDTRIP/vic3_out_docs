@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banque de Montréal» — E&F 1.13, `company_BankOfMontreal`"
+description: "Вид компании «Banque de Montréal» — E&F 1.15.3, `company_BankOfMontreal`"
 project: vic3
 audience: agent
 source: ef

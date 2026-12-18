@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Pound Sterling» — E&F 1.13, `law_pound_sterling_currency`"
+description: "Закон «Pound Sterling» — E&F 1.15.3, `law_pound_sterling_currency`"
 project: vic3
 audience: agent
 source: ef

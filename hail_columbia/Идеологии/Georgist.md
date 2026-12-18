@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Georgist» — Hail Columbia 1.15.2, `ideology_usfp_georgist_leader`"
+description: "Идеология «Georgist» — Hail Columbia 1.15.3, `ideology_usfp_georgist_leader`"
 project: vic3
 audience: agent
 source: hail_columbia

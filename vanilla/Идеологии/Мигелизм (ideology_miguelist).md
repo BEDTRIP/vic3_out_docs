@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Мигелизм (ideology_miguelist)» — ваниль 1.15.2, `ideology_miguelist`"
+description: "Идеология «Мигелизм (ideology_miguelist)» — ваниль 1.15.3, `ideology_miguelist`"
 project: vic3
 audience: agent
 source: vanilla

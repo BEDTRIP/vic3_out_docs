@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Конвейерное производство (pm_assembly_lines_building_tooling_workshop)» — ваниль 1.15.2, `pm_assembly_lines_building_tooling_workshop`"
+description: "Метод производства «Конвейерное производство (pm_assembly_lines_building_tooling_workshop)» — ваниль 1.15.3, `pm_assembly_lines_building_tooling_workshop`"
 project: vic3
 audience: agent
 source: vanilla

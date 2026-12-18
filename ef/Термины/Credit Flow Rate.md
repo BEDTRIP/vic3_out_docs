@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Credit Flow Rate» — подсказка-понятие Victoria 3 1.13 (`concept_credit_flow_rate`)"
+description: "Термин мода E&F «Credit Flow Rate» — подсказка-понятие Victoria 3 1.15.3 (`concept_credit_flow_rate`)"
 project: vic3
 audience: agent
 source: ef

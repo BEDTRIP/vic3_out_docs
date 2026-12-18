@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Chicago Stock Exchange» — E&F 1.13, `building_financial_centre_usa_2`"
+description: "Здание «Chicago Stock Exchange» — E&F 1.15.3, `building_financial_centre_usa_2`"
 project: vic3
 audience: agent
 source: ef

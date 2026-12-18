@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Плюрализм (ideology_pluralist_movement_4)» — ваниль 1.15.2, `ideology_pluralist_movement_4`"
+description: "Идеология «Плюрализм (ideology_pluralist_movement_4)» — ваниль 1.15.3, `ideology_pluralist_movement_4`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Плюрализм (ideology_pluralist_movement_4)
 
-Идеология · `ideology_pluralist_movement_4` · `common/ideologies/03_ig_ideologies_movement.txt:1296`
+Идеология · `ideology_pluralist_movement_4` · `common/ideologies/03_ig_ideologies_movement.txt:1303`
 
 ## Поля
 

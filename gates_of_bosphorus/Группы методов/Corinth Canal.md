@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Corinth Canal» — Gates of Bosphorus 1.15.2, `pmg_gbbf_corinth_canal`"
+description: "Группа методов производства «Corinth Canal» — Gates of Bosphorus 1.15.3, `pmg_gbbf_corinth_canal`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Corinth Canal
 
-Группа методов производства · `pmg_gbbf_corinth_canal` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:38`
+Группа методов производства · `pmg_gbbf_corinth_canal` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:60`
 
 ## Поля
 

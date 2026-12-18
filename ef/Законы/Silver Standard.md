@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Silver Standard» — E&F 1.13, `law_silver_standard`"
+description: "Закон «Silver Standard» — E&F 1.15.3, `law_silver_standard`"
 project: vic3
 audience: agent
 source: ef

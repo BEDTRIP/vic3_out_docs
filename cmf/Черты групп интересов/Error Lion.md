@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Error Lion» — CMF 1.15.2, `com_error_lion`"
+description: "Черта группы интересов «Error Lion» — CMF 1.15.3, `com_error_lion`"
 project: vic3
 audience: agent
 source: cmf

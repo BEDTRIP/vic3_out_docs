@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Compañía Sansinena de Carnes Congeladas» — ваниль 1.15.2, `company_compania_sansinena_de_carnes_congeladas`"
+description: "Вид компании «Compañía Sansinena de Carnes Congeladas» — ваниль 1.15.3, `company_compania_sansinena_de_carnes_congeladas`"
 project: vic3
 audience: agent
 source: vanilla

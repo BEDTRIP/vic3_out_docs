@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «De Nederlandsche Bank» — E&F 1.13, `company_DeNederlandscheBank`"
+description: "Вид компании «De Nederlandsche Bank» — E&F 1.15.3, `company_DeNederlandscheBank`"
 project: vic3
 audience: agent
 source: ef

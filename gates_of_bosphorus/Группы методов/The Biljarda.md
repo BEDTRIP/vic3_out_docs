@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «The Biljarda» — Gates of Bosphorus 1.15.2, `pmg_gbbf_biljarda`"
+description: "Группа методов производства «The Biljarda» — Gates of Bosphorus 1.15.3, `pmg_gbbf_biljarda`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # The Biljarda
 
-Группа методов производства · `pmg_gbbf_biljarda` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:1`
+Группа методов производства · `pmg_gbbf_biljarda` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:23`
 
 ## Поля
 

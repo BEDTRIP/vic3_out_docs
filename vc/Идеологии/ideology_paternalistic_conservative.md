@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «ideology_paternalistic_conservative» — VC 1.15.2, `ideology_paternalistic_conservative`"
+description: "Идеология «ideology_paternalistic_conservative» — VC 1.15.3, `ideology_paternalistic_conservative`"
 project: vic3
 audience: agent
 source: vc

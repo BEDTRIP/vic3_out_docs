@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Norsk Hydroelektrisk Kvælstofaktieselskap» — ваниль 1.15.2, `company_norsk_hydro`"
+description: "Вид компании «Norsk Hydroelektrisk Kvælstofaktieselskap» — ваниль 1.15.3, `company_norsk_hydro`"
 project: vic3
 audience: agent
 source: vanilla

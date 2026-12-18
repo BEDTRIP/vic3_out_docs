@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Österreichische Nationalbank» — E&F 1.13, `company_OesterreichischeNationalbank`"
+description: "Вид компании «Österreichische Nationalbank» — E&F 1.15.3, `company_OesterreichischeNationalbank`"
 project: vic3
 audience: agent
 source: ef

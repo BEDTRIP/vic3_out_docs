@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Private Ownership (pmg_private_ownership_mining_stock)» — E&F 1.13, `pmg_private_ownership_mining_stock`"
+description: "Группа методов производства «Private Ownership (pmg_private_ownership_mining_stock)» — E&F 1.15.3, `pmg_private_ownership_mining_stock`"
 project: vic3
 audience: agent
 source: ef

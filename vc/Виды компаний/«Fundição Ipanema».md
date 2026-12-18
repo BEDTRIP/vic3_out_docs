@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Fundição Ipanema»» — VC 1.15.2, `company_fundicao_ipanema`"
+description: "Вид компании ««Fundição Ipanema»» — VC 1.15.3, `company_fundicao_ipanema`"
 project: vic3
 audience: agent
 source: vc
@@ -13,7 +13,7 @@ replaces: "[[vanilla/Виды компаний/«Fundição Ipanema»]]"
 ---
 # «Fundição Ipanema»
 
-Вид компании · `company_fundicao_ipanema` · `common/company_types/joi_companies.txt:8609`
+Вид компании · `company_fundicao_ipanema` · `common/company_types/joi_companies.txt:8608`
 
 ## Отличия от ваниль
 
@@ -22,6 +22,7 @@ replaces: "[[vanilla/Виды компаний/«Fundição Ipanema»]]"
 - **possible**: изменено
 - **prosperity_modifier**: изменено
 - **ai_construction_targets**: изменено
+- **category**: убрано
 - **prestige_goods_trigger**: убрано
 
 ## Поля
@@ -33,13 +34,13 @@ replaces: "[[vanilla/Виды компаний/«Fundição Ipanema»]]"
 - **building_types**: [[vc/Здания/Сталелитейные заводы|Сталелитейные заводы]], [[vc/Здания/Железные рудники|Железные рудники]], [[vc/Здания/Заводы боеприпасов|Заводы боеприпасов]]
 - **extension_building_types**: [[vc/Здания/Угольные шахты|Угольные шахты]]
 - **possible_prestige_goods**: `prestige_good_generic_steel`
-- **potential**: скрипт, строки 8631–8635
-- **attainable**: скрипт, строки 8637–8643
-- **possible**: скрипт, строки 8645–8658
+- **potential**: скрипт, строки 8630–8634
+- **attainable**: скрипт, строки 8636–8642
+- **possible**: скрипт, строки 8644–8657
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы B#^m-building-steel-mill-throughput-add|building_steel_mill_throughput_add]] = `0.1` → [[vc/Здания/Сталелитейные заводы|Сталелитейные заводы]]
   - [[vanilla/движок/Модификаторы B#^m-building-arms-industry-throughput-add|building_arms_industry_throughput_add]] = `0.1` → [[vc/Здания/Оружейные заводы|Оружейные заводы]]
   - [[vanilla/движок/Модификаторы G#^m-goods-output-iron-mult|goods_output_iron_mult]] = `0.25` → [[vanilla/Товары/Железо|Железо]]
-- **ai_will_do**: скрипт, строки 8666–8671
-- **ai_construction_targets**: скрипт, строки 8673–8686
-- **ai_weight**: скрипт, строки 8688–8690
+- **ai_will_do**: скрипт, строки 8665–8670
+- **ai_construction_targets**: скрипт, строки 8672–8685
+- **ai_weight**: скрипт, строки 8687–8689

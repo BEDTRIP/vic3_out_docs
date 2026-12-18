@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Chase Bank» — E&F 1.13, `company_ChaseBank`"
+description: "Вид компании «Chase Bank» — E&F 1.15.3, `company_ChaseBank`"
 project: vic3
 audience: agent
 source: ef

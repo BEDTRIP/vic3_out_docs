@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Localist» — Hail Columbia 1.15.2, `ideology_usfp_localist`"
+description: "Идеология «Localist» — Hail Columbia 1.15.3, `ideology_usfp_localist`"
 project: vic3
 audience: agent
 source: hail_columbia

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Товар «Manufacture Stock» — E&F 1.13, `manufacture_stock`"
+description: "Товар «Manufacture Stock» — E&F 1.15.3, `manufacture_stock`"
 project: vic3
 audience: agent
 source: ef

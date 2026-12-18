@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «National Currency Production» — E&F 1.13, `pm_currency_liquidity_currency`"
+description: "Метод производства «National Currency Production» — E&F 1.15.3, `pm_currency_liquidity_currency`"
 project: vic3
 audience: agent
 source: ef

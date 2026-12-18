@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Cassa di Risparmio di» — E&F 1.13, `company_CassaDiRisparmioDiTorino`"
+description: "Вид компании «Cassa di Risparmio di» — E&F 1.15.3, `company_CassaDiRisparmioDiTorino`"
 project: vic3
 audience: agent
 source: ef

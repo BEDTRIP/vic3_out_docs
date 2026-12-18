@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Hispano Colonial» — E&F 1.13, `company_BancoHispanoColonial`"
+description: "Вид компании «Banco Hispano Colonial» — E&F 1.15.3, `company_BancoHispanoColonial`"
 project: vic3
 audience: agent
 source: ef

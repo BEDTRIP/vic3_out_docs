@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Утилитаризм (ideology_utilitarian_leader)» — ваниль 1.15.2, `ideology_utilitarian_leader`"
+description: "Идеология «Утилитаризм (ideology_utilitarian_leader)» — ваниль 1.15.3, `ideology_utilitarian_leader`"
 project: vic3
 audience: agent
 source: vanilla

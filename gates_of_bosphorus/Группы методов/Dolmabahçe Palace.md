@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Dolmabahçe Palace» — Gates of Bosphorus 1.15.2, `pmg_gbbf_dolmabahce_palace`"
+description: "Группа методов производства «Dolmabahçe Palace» — Gates of Bosphorus 1.15.3, `pmg_gbbf_dolmabahce_palace`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Dolmabahçe Palace
 
-Группа методов производства · `pmg_gbbf_dolmabahce_palace` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:50`
+Группа методов производства · `pmg_gbbf_dolmabahce_palace` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:72`
 
 ## Поля
 

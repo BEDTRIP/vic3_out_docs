@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Mexican Peso» — E&F 1.13, `law_peso_mexican_peso_currency`"
+description: "Закон «Mexican Peso» — E&F 1.15.3, `law_peso_mexican_peso_currency`"
 project: vic3
 audience: agent
 source: ef

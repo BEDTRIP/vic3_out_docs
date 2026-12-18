@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Царизм (ideology_tsarist)» — ваниль 1.15.2, `ideology_tsarist`"
+description: "Идеология «Царизм (ideology_tsarist)» — ваниль 1.15.3, `ideology_tsarist`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/00_ig_ideologies_flavored.txt]
 ---
 # Царизм (ideology_tsarist)
 
-Идеология · `ideology_tsarist` · `common/ideologies/00_ig_ideologies_flavored.txt:1767`
+Идеология · `ideology_tsarist` · `common/ideologies/00_ig_ideologies_flavored.txt:1766`
 
 ## Поля
 

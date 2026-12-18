@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Nacional Ultramarino» — E&F 1.13, `company_Bank_Ultramarino`"
+description: "Вид компании «Banco Nacional Ultramarino» — E&F 1.15.3, `company_Bank_Ultramarino`"
 project: vic3
 audience: agent
 source: ef

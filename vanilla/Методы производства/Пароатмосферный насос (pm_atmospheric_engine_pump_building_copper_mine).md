@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Пароатмосферный насос (pm_atmospheric_engine_pump_building_copper_mine)» — ваниль 1.15.2, `pm_atmospheric_engine_pump_building_copper_mine`"
+description: "Метод производства «Пароатмосферный насос (pm_atmospheric_engine_pump_building_copper_mine)» — ваниль 1.15.3, `pm_atmospheric_engine_pump_building_copper_mine`"
 project: vic3
 audience: agent
 source: vanilla

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Shanghai Sharebrokers' Association» — E&F 1.13, `building_financial_centre_chi`"
+description: "Здание «Shanghai Sharebrokers' Association» — E&F 1.15.3, `building_financial_centre_chi`"
 project: vic3
 audience: agent
 source: ef

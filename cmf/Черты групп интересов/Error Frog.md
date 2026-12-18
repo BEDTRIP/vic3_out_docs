@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Error Frog» — CMF 1.15.2, `com_error_frog`"
+description: "Черта группы интересов «Error Frog» — CMF 1.15.3, `com_error_frog`"
 project: vic3
 audience: agent
 source: cmf

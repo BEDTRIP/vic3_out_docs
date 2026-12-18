@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Товар «Silver» — E&F 1.13, `silver`"
+description: "Товар «Silver» — E&F 1.15.3, `silver`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «National Westminster Bank» — E&F 1.13, `company_NationalWestminsterBank`"
+description: "Вид компании «National Westminster Bank» — E&F 1.15.3, `company_NationalWestminsterBank`"
 project: vic3
 audience: agent
 source: ef

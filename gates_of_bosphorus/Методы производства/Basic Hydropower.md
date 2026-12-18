@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Basic Hydropower» — Gates of Bosphorus 1.15.2, `pm_gbbf_basic_hydropower`"
+description: "Метод производства «Basic Hydropower» — Gates of Bosphorus 1.15.3, `pm_gbbf_basic_hydropower`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Basic Hydropower
 
-Метод производства · `pm_gbbf_basic_hydropower` · `common/production_methods/gbbf_07_government_methods.txt:270`
+Метод производства · `pm_gbbf_basic_hydropower` · `common/production_methods/gbbf_07_government_methods.txt:359`
 
 ## Поля
 

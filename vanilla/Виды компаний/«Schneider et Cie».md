@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Schneider et Cie»» — ваниль 1.15.2, `company_schneider_creusot`"
+description: "Вид компании ««Schneider et Cie»» — ваниль 1.15.3, `company_schneider_creusot`"
 project: vic3
 audience: agent
 source: vanilla
@@ -21,7 +21,7 @@ paths: [.vanillaVIC3/common/company_types/00_companies_france.txt]
 - **flavored_company**: `yes`
 - **preferred_headquarters**: `STATE_BURGUNDY`
 - **building_types**: [[vanilla/Здания/Сталелитейные заводы|Сталелитейные заводы]], [[vanilla/Здания/Артиллерийские заводы|Артиллерийские заводы]], [[vanilla/Здания/Моторные заводы|Моторные заводы]]
-- **extension_building_types**: [[vanilla/Здания/Автомобильные заводы|Автомобильные заводы]], [[vanilla/Здания/Верфи|Верфи]]
+- **extension_building_types**: [[vanilla/Здания/Электрозаводы|Электрозаводы]], [[vanilla/Здания/Производства инструментов|Производства инструментов]]
 - **possible_prestige_goods**: `prestige_good_schneider_guns`
 - **potential**: скрипт, строки 90–92
 - **attainable**: скрипт, строки 94–100

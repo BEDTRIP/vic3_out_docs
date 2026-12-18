@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Технология «Private Liquidity Provision» — E&F 1.13, `private_liquidity_provision`"
+description: "Технология «Private Liquidity Provision» — E&F 1.15.3, `private_liquidity_provision`"
 project: vic3
 audience: agent
 source: ef

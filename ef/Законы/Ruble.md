@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Ruble» — E&F 1.13, `law_spe_ruble_currency`"
+description: "Закон «Ruble» — E&F 1.15.3, `law_spe_ruble_currency`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Hanseong Jeongi Hoesa»» — ваниль 1.15.2, `company_hanseong_jeongi_hoesa`"
+description: "Вид компании ««Hanseong Jeongi Hoesa»» — ваниль 1.15.3, `company_hanseong_jeongi_hoesa`"
 project: vic3
 audience: agent
 source: vanilla

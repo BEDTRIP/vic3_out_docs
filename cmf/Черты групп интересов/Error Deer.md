@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Черта группы интересов «Error Deer» — CMF 1.15.2, `com_error_deer`"
+description: "Черта группы интересов «Error Deer» — CMF 1.15.3, `com_error_deer`"
 project: vic3
 audience: agent
 source: cmf

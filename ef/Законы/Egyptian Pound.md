@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Egyptian Pound» — E&F 1.13, `law_pound_egyptian_pound_currency`"
+description: "Закон «Egyptian Pound» — E&F 1.15.3, `law_pound_egyptian_pound_currency`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Toronto Stock Exchange» — E&F 1.13, `building_financial_centre_ont`"
+description: "Здание «Toronto Stock Exchange» — E&F 1.15.3, `building_financial_centre_ont`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Minting Type» — E&F 1.13, `pmg_minting_type`"
+description: "Группа методов производства «Minting Type» — E&F 1.15.3, `pmg_minting_type`"
 project: vic3
 audience: agent
 source: ef

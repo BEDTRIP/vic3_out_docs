@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Financial Product - Bond» — подсказка-понятие Victoria 3 1.13 (`concept_financial_product_bond`)"
+description: "Термин мода E&F «Financial Product - Bond» — подсказка-понятие Victoria 3 1.15.3 (`concept_financial_product_bond`)"
 project: vic3
 audience: agent
 source: ef

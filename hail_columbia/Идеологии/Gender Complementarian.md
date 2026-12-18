@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Gender Complementarian» — Hail Columbia 1.15.2, `ideology_usfp_gender_complementarian`"
+description: "Идеология «Gender Complementarian» — Hail Columbia 1.15.3, `ideology_usfp_gender_complementarian`"
 project: vic3
 audience: agent
 source: hail_columbia

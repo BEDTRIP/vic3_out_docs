@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Коммунизм (ideology_communist_movement)» — ваниль 1.15.2, `ideology_communist_movement`"
+description: "Идеология «Коммунизм (ideology_communist_movement)» — ваниль 1.15.3, `ideology_communist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Коммунизм (ideology_communist_movement)
 
-Идеология · `ideology_communist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:496`
+Идеология · `ideology_communist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:503`
 
 ## Поля
 

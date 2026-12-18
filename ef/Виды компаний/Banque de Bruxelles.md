@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banque de Bruxelles» — E&F 1.13, `company_BanqueDeBruxelles`"
+description: "Вид компании «Banque de Bruxelles» — E&F 1.15.3, `company_BanqueDeBruxelles`"
 project: vic3
 audience: agent
 source: ef

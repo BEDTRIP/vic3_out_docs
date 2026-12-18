@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Asphalt Roads» — Gates of Bosphorus 1.15.2, `pm_gbbf_asphalt_roads`"
+description: "Метод производства «Asphalt Roads» — Gates of Bosphorus 1.15.3, `pm_gbbf_asphalt_roads`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Asphalt Roads
 
-Метод производства · `pm_gbbf_asphalt_roads` · `common/production_methods/gbbf_07_government_methods.txt:115`
+Метод производства · `pm_gbbf_asphalt_roads` · `common/production_methods/gbbf_07_government_methods.txt:204`
 
 ## Поля
 

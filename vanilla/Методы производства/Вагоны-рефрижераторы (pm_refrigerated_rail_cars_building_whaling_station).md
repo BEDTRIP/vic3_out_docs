@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Вагоны-рефрижераторы (pm_refrigerated_rail_cars_building_whaling_station)» — ваниль 1.15.2, `pm_refrigerated_rail_cars_building_whaling_station`"
+description: "Метод производства «Вагоны-рефрижераторы (pm_refrigerated_rail_cars_building_whaling_station)» — ваниль 1.15.3, `pm_refrigerated_rail_cars_building_whaling_station`"
 project: vic3
 audience: agent
 source: vanilla

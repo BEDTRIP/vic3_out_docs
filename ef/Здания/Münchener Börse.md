@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Münchener Börse» — E&F 1.13, `building_financial_centre_bav`"
+description: "Здание «Münchener Börse» — E&F 1.15.3, `building_financial_centre_bav`"
 project: vic3
 audience: agent
 source: ef

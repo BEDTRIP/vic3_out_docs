@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Rheinmetall» — ваниль 1.15.2, `company_rheinmetall`"
+description: "Вид компании «Rheinmetall» — ваниль 1.15.3, `company_rheinmetall`"
 project: vic3
 audience: agent
 source: vanilla
@@ -24,13 +24,13 @@ paths: [.vanillaVIC3/common/company_types/00_companies_germany.txt]
 - **extension_building_types**: [[vanilla/Здания/Моторные заводы|Моторные заводы]], [[vanilla/Здания/Сталелитейные заводы|Сталелитейные заводы]]
 - **possible_prestige_goods**: `prestige_good_generic_artillery`
 - **prestige_goods_trigger**: скрипт, строки 115–120
-- **potential**: скрипт, строки 122–124
-- **attainable**: скрипт, строки 126–135
-- **possible**: скрипт, строки 137–154
+- **potential**: скрипт, строки 122–127
+- **attainable**: скрипт, строки 129–138
+- **possible**: скрипт, строки 140–157
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы U#^m-unit-combat-unit-type-siege-artillery-offense-mult|unit_combat_unit_type_siege_artillery_offense_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы U#^m-unit-combat-unit-type-shrapnel-artillery-offense-mult|unit_combat_unit_type_shrapnel_artillery_offense_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы U#^m-unit-army-defense-mult|unit_army_defense_mult]] = `0.05`
-- **ai_will_do**: скрипт, строки 162–171
-- **ai_construction_targets**: скрипт, строки 173–204
-- **ai_weight**: скрипт, строки 206–208
+- **ai_will_do**: скрипт, строки 165–174
+- **ai_construction_targets**: скрипт, строки 176–207
+- **ai_weight**: скрипт, строки 209–211

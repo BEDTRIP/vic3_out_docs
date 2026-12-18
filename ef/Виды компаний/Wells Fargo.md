@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Wells Fargo» — E&F 1.13, `company_BankWellsFargo`"
+description: "Вид компании «Wells Fargo» — E&F 1.15.3, `company_BankWellsFargo`"
 project: vic3
 audience: agent
 source: ef

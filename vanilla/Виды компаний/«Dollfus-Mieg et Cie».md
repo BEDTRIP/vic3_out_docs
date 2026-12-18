@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Dollfus-Mieg et Cie»» — ваниль 1.15.2, `company_dmc`"
+description: "Вид компании ««Dollfus-Mieg et Cie»» — ваниль 1.15.3, `company_dmc`"
 project: vic3
 audience: agent
 source: vanilla

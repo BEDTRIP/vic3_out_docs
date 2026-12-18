@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Местечковый традиционализм (ideology_traditionalist_minoritarian_movement)» — ваниль 1.15.2, `ideology_traditionalist_minoritarian_movement`"
+description: "Идеология «Местечковый традиционализм (ideology_traditionalist_minoritarian_movement)» — ваниль 1.15.3, `ideology_traditionalist_minoritarian_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Местечковый традиционализм (ideology_traditionalist_minoritarian_movement)
 
-Идеология · `ideology_traditionalist_minoritarian_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1140`
+Идеология · `ideology_traditionalist_minoritarian_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1147`
 
 ## Поля
 

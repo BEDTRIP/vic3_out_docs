@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Deutsche Bank» — E&F 1.13, `company_DeutscheBank`"
+description: "Вид компании «Deutsche Bank» — E&F 1.15.3, `company_DeutscheBank`"
 project: vic3
 audience: agent
 source: ef

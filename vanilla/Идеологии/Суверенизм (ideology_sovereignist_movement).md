@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Суверенизм (ideology_sovereignist_movement)» — ваниль 1.15.2, `ideology_sovereignist_movement`"
+description: "Идеология «Суверенизм (ideology_sovereignist_movement)» — ваниль 1.15.3, `ideology_sovereignist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Суверенизм (ideology_sovereignist_movement)
 
-Идеология · `ideology_sovereignist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1309`
+Идеология · `ideology_sovereignist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1316`
 
 ## Поля
 

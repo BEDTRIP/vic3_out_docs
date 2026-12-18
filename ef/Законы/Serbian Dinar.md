@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Serbian Dinar» — E&F 1.13, `law_dinar_serbian_dinar_currency`"
+description: "Закон «Serbian Dinar» — E&F 1.15.3, `law_dinar_serbian_dinar_currency`"
 project: vic3
 audience: agent
 source: ef

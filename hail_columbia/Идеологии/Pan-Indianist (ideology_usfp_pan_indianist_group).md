@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Pan-Indianist (ideology_usfp_pan_indianist_group)» — Hail Columbia 1.15.2, `ideology_usfp_pan_indianist_group`"
+description: "Идеология «Pan-Indianist (ideology_usfp_pan_indianist_group)» — Hail Columbia 1.15.3, `ideology_usfp_pan_indianist_group`"
 project: vic3
 audience: agent
 source: hail_columbia

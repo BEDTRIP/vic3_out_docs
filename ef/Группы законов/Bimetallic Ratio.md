@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа законов «Bimetallic Ratio» — E&F 1.13, `lawgroup_bimetalism_ratio`"
+description: "Группа законов «Bimetallic Ratio» — E&F 1.15.3, `lawgroup_bimetalism_ratio`"
 project: vic3
 audience: agent
 source: ef

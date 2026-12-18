@@ -1,16 +1,16 @@
 ---
 type: explanation
-description: "Метод производства «Школа архитектуры» — Morgenröte 1.15.2, `pm_artists_arts_academy_school`"
+description: "Метод производства «School of Architecture» — Morgenröte 1.15.3, `pm_artists_arts_academy_school`"
 project: vic3
 audience: agent
 source: morgenrote
-aliases: ["Школа архитектуры", "School of Architecture", "pm_artists_arts_academy_school"]
+aliases: ["School of Architecture", "pm_artists_arts_academy_school"]
 tags: [Morgenröte, метод-производства]
 generated: "v3 graph objects; ручной раздел — «## Зачем в механике»"
 key: pm_artists_arts_academy_school
 paths: [Morgenrote/common/production_methods/mr_arts_artists_production_methods.txt]
 ---
-# Школа архитектуры
+# School of Architecture
 
 Метод производства · `pm_artists_arts_academy_school` · `common/production_methods/mr_arts_artists_production_methods.txt:117`
 

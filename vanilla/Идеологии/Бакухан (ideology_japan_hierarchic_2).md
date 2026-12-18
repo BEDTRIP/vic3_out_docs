@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Бакухан (ideology_japan_hierarchic_2)» — ваниль 1.15.2, `ideology_japan_hierarchic_2`"
+description: "Идеология «Бакухан (ideology_japan_hierarchic_2)» — ваниль 1.15.3, `ideology_japan_hierarchic_2`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/00_ig_ideologies_flavored.txt]
 ---
 # Бакухан (ideology_japan_hierarchic_2)
 
-Идеология · `ideology_japan_hierarchic_2` · `common/ideologies/00_ig_ideologies_flavored.txt:1710`
+Идеология · `ideology_japan_hierarchic_2` · `common/ideologies/00_ig_ideologies_flavored.txt:1709`
 
 ## Поля
 

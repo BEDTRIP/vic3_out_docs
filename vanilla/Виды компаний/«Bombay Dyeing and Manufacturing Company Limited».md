@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Bombay Dyeing and Manufacturing Company Limited»» — ваниль 1.15.2, `company_bombay_dyeing_company`"
+description: "Вид компании ««Bombay Dyeing and Manufacturing Company Limited»» — ваниль 1.15.3, `company_bombay_dyeing_company`"
 project: vic3
 audience: agent
 source: vanilla

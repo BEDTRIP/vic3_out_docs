@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Позитивист (ideology_positivist_movement)» — ваниль 1.15.2, `ideology_positivist_movement`"
+description: "Идеология «Позитивист (ideology_positivist_movement)» — ваниль 1.15.3, `ideology_positivist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Позитивист (ideology_positivist_movement)
 
-Идеология · `ideology_positivist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:893`
+Идеология · `ideology_positivist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:900`
 
 ## Поля
 

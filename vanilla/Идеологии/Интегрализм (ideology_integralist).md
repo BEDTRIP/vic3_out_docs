@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Интегрализм (ideology_integralist)» — ваниль 1.15.2, `ideology_integralist`"
+description: "Идеология «Интегрализм (ideology_integralist)» — ваниль 1.15.3, `ideology_integralist`"
 project: vic3
 audience: agent
 source: vanilla

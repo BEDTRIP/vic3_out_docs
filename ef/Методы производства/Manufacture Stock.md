@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Manufacture Stock» — E&F 1.13, `pm_private_ownership_majority_manufacture_stock`"
+description: "Метод производства «Manufacture Stock» — E&F 1.15.3, `pm_private_ownership_majority_manufacture_stock`"
 project: vic3
 audience: agent
 source: ef

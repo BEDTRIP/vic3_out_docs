@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Private Credit Ceiling» — подсказка-понятие Victoria 3 1.13 (`concept_private_credit_ceiling`)"
+description: "Термин мода E&F «Private Credit Ceiling» — подсказка-понятие Victoria 3 1.15.3 (`concept_private_credit_ceiling`)"
 project: vic3
 audience: agent
 source: ef

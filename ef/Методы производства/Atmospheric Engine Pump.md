@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Atmospheric Engine Pump» — E&F 1.13, `pm_atmospheric_engine_pump_building_silver_mine`"
+description: "Метод производства «Atmospheric Engine Pump» — E&F 1.15.3, `pm_atmospheric_engine_pump_building_silver_mine`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Сёдзёи (ideology_meiji_restorationist_movement_shojoi)» — ваниль 1.15.2, `ideology_meiji_restorationist_movement_shojoi`"
+description: "Идеология «Сёдзёи (ideology_meiji_restorationist_movement_shojoi)» — ваниль 1.15.3, `ideology_meiji_restorationist_movement_shojoi`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Сёдзёи (ideology_meiji_restorationist_movement_shojoi)
 
-Идеология · `ideology_meiji_restorationist_movement_shojoi` · `common/ideologies/03_ig_ideologies_movement.txt:1920`
+Идеология · `ideology_meiji_restorationist_movement_shojoi` · `common/ideologies/03_ig_ideologies_movement.txt:1927`
 
 ## Поля
 

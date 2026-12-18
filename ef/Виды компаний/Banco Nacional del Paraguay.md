@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Nacional del Paraguay» — E&F 1.13, `company_BancoNacionalDelParaguay`"
+description: "Вид компании «Banco Nacional del Paraguay» — E&F 1.15.3, `company_BancoNacionalDelParaguay`"
 project: vic3
 audience: agent
 source: ef

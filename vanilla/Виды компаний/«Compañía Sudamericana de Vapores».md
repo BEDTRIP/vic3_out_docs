@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Compañía Sudamericana de Vapores»» — ваниль 1.15.2, `company_sudamericana_de_vapores`"
+description: "Вид компании ««Compañía Sudamericana de Vapores»» — ваниль 1.15.3, `company_sudamericana_de_vapores`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/company_types/00_companies_cots.txt]
 ---
 # «Compañía Sudamericana de Vapores»
 
-Вид компании · `company_sudamericana_de_vapores` · `common/company_types/00_companies_cots.txt:546`
+Вид компании · `company_sudamericana_de_vapores` · `common/company_types/00_companies_cots.txt:547`
 
 ## Поля
 
@@ -22,12 +22,12 @@ paths: [.vanillaVIC3/common/company_types/00_companies_cots.txt]
 - **preferred_headquarters**: `STATE_SANTIAGO`
 - **building_types**: [[vanilla/Здания/Верфи|Верфи]]
 - **extension_building_types**: [[vanilla/Здания/Порты|Порты]], [[vanilla/Здания/Лесозаготовки|Лесозаготовки]]
-- **potential**: скрипт, строки 563–566
-- **attainable**: скрипт, строки 568–574
-- **possible**: скрипт, строки 576–588
+- **potential**: скрипт, строки 564–567
+- **attainable**: скрипт, строки 569–575
+- **possible**: скрипт, строки 577–589
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы S#^m-state-colony-growth-speed-mult|state_colony_growth_speed_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы C#^m-country-ship-group-supply-ships-construction-efficiency-add|country_ship_group_supply_ships_construction_efficiency_add]] = `0.1`
-- **ai_will_do**: скрипт, строки 595–601
-- **ai_construction_targets**: скрипт, строки 603–610
-- **ai_weight**: скрипт, строки 612–614
+- **ai_will_do**: скрипт, строки 596–602
+- **ai_construction_targets**: скрипт, строки 604–611
+- **ai_weight**: скрипт, строки 613–615

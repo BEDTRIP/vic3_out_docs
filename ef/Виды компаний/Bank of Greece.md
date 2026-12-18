@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Bank of Greece» — E&F 1.13, `company_bankofgreec`"
+description: "Вид компании «Bank of Greece» — E&F 1.15.3, `company_bankofgreec`"
 project: vic3
 audience: agent
 source: ef

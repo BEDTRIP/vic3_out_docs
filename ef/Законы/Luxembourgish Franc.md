@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Luxembourgish Franc» — E&F 1.13, `law_franc_luxembourgish_franc_currency`"
+description: "Закон «Luxembourgish Franc» — E&F 1.15.3, `law_franc_luxembourgish_franc_currency`"
 project: vic3
 audience: agent
 source: ef

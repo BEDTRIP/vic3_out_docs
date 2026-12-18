@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Compañía Real del Monte y Pachuca» — E&F 1.13, `company_basic_silver_mining_mex`"
+description: "Вид компании «Compañía Real del Monte y Pachuca» — E&F 1.15.3, `company_basic_silver_mining_mex`"
 project: vic3
 audience: agent
 source: ef

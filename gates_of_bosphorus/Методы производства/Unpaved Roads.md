@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Unpaved Roads» — Gates of Bosphorus 1.15.2, `pm_gbbf_unpaved_roads`"
+description: "Метод производства «Unpaved Roads» — Gates of Bosphorus 1.15.3, `pm_gbbf_unpaved_roads`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Unpaved Roads
 
-Метод производства · `pm_gbbf_unpaved_roads` · `common/production_methods/gbbf_07_government_methods.txt:73`
+Метод производства · `pm_gbbf_unpaved_roads` · `common/production_methods/gbbf_07_government_methods.txt:162`
 
 ## Поля
 

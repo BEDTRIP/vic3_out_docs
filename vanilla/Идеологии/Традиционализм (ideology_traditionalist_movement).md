@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Традиционализм (ideology_traditionalist_movement)» — ваниль 1.15.2, `ideology_traditionalist_movement`"
+description: "Идеология «Традиционализм (ideology_traditionalist_movement)» — ваниль 1.15.3, `ideology_traditionalist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Традиционализм (ideology_traditionalist_movement)
 
-Идеология · `ideology_traditionalist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1101`
+Идеология · `ideology_traditionalist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1108`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Равноправие (ideology_egalitarian_modern)» — ваниль 1.15.2, `ideology_egalitarian_modern`"
+description: "Идеология «Равноправие (ideology_egalitarian_modern)» — ваниль 1.15.3, `ideology_egalitarian_modern`"
 project: vic3
 audience: agent
 source: vanilla

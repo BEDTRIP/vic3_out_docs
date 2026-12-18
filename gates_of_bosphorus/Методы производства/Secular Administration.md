@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Secular Administration» — Gates of Bosphorus 1.15.2, `pm_gbbf_secular_administration`"
+description: "Метод производства «Secular Administration» — Gates of Bosphorus 1.15.3, `pm_gbbf_secular_administration`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Secular Administration
 
-Метод производства · `pm_gbbf_secular_administration` · `common/production_methods/gbbf_07_government_methods.txt:231`
+Метод производства · `pm_gbbf_secular_administration` · `common/production_methods/gbbf_07_government_methods.txt:320`
 
 ## Поля
 

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Mantero Seta» — TGR 1.15.2, `company_mantero_seta`"
+description: "Вид компании «Mantero Seta» — TGR 1.15.3, `company_mantero_seta`"
 project: vic3
 audience: agent
 source: tgr
@@ -18,7 +18,7 @@ replaces: "[[vanilla/Виды компаний/Mantero Seta]]"
 ## Отличия от ваниль
 
 - **icon**: `"gfx/interface/icons/company_icons/historical_company_icons/company_mantero_set…` → `"gfx/interface/icons/company_icons/historical_company_icons/ilva.dds"`
-- **background**: `"gfx/interface/icons/company_icons/company_backgrounds/comp_illu_mining.dds"` → `"gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_…`
+- **background**: `"gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_…` → `"gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_…`
 - **preferred_headquarters**: изменено
 - **building_types**: изменено
 - **extension_building_types**: изменено

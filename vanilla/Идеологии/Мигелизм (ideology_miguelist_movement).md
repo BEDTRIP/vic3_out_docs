@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Мигелизм (ideology_miguelist_movement)» — ваниль 1.15.2, `ideology_miguelist_movement`"
+description: "Идеология «Мигелизм (ideology_miguelist_movement)» — ваниль 1.15.3, `ideology_miguelist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Мигелизм (ideology_miguelist_movement)
 
-Идеология · `ideology_miguelist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1776`
+Идеология · `ideology_miguelist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1783`
 
 ## Поля
 

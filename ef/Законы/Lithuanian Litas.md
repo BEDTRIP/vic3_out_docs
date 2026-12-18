@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Lithuanian Litas» — E&F 1.13, `law_spe_lithuanian_litas_currency`"
+description: "Закон «Lithuanian Litas» — E&F 1.15.3, `law_spe_lithuanian_litas_currency`"
 project: vic3
 audience: agent
 source: ef

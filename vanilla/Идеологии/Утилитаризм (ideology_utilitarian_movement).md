@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Утилитаризм (ideology_utilitarian_movement)» — ваниль 1.15.2, `ideology_utilitarian_movement`"
+description: "Идеология «Утилитаризм (ideology_utilitarian_movement)» — ваниль 1.15.3, `ideology_utilitarian_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Утилитаризм (ideology_utilitarian_movement)
 
-Идеология · `ideology_utilitarian_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1341`
+Идеология · `ideology_utilitarian_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1348`
 
 ## Поля
 

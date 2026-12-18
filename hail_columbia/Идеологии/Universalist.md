@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Universalist» — Hail Columbia 1.15.2, `ideology_usfp_universalist`"
+description: "Идеология «Universalist» — Hail Columbia 1.15.3, `ideology_usfp_universalist`"
 project: vic3
 audience: agent
 source: hail_columbia

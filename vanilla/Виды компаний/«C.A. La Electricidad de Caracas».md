@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««C.A. La Electricidad de Caracas»» — ваниль 1.15.2, `company_electricidad_de_caracas`"
+description: "Вид компании ««C.A. La Electricidad de Caracas»» — ваниль 1.15.3, `company_electricidad_de_caracas`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/company_types/00_companies_cots.txt]
 ---
 # «C.A. La Electricidad de Caracas»
 
-Вид компании · `company_electricidad_de_caracas` · `common/company_types/00_companies_cots.txt:618`
+Вид компании · `company_electricidad_de_caracas` · `common/company_types/00_companies_cots.txt:619`
 
 ## Поля
 
@@ -22,12 +22,12 @@ paths: [.vanillaVIC3/common/company_types/00_companies_cots.txt]
 - **preferred_headquarters**: `STATE_MIRANDA`
 - **building_types**: [[vanilla/Здания/Электростанции|Электростанции]]
 - **extension_building_types**: [[vanilla/Здания/Моторные заводы|Моторные заводы]], [[vanilla/Здания/Угольные шахты|Угольные шахты]]
-- **potential**: скрипт, строки 635–638
-- **attainable**: скрипт, строки 640–646
-- **possible**: скрипт, строки 648–660
+- **potential**: скрипт, строки 636–639
+- **attainable**: скрипт, строки 641–647
+- **possible**: скрипт, строки 649–661
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы S#^m-state-infrastructure-from-population-add|state_infrastructure_from_population_add]] = `5`
   - [[vanilla/движок/Модификаторы S#^m-state-infrastructure-from-population-max-add|state_infrastructure_from_population_max_add]] = `10`
-- **ai_will_do**: скрипт, строки 667–673
-- **ai_construction_targets**: скрипт, строки 675–682
-- **ai_weight**: скрипт, строки 684–686
+- **ai_will_do**: скрипт, строки 668–674
+- **ai_construction_targets**: скрипт, строки 676–683
+- **ai_weight**: скрипт, строки 685–687

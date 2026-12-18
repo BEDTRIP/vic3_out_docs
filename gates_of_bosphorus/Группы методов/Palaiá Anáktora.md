@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Palaiá Anáktora» — Gates of Bosphorus 1.15.2, `pmg_gbbf_palaia_anaktora`"
+description: "Группа методов производства «Palaiá Anáktora» — Gates of Bosphorus 1.15.3, `pmg_gbbf_palaia_anaktora`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Palaiá Anáktora
 
-Группа методов производства · `pmg_gbbf_palaia_anaktora` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:98`
+Группа методов производства · `pmg_gbbf_palaia_anaktora` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:120`
 
 ## Поля
 

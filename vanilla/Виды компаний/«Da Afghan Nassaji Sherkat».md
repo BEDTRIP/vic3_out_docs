@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Da Afghan Nassaji Sherkat»» — ваниль 1.15.2, `company_da_afghan_nassaji_sherkat`"
+description: "Вид компании ««Da Afghan Nassaji Sherkat»» — ваниль 1.15.3, `company_da_afghan_nassaji_sherkat`"
 project: vic3
 audience: agent
 source: vanilla

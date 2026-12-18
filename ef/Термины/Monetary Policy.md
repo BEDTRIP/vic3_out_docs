@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода E&F «Monetary Policy» — подсказка-понятие Victoria 3 1.13 (`concept_monetary_policy`)"
+description: "Термин мода E&F «Monetary Policy» — подсказка-понятие Victoria 3 1.15.3 (`concept_monetary_policy`)"
 project: vic3
 audience: agent
 source: ef

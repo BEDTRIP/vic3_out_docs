@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Технология «Advanced Interbank Refinancing» — E&F 1.13, `advanced_interbank_refinancing`"
+description: "Технология «Advanced Interbank Refinancing» — E&F 1.15.3, `advanced_interbank_refinancing`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Сёдзёи (ideology_shojoi)» — ваниль 1.15.2, `ideology_shojoi`"
+description: "Идеология «Сёдзёи (ideology_shojoi)» — ваниль 1.15.3, `ideology_shojoi`"
 project: vic3
 audience: agent
 source: vanilla

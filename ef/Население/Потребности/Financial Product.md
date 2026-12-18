@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Потребность населения «Financial Product» — E&F 1.13, `popneed_financial_products`"
+description: "Потребность населения «Financial Product» — E&F 1.15.3, `popneed_financial_products`"
 project: vic3
 audience: agent
 source: ef

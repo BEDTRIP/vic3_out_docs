@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Revaluation» — E&F 1.13, `pm_revaluation`"
+description: "Метод производства «Revaluation» — E&F 1.15.3, `pm_revaluation`"
 project: vic3
 audience: agent
 source: ef

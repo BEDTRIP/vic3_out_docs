@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Grand East Plantations Ltd» — ваниль 1.15.2, `company_basic_colonial_plantations_1`"
+description: "Вид компании «Grand East Plantations Ltd» — ваниль 1.15.3, `company_basic_colonial_plantations_1`"
 project: vic3
 audience: agent
 source: vanilla

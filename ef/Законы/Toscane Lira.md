@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Toscane Lira» — E&F 1.13, `law_lira_toscane_lira_currency`"
+description: "Закон «Toscane Lira» — E&F 1.15.3, `law_lira_toscane_lira_currency`"
 project: vic3
 audience: agent
 source: ef

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Фашизм (ideology_fascist)» — ваниль 1.15.2, `ideology_fascist`"
+description: "Идеология «Фашизм (ideology_fascist)» — ваниль 1.15.3, `ideology_fascist`"
 project: vic3
 audience: agent
 source: vanilla

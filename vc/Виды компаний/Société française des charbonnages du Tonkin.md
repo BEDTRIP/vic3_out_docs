@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Société française des charbonnages du Tonkin» — VC 1.15.2, `company_societe_francaise_charbonnages_du_tonkin`"
+description: "Вид компании «Société française des charbonnages du Tonkin» — VC 1.15.3, `company_societe_francaise_charbonnages_du_tonkin`"
 project: vic3
 audience: agent
 source: vc
@@ -13,7 +13,7 @@ replaces: "[[vanilla/Виды компаний/Société française des charbonn
 ---
 # Société française des charbonnages du Tonkin
 
-Вид компании · `company_societe_francaise_charbonnages_du_tonkin` · `common/company_types/joi_companies.txt:7871`
+Вид компании · `company_societe_francaise_charbonnages_du_tonkin` · `common/company_types/joi_companies.txt:7870`
 
 ## Отличия от ваниль
 
@@ -36,14 +36,14 @@ replaces: "[[vanilla/Виды компаний/Société française des charbonn
 - **building_types**: [[vc/Здания/Угольные шахты|Угольные шахты]], [[vc/Здания/Лесозаготовки|Лесозаготовки]], [[vanilla/Здания/Порты|Порты]]
 - **extension_building_types**: [[vanilla/Здания/Железные дороги|Железные дороги]], [[vanilla/Здания/Электростанции|Электростанции]]
 - **possible_prestige_goods**: `prestige_good_generic_merchant_marine`
-- **prestige_goods_trigger**: скрипт, строки 7896–7901
-- **potential**: скрипт, строки 7903–7905
-- **attainable**: скрипт, строки 7907–7915
-- **possible**: скрипт, строки 7917–7928
+- **prestige_goods_trigger**: скрипт, строки 7895–7900
+- **potential**: скрипт, строки 7902–7904
+- **attainable**: скрипт, строки 7906–7914
+- **possible**: скрипт, строки 7916–7927
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы S#^m-state-birth-rate-mult|state_birth_rate_mult]] = `0.1`
   - [[vanilla/движок/Модификаторы G#^m-goods-output-coal-mult|goods_output_coal_mult]] = `0.1` → [[vanilla/Товары/Уголь|Уголь]]
   - [[vanilla/движок/Модификаторы G#^m-goods-output-hardwood-mult|goods_output_hardwood_mult]] = `0.1` → [[vanilla/Товары/Твёрдая древесина|Твёрдая древесина]]
-- **ai_will_do**: скрипт, строки 7936–7941
-- **ai_construction_targets**: скрипт, строки 7943–7950
-- **ai_weight**: скрипт, строки 7952–7954
+- **ai_will_do**: скрипт, строки 7935–7940
+- **ai_construction_targets**: скрипт, строки 7942–7949
+- **ai_weight**: скрипт, строки 7951–7953

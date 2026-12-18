@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Saxon Thaler» — E&F 1.13, `law_thaler_saxon_thaler_currency`"
+description: "Закон «Saxon Thaler» — E&F 1.15.3, `law_thaler_saxon_thaler_currency`"
 project: vic3
 audience: agent
 source: ef

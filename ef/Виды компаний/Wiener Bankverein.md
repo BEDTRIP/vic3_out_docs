@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Wiener Bankverein» — E&F 1.13, `company_WienerBankverein`"
+description: "Вид компании «Wiener Bankverein» — E&F 1.15.3, `company_WienerBankverein`"
 project: vic3
 audience: agent
 source: ef

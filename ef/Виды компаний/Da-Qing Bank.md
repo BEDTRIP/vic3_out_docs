@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Da-Qing Bank» — E&F 1.13, `company_DaQingBank`"
+description: "Вид компании «Da-Qing Bank» — E&F 1.15.3, `company_DaQingBank`"
 project: vic3
 audience: agent
 source: ef

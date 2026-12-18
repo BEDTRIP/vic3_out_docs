@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Anaconda Mining Company» — Hail Columbia 1.15.2, `company_usfp_anaconda`"
+description: "Вид компании «Anaconda Mining Company» — Hail Columbia 1.15.3, `company_usfp_anaconda`"
 project: vic3
 audience: agent
 source: hail_columbia

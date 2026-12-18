@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco Central de Honduras» — E&F 1.13, `company_BancoCentralDeHonduras`"
+description: "Вид компании «Banco Central de Honduras» — E&F 1.15.3, `company_BancoCentralDeHonduras`"
 project: vic3
 audience: agent
 source: ef

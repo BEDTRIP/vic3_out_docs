@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««Fundidora de Fierro y Acero de Monterrey»» — ваниль 1.15.2, `company_fundidora_monterrey`"
+description: "Вид компании ««Fundidora de Fierro y Acero de Monterrey»» — ваниль 1.15.3, `company_fundidora_monterrey`"
 project: vic3
 audience: agent
 source: vanilla

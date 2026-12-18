@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Latvian Lats» — E&F 1.13, `law_spe_latvian_lats_currency`"
+description: "Закон «Latvian Lats» — E&F 1.15.3, `law_spe_latvian_lats_currency`"
 project: vic3
 audience: agent
 source: ef

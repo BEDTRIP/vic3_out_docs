@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Banco do Brasil» — E&F 1.13, `company_BancoDoBrasil`"
+description: "Вид компании «Banco do Brasil» — E&F 1.15.3, `company_BancoDoBrasil`"
 project: vic3
 audience: agent
 source: ef

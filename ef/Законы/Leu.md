@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Leu» — E&F 1.13, `law_leon_leu_currency`"
+description: "Закон «Leu» — E&F 1.15.3, `law_leon_leu_currency`"
 project: vic3
 audience: agent
 source: ef

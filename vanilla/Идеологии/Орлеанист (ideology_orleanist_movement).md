@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Орлеанист (ideology_orleanist_movement)» — ваниль 1.15.2, `ideology_orleanist_movement`"
+description: "Идеология «Орлеанист (ideology_orleanist_movement)» — ваниль 1.15.3, `ideology_orleanist_movement`"
 project: vic3
 audience: agent
 source: vanilla
@@ -12,7 +12,7 @@ paths: [.vanillaVIC3/common/ideologies/03_ig_ideologies_movement.txt]
 ---
 # Орлеанист (ideology_orleanist_movement)
 
-Идеология · `ideology_orleanist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1388`
+Идеология · `ideology_orleanist_movement` · `common/ideologies/03_ig_ideologies_movement.txt:1395`
 
 ## Поля
 

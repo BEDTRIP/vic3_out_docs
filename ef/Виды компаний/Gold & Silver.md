@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании «Gold & Silver» — E&F 1.13, `company_basic_gold_and_silver_mining_2`"
+description: "Вид компании «Gold & Silver» — E&F 1.15.3, `company_basic_gold_and_silver_mining_2`"
 project: vic3
 audience: agent
 source: ef

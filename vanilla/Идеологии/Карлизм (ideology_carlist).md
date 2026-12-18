@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Карлизм (ideology_carlist)» — ваниль 1.15.2, `ideology_carlist`"
+description: "Идеология «Карлизм (ideology_carlist)» — ваниль 1.15.3, `ideology_carlist`"
 project: vic3
 audience: agent
 source: vanilla

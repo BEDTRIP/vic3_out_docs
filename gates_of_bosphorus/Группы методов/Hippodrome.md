@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Hippodrome» — Gates of Bosphorus 1.15.2, `pmg_gbbf_hippodrome`"
+description: "Группа методов производства «Hippodrome» — Gates of Bosphorus 1.15.3, `pmg_gbbf_hippodrome`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_method_groups/gbbf_08_monum
 ---
 # Hippodrome
 
-Группа методов производства · `pmg_gbbf_hippodrome` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:62`
+Группа методов производства · `pmg_gbbf_hippodrome` · `common/production_method_groups/gbbf_08_monuments_pmgs.txt:84`
 
 ## Поля
 

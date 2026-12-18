@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Водотрубный котёл (pm_watertube_boiler_building_furniture_manufactory)» — ваниль 1.15.2, `pm_watertube_boiler_building_furniture_manufactory`"
+description: "Метод производства «Водотрубный котёл (pm_watertube_boiler_building_furniture_manufactory)» — ваниль 1.15.3, `pm_watertube_boiler_building_furniture_manufactory`"
 project: vic3
 audience: agent
 source: vanilla

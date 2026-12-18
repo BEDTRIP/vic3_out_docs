@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Группа методов производства «Monetary Policy» — E&F 1.13, `pmg_monetary_policy`"
+description: "Группа методов производства «Monetary Policy» — E&F 1.15.3, `pmg_monetary_policy`"
 project: vic3
 audience: agent
 source: ef

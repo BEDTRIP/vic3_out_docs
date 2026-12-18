@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Закон «Norwegian Krone» — E&F 1.13, `law_krone_norwegian_krone_currency`"
+description: "Закон «Norwegian Krone» — E&F 1.15.3, `law_krone_norwegian_krone_currency`"
 project: vic3
 audience: agent
 source: ef

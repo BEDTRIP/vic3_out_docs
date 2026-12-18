@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Идеология «Social Darwinist» — Hail Columbia 1.15.2, `ideology_usfp_social_darwinist_leader`"
+description: "Идеология «Social Darwinist» — Hail Columbia 1.15.3, `ideology_usfp_social_darwinist_leader`"
 project: vic3
 audience: agent
 source: hail_columbia

@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Вид компании ««La Rosada»» — ваниль 1.15.2, `company_la_rosada`"
+description: "Вид компании ««La Rosada»» — ваниль 1.15.3, `company_la_rosada`"
 project: vic3
 audience: agent
 source: vanilla
@@ -18,18 +18,19 @@ paths: [.vanillaVIC3/common/company_types/00_companies_americas.txt]
 
 - **icon**: `gfx/interface/icons/company_icons/historical_company_icons/paraguay_la_rosada.dds`
 - **background**: `gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds`
+- **category**: `bureaucrat_owned`
 - **flavored_company**: `yes`
 - **preferred_headquarters**: `STATE_BAJO_PARAGUAY`
 - **building_types**: [[vanilla/Здания/Сталелитейные заводы|Сталелитейные заводы]], [[vanilla/Здания/Оружейные заводы|Оружейные заводы]], [[vanilla/Здания/Артиллерийские заводы|Артиллерийские заводы]]
 - **extension_building_types**: [[vanilla/Здания/Железные рудники|Железные рудники]]
 - **possible_prestige_goods**: `prestige_good_generic_steel`
-- **prestige_goods_trigger**: скрипт, строки 416–421
-- **potential**: скрипт, строки 423–425
-- **attainable**: скрипт, строки 427–433
-- **possible**: скрипт, строки 435–447
+- **prestige_goods_trigger**: скрипт, строки 417–422
+- **potential**: скрипт, строки 424–426
+- **attainable**: скрипт, строки 428–434
+- **possible**: скрипт, строки 436–448
 - **prosperity_modifier**:
   - [[vanilla/движок/Модификаторы U#^m-unit-defense-mult|unit_defense_mult]] = `0.05`
   - [[vanilla/движок/Модификаторы B#^m-building-iron-mine-throughput-add|building_iron_mine_throughput_add]] = `0.1` → [[vanilla/Здания/Железные рудники|Железные рудники]]
-- **ai_will_do**: скрипт, строки 454–460
-- **ai_construction_targets**: скрипт, строки 462–469
-- **ai_weight**: скрипт, строки 471–473
+- **ai_will_do**: скрипт, строки 455–461
+- **ai_construction_targets**: скрипт, строки 463–470
+- **ai_weight**: скрипт, строки 472–474

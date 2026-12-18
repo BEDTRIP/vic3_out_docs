@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Термин мода VC «Prime Minister» — подсказка-понятие Victoria 3 1.15.2 (`concept_prime_minister`)"
+description: "Термин мода VC «Prime Minister» — подсказка-понятие Victoria 3 1.15.3 (`concept_prime_minister`)"
 project: vic3
 audience: agent
 source: vc

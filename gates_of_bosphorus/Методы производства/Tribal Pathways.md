@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Метод производства «Tribal Pathways» — Gates of Bosphorus 1.15.2, `pm_gbbf_tribal_paths`"
+description: "Метод производства «Tribal Pathways» — Gates of Bosphorus 1.15.3, `pm_gbbf_tribal_paths`"
 project: vic3
 audience: agent
 source: gates_of_bosphorus
@@ -12,7 +12,7 @@ paths: [for addon/gatesofbosphorus/common/production_methods/gbbf_07_government_
 ---
 # Tribal Pathways
 
-Метод производства · `pm_gbbf_tribal_paths` · `common/production_methods/gbbf_07_government_methods.txt:373`
+Метод производства · `pm_gbbf_tribal_paths` · `common/production_methods/gbbf_07_government_methods.txt:462`
 
 ## Поля
 

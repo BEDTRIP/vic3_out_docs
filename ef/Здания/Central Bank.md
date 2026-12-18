@@ -1,6 +1,6 @@
 ---
 type: explanation
-description: "Здание «Central Bank» — E&F 1.13, `building_bank`"
+description: "Здание «Central Bank» — E&F 1.15.3, `building_bank`"
 project: vic3
 audience: agent
 source: ef
